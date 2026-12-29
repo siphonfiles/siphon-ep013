@@ -1,0 +1,380 @@
+{
+ "style": "Photorealistic cinematic film still from a prestige cyber-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold steel-blue server glow against warm amber lamps, deep charcoal shadows with an amber-gold accent, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions, no readable screens. No hands near any face. No visible faces. No recognisable real people.",
+ "images": [
+  {
+   "id": "t1_server_aisle_night",
+   "prompt": "A long aisle between tall server racks at night, hundreds of tiny status lights, one rack glowing amber at the far end, nobody visible.",
+   "seed": 1500
+  },
+  {
+   "id": "t2_ops_monitor_scroll",
+   "prompt": "A single large monitor in a dark operations room showing a blurred, fast-scrolling column of unreadable rows, its glow on an empty office chair.",
+   "seed": 1501
+  },
+  {
+   "id": "t3_vault_door_open_datacenter",
+   "prompt": "A massive round steel vault door standing wide open inside a modern data centre, cold light spilling out of an empty vault.",
+   "seed": 1502
+  },
+  {
+   "id": "t4_trading_floor_alarm",
+   "prompt": "A huge empty open-plan office at night, rows of desks and dark monitors, a single rotating red alarm light on the ceiling.",
+   "seed": 1503
+  },
+  {
+   "id": "t5_particles_leaving_building",
+   "prompt": "A glass office tower at night seen from below, a stream of tiny glowing golden particles flowing out of an upper window into the dark sky.",
+   "seed": 1504
+  },
+  {
+   "id": "t6_corridor_light_trail",
+   "prompt": "A long dark corridor with many closed doors, a thin trail of warm light running along the floor into the distance.",
+   "seed": 1505
+  },
+  {
+   "id": "t6b_snow_trail_coins",
+   "prompt": "A trail of scattered gold coins leading across fresh snow at night towards a distant dark forest, soft blue moonlight.",
+   "seed": 1506
+  },
+  {
+   "id": "a1_home_desk_night_laptop",
+   "prompt": "A home desk at night with an open laptop glowing softly, a coffee mug, a desk lamp and a phone, the room otherwise dark, no person.",
+   "seed": 1507
+  },
+  {
+   "id": "a1b_dev_back_view",
+   "prompt": "A software engineer seen strictly from behind, sitting at a desk in a dark room, the laptop screen a blur of soft light, hood up, no face visible.",
+   "seed": 1508
+  },
+  {
+   "id": "a1c_laptop_it_box",
+   "prompt": "A closed laptop placed inside a cardboard IT return box on an office desk, a roll of tape and a new boxed laptop beside it, cold office light.",
+   "seed": 1509
+  },
+  {
+   "id": "a2_phone_message_glow",
+   "prompt": "A smartphone lying on a wooden desk at night, its screen glowing with a blurred unreadable message preview, a laptop out of focus behind.",
+   "seed": 1510
+  },
+  {
+   "id": "a3_video_call_blur",
+   "prompt": "A laptop screen showing a heavily blurred video call, an indistinct figure in a dark suit in a bright office, completely out of focus, the room around dark.",
+   "seed": 1511
+  },
+  {
+   "id": "a3b_fake_lobby",
+   "prompt": "A sleek, empty, too-perfect corporate lobby with white marble, a reception desk with no one behind it, plants, like a stage set, cold even light.",
+   "seed": 1512
+  },
+  {
+   "id": "a4_terminal_badge",
+   "prompt": "An open laptop on an office desk with a dark terminal window of blurred scrolling code, an employee badge on a lanyard lying next to it, night.",
+   "seed": 1513
+  },
+  {
+   "id": "a5_toolbox_impostor",
+   "prompt": "An open old toolbox full of worn familiar tools, one shiny new screwdriver among them that looks almost the same, dramatic side light.",
+   "seed": 1514
+  },
+  {
+   "id": "a5b_wrench_reflection",
+   "prompt": "Close-up of a worn steel wrench on a workbench reflecting a red light, everything else in deep shadow.",
+   "seed": 1515
+  },
+  {
+   "id": "a6_camera_wrong_way",
+   "prompt": "A security camera mounted in a dark office corridor pointing at a blank wall, while a lit doorway behind it stands open.",
+   "seed": 1516
+  },
+  {
+   "id": "a7_wall_of_padlocks",
+   "prompt": "A wall covered with dozens of closed brass padlocks, one in the middle hanging open, warm spotlight.",
+   "seed": 1517
+  },
+  {
+   "id": "a8_three_desks_glow",
+   "prompt": "Three empty office desks in a dark row, three laptops lighting up one after another, cables on the floor, night.",
+   "seed": 1518
+  },
+  {
+   "id": "a9_token_card_lamp",
+   "prompt": "A single black access card lying on a desk under a pool of warm lamp light, the rest of the room in darkness.",
+   "seed": 1519
+  },
+  {
+   "id": "a10_hourglass_desk",
+   "prompt": "An hourglass on an office desk at night, the sand almost run through, a server room blurred through the glass wall behind.",
+   "seed": 1520
+  },
+  {
+   "id": "b1_empty_chair_screen",
+   "prompt": "An empty office chair pushed back from a desk where one monitor is on, showing a blurred window, the whole floor dark.",
+   "seed": 1521
+  },
+  {
+   "id": "b1b_server_long_exposure",
+   "prompt": "Long-exposure photo of server racks with streaks of blinking light, as if data were racing through them.",
+   "seed": 1522
+  },
+  {
+   "id": "b2_coin_waterfall",
+   "prompt": "A waterfall of gold coins pouring out of a dark open vault and falling into blackness, lit from above.",
+   "seed": 1523
+  },
+  {
+   "id": "b3_control_room_red",
+   "prompt": "A control room bathed in red alarm light, many monitors on the wall glowing red and blurred, chairs empty.",
+   "seed": 1524
+  },
+  {
+   "id": "b4_key_and_ghost_copy",
+   "prompt": "An old brass key on black velvet, with a faint translucent ghost copy of the same key floating beside it.",
+   "seed": 1525
+  },
+  {
+   "id": "b5_key_in_glass_block",
+   "prompt": "A small spare key sealed inside a clear glass block on a dark shelf, lit from below.",
+   "seed": 1526
+  },
+  {
+   "id": "b6_door_shut_window_open",
+   "prompt": "A heavy front door shut and chained at night, while a side window beside it stands wide open with light streaming in.",
+   "seed": 1527
+  },
+  {
+   "id": "b6b_stack_signed_forms",
+   "prompt": "A tall neat stack of identical printed forms, each with a signature line filled, on a desk under a lamp, no readable text.",
+   "seed": 1528
+  },
+  {
+   "id": "b7_round_table_empty_chairs",
+   "prompt": "A round meeting table with five empty chairs around it, a single sealed document in the centre, dark room, overhead light.",
+   "seed": 1529
+  },
+  {
+   "id": "b8_midnight_window",
+   "prompt": "A dark city at midnight with one office window still lit high up in a tower.",
+   "seed": 1530
+  },
+  {
+   "id": "b9_key_in_forge",
+   "prompt": "A brass key glowing orange and melting in a forge, sparks, deep shadows.",
+   "seed": 1531
+  },
+  {
+   "id": "r1_light_banknotes",
+   "prompt": "Neat stacks of translucent banknotes made of soft white light on a dark desk, like holograms.",
+   "seed": 1532
+  },
+  {
+   "id": "r2_frost_on_coins",
+   "prompt": "Frost and ice crystals spreading over a pile of silver coins on a dark table, cold blue light.",
+   "seed": 1533
+  },
+  {
+   "id": "r3_coins_in_ice_block",
+   "prompt": "A large block of clear ice with coins frozen inside it, sitting on a steel table in a cold room.",
+   "seed": 1534
+  },
+  {
+   "id": "r4_frost_on_glass",
+   "prompt": "Frost spreading across a dark glass pane, a blurred blue light behind it.",
+   "seed": 1535
+  },
+  {
+   "id": "r5_gate_closing_coins",
+   "prompt": "A steel gate sliding shut in a dark tunnel while a few glowing coins roll through the closing gap.",
+   "seed": 1536
+  },
+  {
+   "id": "r6_vault_half_frozen",
+   "prompt": "A vault room split in two: one half covered in ice and frost, the other half empty and dark.",
+   "seed": 1537
+  },
+  {
+   "id": "r6b_phone_nightstand",
+   "prompt": "A phone glowing on a bedside table at night, a blurred unreadable post on its screen, a glass of water beside it.",
+   "seed": 1538
+  },
+  {
+   "id": "r6c_gold_bars_refill",
+   "prompt": "Gold bars being slid onto empty shelves of a vault, warm light, no people visible.",
+   "seed": 1539
+  },
+  {
+   "id": "r7_evidence_room_map",
+   "prompt": "A dim investigation room with a world map on the wall, pins and red strings, case files on a table, no readable text.",
+   "seed": 1540
+  },
+  {
+   "id": "r8_wall_of_addresses",
+   "prompt": "A wall of screens in a dark room each showing blurred unreadable lists, a cold blue glow.",
+   "seed": 1541
+  },
+  {
+   "id": "r9_footprints_snow_night",
+   "prompt": "Footprints in fresh snow leading away into darkness, lit by a single street lamp.",
+   "seed": 1542
+  },
+  {
+   "id": "d1_lantern_splits",
+   "prompt": "One bright lantern in fog splitting into hundreds of tiny drifting lights.",
+   "seed": 1543
+  },
+  {
+   "id": "d2_dots_spread_map",
+   "prompt": "Thousands of tiny glowing amber dots spreading across a dark tabletop like a swarm, seen from above.",
+   "seed": 1544
+  },
+  {
+   "id": "d3_ticker_paper",
+   "prompt": "An old ticker printer spitting an endless ribbon of paper onto a dark floor, motion blur.",
+   "seed": 1545
+  },
+  {
+   "id": "d4_bridges_light_trails",
+   "prompt": "Several bridges at night connecting dark islands, streaks of car-light trails crossing them, long exposure.",
+   "seed": 1546
+  },
+  {
+   "id": "d4b_two_shores",
+   "prompt": "Two dark shorelines facing each other across black water, a thin line of light stretched between them.",
+   "seed": 1547
+  },
+  {
+   "id": "d5_toll_barrier_closing",
+   "prompt": "A highway toll barrier closing at night, red lights, an empty lane.",
+   "seed": 1548
+  },
+  {
+   "id": "d6_coin_washing_machine",
+   "prompt": "A front-loading washing machine in a dark laundromat, glowing gold coins tumbling inside instead of clothes.",
+   "seed": 1549
+  },
+  {
+   "id": "d6b_shutter_closed",
+   "prompt": "A small shop front at night with its metal shutter pulled down, a single light above it.",
+   "seed": 1550
+  },
+  {
+   "id": "d7_quiet_street_dawn",
+   "prompt": "An empty quiet city street at dawn, mist, no people, faint light.",
+   "seed": 1551
+  },
+  {
+   "id": "d8_harbor_dawn_containers",
+   "prompt": "A container port at dawn, cranes lifting identical containers, cold mist and orange sky.",
+   "seed": 1552
+  },
+  {
+   "id": "d9_identical_crates",
+   "prompt": "Rows of identical wooden crates stacked perfectly in a dark warehouse, a beam of light through a high window.",
+   "seed": 1553
+  },
+  {
+   "id": "d10_conveyor_coins",
+   "prompt": "A conveyor belt in a dark factory carrying silver coins into a machine and gold coins coming out the other side.",
+   "seed": 1554
+  },
+  {
+   "id": "d10b_lock_no_keyhole",
+   "prompt": "A heavy steel padlock with no keyhole on a dark background, dramatic rim light.",
+   "seed": 1555
+  },
+  {
+   "id": "d11_jar_many_shadows",
+   "prompt": "A big glass jar on a table, many shadows of people cast on the wall behind it as if each were dropping in a coin.",
+   "seed": 1556
+  },
+  {
+   "id": "d12_jar_mixed_coins",
+   "prompt": "A huge glass jar packed with mixed coins of every kind, lit from the side, dark background.",
+   "seed": 1557
+  },
+  {
+   "id": "d13_web_of_threads",
+   "prompt": "A vast web of glowing thin threads stretched across a dark room, hundreds of junctions.",
+   "seed": 1558
+  },
+  {
+   "id": "d14_pinball_ball",
+   "prompt": "Close-up of a pinball machine in a dark arcade, one steel ball bouncing between glowing bumpers, motion blur.",
+   "seed": 1559
+  },
+  {
+   "id": "d15_two_rivers_light",
+   "prompt": "Two rivers of light merging into one in a dark valley, seen from above.",
+   "seed": 1560
+  },
+  {
+   "id": "e1_red_screens_room",
+   "prompt": "A dark room with several trading screens glowing red with blurred falling lines, empty chairs.",
+   "seed": 1561
+  },
+  {
+   "id": "e3_three_steps_light",
+   "prompt": "Three steps of a stone staircase lit one after another in darkness, leading up into fog.",
+   "seed": 1562
+  },
+  {
+   "id": "e4_warehouse_crates_glow",
+   "prompt": "A warehouse with stacks of crates, faint amber glow leaking between the slats, night.",
+   "seed": 1563
+  },
+  {
+   "id": "e6_coin_pile_spotlight",
+   "prompt": "A large untouched pile of plain unmarked gold coins on a concrete floor under a single spotlight, a thin layer of dust on top.",
+   "seed": 1564
+  },
+  {
+   "id": "e7_row_of_safes_cameras",
+   "prompt": "A long row of small identical safes, each under its own spotlight, security cameras watching from the ceiling.",
+   "seed": 1565
+  },
+  {
+   "id": "e8_closed_teller_window",
+   "prompt": "A closed bank teller window at night with its blind pulled down, a bell on the counter.",
+   "seed": 1566
+  },
+  {
+   "id": "e9_road_into_fog",
+   "prompt": "A long empty road disappearing into thick fog at night, one streetlight.",
+   "seed": 1567
+  },
+  {
+   "id": "e10_world_map_control",
+   "prompt": "A dim monitoring room with a huge glowing world map on the wall, no readable text, empty desks.",
+   "seed": 1568
+  },
+  {
+   "id": "e12_open_door_daylight",
+   "prompt": "A heavy door opening and daylight streaming into a dark room full of shelves.",
+   "seed": 1569
+  },
+  {
+   "id": "e13_company_safe_open",
+   "prompt": "A company's own big safe standing open, its gold bars being moved out on a trolley, warm light.",
+   "seed": 1570
+  },
+  {
+   "id": "f1_empty_vault_dust",
+   "prompt": "An empty vault with open deposit drawers and dust floating in a single beam of light.",
+   "seed": 1571
+  },
+  {
+   "id": "f4_maze_from_above",
+   "prompt": "A dark hedge maze seen from above at night, a single glowing path winding through it.",
+   "seed": 1572
+  },
+  {
+   "id": "f5_kitchen_laptop_offer",
+   "prompt": "A laptop open on a kitchen table late at night, a cup of tea, the screen a blur of soft light, no one there.",
+   "seed": 1573
+  },
+  {
+   "id": "f6_door_closing_light",
+   "prompt": "A heavy door closing on a lit room, a thin blade of light on the dark floor.",
+   "seed": 1574
+  }
+ ]
+}
