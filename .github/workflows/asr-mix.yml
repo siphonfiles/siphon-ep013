@@ -19,8 +19,8 @@ jobs:
       - name: Cut lines from the final audio
         run: |
           git fetch --depth 1 origin renders
-          git show FETCH_HEAD:audio/ep012_audio.m4a > /tmp/ep012_audio.m4a
-          python3 scripts/cut_mix_lines_ep012.py /tmp/ep012_audio.m4a graphics/doc/ep012_full.timeline.json /tmp/mixlines
+          git show FETCH_HEAD:audio/ep013_audio.m4a > /tmp/ep013_audio.m4a
+          python3 scripts/cut_mix_lines_ep013.py /tmp/ep013_audio.m4a graphics/doc/ep013_full.timeline.json /tmp/mixlines
       - env:
           ASR_MODEL: ${{ inputs.model }}
           ASR_LOWP: "0.6"
