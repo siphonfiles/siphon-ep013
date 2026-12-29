@@ -1,6 +1,6 @@
 # Ep. 013 — Where Did Bernie Madoff's $65 Billion Actually Go?
 
-Script v2, 86 lines, 1384 words. Facts: research/ep013-facts.md.
+Script v2, 86 lines, 1385 words. Facts: research/ep013-facts.md.
 
 - `t1` On the first of December, 2008, about forty-eight hundred account statements went out from an office in Midtown Manhattan.  _[S3]_
 - `t2` Added together, they said the clients owned sixty-four point eight billion dollars.  _[S3]_
@@ -79,7 +79,7 @@ Script v2, 86 lines, 1384 words. Facts: research/ep013-facts.md.
 - `e9b` Picower had died in 2009. Over the years, he had taken billions out of his Madoff accounts. He said he never knew about the fraud.  _[S7]_
 - `e10` In 2010, his widow agreed to hand back seven point two billion dollars. Every penny he had received, according to the prosecutors.  _[S7, S8]_
 - `e11` At the time, it was the largest forfeiture in American history.  _[S7]_
-- `e12` Then came the bank. Madoff's main account was at JPMorgan Chase.  _[S9]_
+- `e12` Then came the bank. Madoff's main account was at J.P. Morgan Chase.  _[S9]_
 - `e13` In 2014, the bank admitted failures in its anti-money laundering controls, and agreed to forfeit one point seven billion dollars.  _[S9]_
 - `e13b` It paid the trustee another five hundred and forty-three million on top.  _[S9]_
 - `e14` The trustee's total kept climbing. As of early 2026, he had recovered, or agreed to recover, about fifteen point four billion dollars.  _[S10]_

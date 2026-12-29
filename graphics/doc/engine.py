@@ -183,6 +183,22 @@ elif THEME == "ep012":
     SERIF = os.environ.get("SIPHON_SERIF", "Lora")
 
 
+# SIPHON_THEME=ep013 (Madoff, "the statements"): banker's ink-black background, old-gold accent (the letterhead),
+# paper cream for numbers on statements, red only for money that never existed; backdrop: faint stacked account
+# statements on the right with columns of figures drifting up, and a thin ticker rule low on the screen.
+# EB Garamond / IBM Plex Mono / Lora.
+elif THEME == "ep013":
+    BG = (0x0E / 255, 0x11 / 255, 0x13 / 255)
+    AMBER = (0xC8 / 255, 0xA1 / 255, 0x5A / 255)
+    INK = (0xEF / 255, 0xE9 / 255, 0xDC / 255)
+    GREY = (0x93 / 255, 0x90 / 255, 0x88 / 255)
+    DIM = (0x1E / 255, 0x22 / 255, 0x25 / 255)
+    RED = (0xD9 / 255, 0x44 / 255, 0x3C / 255)
+    HEAD = os.environ.get("SIPHON_HEAD", "EB Garamond")
+    MONO = os.environ.get("SIPHON_MONO", "IBM Plex Mono")
+    SERIF = os.environ.get("SIPHON_SERIF", "Lora")
+
+
 # --- easing ------------------------------------------------------------------
 def clamp(x, a=0.0, b=1.0):
     return max(a, min(b, x))
@@ -749,6 +765,39 @@ def backdrop_rain(ctx, t):
     ctx.restore()
 
 
+def backdrop_statements(ctx, t):
+    """ep013 backdrop: three faint statement sheets on the right with rows of figures drifting up; a ticker rule."""
+    import random as _r
+    ctx.save()
+    for k, (x0, rot) in enumerate(((W - 600, -0.035), (W - 560, 0.02), (W - 520, -0.01))):
+        ctx.save()
+        ctx.translate(x0 + 200, H / 2)
+        ctx.rotate(rot)
+        ctx.set_source_rgba(INK[0], INK[1], INK[2], 0.018 + 0.008 * k)
+        ctx.rectangle(-210, -380, 420, 760)
+        ctx.fill()
+        ctx.restore()
+    rnd = _r.Random(13)
+    off = (t * 7.0) % 38
+    ctx.select_font_face(MONO, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL)
+    ctx.set_font_size(15)
+    rows = [(rnd.randint(10, 99), rnd.randint(100, 999), rnd.randint(100, 999)) for _ in range(40)]
+    for j in range(H // 38 + 2):
+        y = 110 + j * 38 - off
+        if y < 110 or y > H - 110:
+            continue
+        a, b, c = rows[(j + int(t * 7.0 // 38)) % len(rows)]
+        ctx.set_source_rgba(INK[0], INK[1], INK[2], 0.045)
+        ctx.move_to(W - 500, y)
+        ctx.show_text(f"{a:02d}/12   {b},{c:03d}.00")
+        ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], 0.05)
+        ctx.rectangle(W - 500, y + 9, 330, 1)
+        ctx.fill()
+    ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], 0.06)
+    ctx.rectangle(0, H - 64, W, 1.5)
+    ctx.fill()
+    ctx.restore()
+
 
 # --- rendering ---------------------------------------------------------------
 _TIMELINE = None
@@ -782,6 +831,8 @@ def _render_frame(i):
         backdrop_plate(ctx, t)
     elif THEME == "ep012":
         backdrop_rain(ctx, t)
+    elif THEME == "ep013":
+        backdrop_statements(ctx, t)
     for start, end, fn, params in _TIMELINE:
         if start <= t < end:
             ctx.save()

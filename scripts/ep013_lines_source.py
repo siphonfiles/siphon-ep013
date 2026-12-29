@@ -96,7 +96,7 @@ vo("e9", "The biggest single payment came from the estate of one of Madoff's lon
 vo("e9b", "Picower had died in 2009. Over the years, he had taken billions out of his Madoff accounts. He said he never knew about the fraud.", "S7")
 vo("e10", "In 2010, his widow agreed to hand back seven point two billion dollars. Every penny he had received, according to the prosecutors.", "S7, S8")
 vo("e11", "At the time, it was the largest forfeiture in American history.", "S7")
-vo("e12", "Then came the bank. Madoff's main account was at JPMorgan Chase.", "S9")
+vo("e12", "Then came the bank. Madoff's main account was at J.P. Morgan Chase.", "S9")
 vo("e13", "In 2014, the bank admitted failures in its anti-money laundering controls, and agreed to forfeit one point seven billion dollars.", "S9")
 vo("e13b", "It paid the trustee another five hundred and forty-three million on top.", "S9")
 vo("e14", "The trustee's total kept climbing. As of early 2026, he had recovered, or agreed to recover, about fifteen point four billion dollars.", "S10")
