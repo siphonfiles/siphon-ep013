@@ -1,6 +1,6 @@
 """Ep. 013 mix: Thomas's lines in beat order, cards as short silences with a soft hit, sparse music.
 
-usage: python3 sound/ep013_mix.py <voice_dir> <out.wav>
+usage: python3 sound/ep013/ep013_mix.py <voice_dir> <out.wav>
 <voice_dir> holds <id>.wav for every vo beat (fix takes override by being copied in last).
 Writes graphics/doc/ep013_full.timeline.json: beats [{id, kind, start, end, text}], "total".
 Music only in a few places (owner rule: not under the whole video), ducked under the voice.
@@ -14,8 +14,9 @@ import soundfile as sf
 from scipy.signal import resample_poly
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(HERE)
-sys.path.insert(0, HERE)
+SOUND = os.path.dirname(HERE)
+ROOT = os.path.dirname(SOUND)
+sys.path.insert(0, SOUND)
 from sting_design import SR, lowpass  # noqa: E402
 import heist_tracks as HT  # noqa: E402
 
