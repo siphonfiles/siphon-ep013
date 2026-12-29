@@ -245,7 +245,7 @@ def build(tl):
     L("e17b", P(N.count_up, v=2, value=2.2, prefix="$", suffix="B", caption="OF THE FUND · FROM THE PICOWER ESTATE",
                 source="[S11]"), ST("The same estate, again.", S.AMBER, v=1))
     L("e18", P(M.recovery_bars, v=1, rows=[("TRUSTEE · PAID TO CLIENTS", 15.4, "a"), ("DOJ VICTIM FUND", 4.3, "i")],
-               total="≈ $19 BILLION RETURNED", title="BOTH PROGRAMMES", source="[S10] [S11]"))
+               total="ABOUT $19 BILLION RETURNED", title="BOTH PROGRAMMES", source="[S10] [S11]"))
     L("e19", P(E.big_number_v, v=1, value=94, prefix="", suffix="%", decimals=0,
                caption="OF DOJ VICTIMS' LOSSES · COVERED", source="[S11]"),
         ST("About ninety-four per cent.", v=1))

@@ -221,7 +221,7 @@ def title_ep(ctx, t, d):
     text(ctx, "WHERE DID THE", W / 2, 520, INK, a * q, align="center", face=HEAD, size=96)
     text(ctx, "$65 BILLION GO?", W / 2, 640, INK, a * ease_out(prog(t, 0.4, 0.8)), align="center", face=HEAD,
          size=120)
-    _label(ctx, "BERNARD L. MADOFF · 1960s–2008", W / 2, 740, a * ease_out(prog(t, 0.8, 0.6)), GREY, 24, "center")
+    _label(ctx, "BERNARD L. MADOFF · 1938–2021", W / 2, 740, a * ease_out(prog(t, 0.8, 0.6)), GREY, 24, "center")
 
 
 def chapter(ctx, t, d, n, title, v=0):
