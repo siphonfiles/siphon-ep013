@@ -1,0 +1,320 @@
+[
+  {
+    "id": "t1_statements_mailroom",
+    "seed": 13000,
+    "seconds": 17.9,
+    "prompt": "A long table in an old office mailroom at night, hundreds of white envelopes stacked in neat towers, a postal scale, a desk lamp, blank account statements fanned out, no readable writing. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "t1b_envelope_slot",
+    "seed": 13001,
+    "seconds": 19.6,
+    "prompt": "Close-up of a white business envelope sliding into a brass mail slot of a Manhattan apartment door, evening light, no writing visible. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "t2_statement_closeup",
+    "seed": 13002,
+    "seconds": 18.1,
+    "prompt": "Extreme close-up of a printed brokerage account statement on a mahogany desk, columns of tiny blurred figures out of focus, a fountain pen and reading glasses beside it, warm lamp light, nothing legible. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "t2b_stacked_statements",
+    "seed": 13003,
+    "seconds": 19.8,
+    "prompt": "A tall stack of paper statements on a wooden desk lit by a single green banker's lamp, the rest of the office in darkness. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "t3_office_corridor_night",
+    "seed": 13004,
+    "seconds": 14.2,
+    "prompt": "An empty elegant Midtown Manhattan office corridor at night, glass walls, polished floor, one office at the end still lit, nobody visible. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "t5_burning_paper_dark",
+    "seed": 13005,
+    "seconds": 14.1,
+    "prompt": "A single sheet of blank white paper slowly curling at the edges in a dark room, lit only from one side, smoke wisps, dramatic contrast. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "t6_ledger_open",
+    "seed": 13006,
+    "seconds": 14.2,
+    "prompt": "An old leather-bound ledger open on a desk with columns of blurred handwriting out of focus, a magnifying glass resting on it, amber light. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "a1_trading_floor_2000s",
+    "seed": 13007,
+    "seconds": 14.3,
+    "prompt": "A busy 2000s Wall Street trading floor seen from above, rows of desks with old flat monitors glowing green and blue, traders seen from behind and far away, faces not visible. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "a2_trading_desk_real",
+    "seed": 13008,
+    "seconds": 14.1,
+    "prompt": "A real stock trading desk with several monitors showing abstract green and red charts, telephones, headsets, morning light, nobody in frame. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "a3_closed_door_17th",
+    "seed": 13009,
+    "seconds": 21.2,
+    "prompt": "A frosted glass office door at the end of a quiet carpeted hallway, closed, a thin line of light under it, a sense of secrecy. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "a3b_charity_hall",
+    "seed": 13010,
+    "seconds": 14.5,
+    "prompt": "An elegant charity gala hall in New York with round tables and white tablecloths, chandeliers, guests seen as soft blurred silhouettes in the background, no faces in focus. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "a3c_offshore_office",
+    "seed": 13011,
+    "seconds": 14.3,
+    "prompt": "A sleek modern office of an offshore investment fund at dusk, glass desk, palm trees and a harbour visible through the window, nobody in frame. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "a4_wire_transfer_desk",
+    "seed": 13012,
+    "seconds": 17.4,
+    "prompt": "A bank teller counter in the late 2000s with a stack of cash and a wire transfer form, blurred figures behind, no faces, no writing. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "a5_steady_chart_paper",
+    "seed": 13013,
+    "seconds": 14.0,
+    "prompt": "A sheet of graph paper on a desk with a perfectly straight rising pencil line drawn on it, a ruler and a sharpened pencil beside it, lamp light. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "a6_empty_server_room",
+    "seed": 13014,
+    "seconds": 14.3,
+    "prompt": "A small dim back-office room with an old IBM-style computer terminal and dot-matrix printer, printer paper spilling to the floor, nobody in frame. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "a7_cash_in_out",
+    "seed": 13015,
+    "seconds": 14.0,
+    "prompt": "Two hands passing a thick envelope across a desk to two other hands, seen from above, close-up only of hands and sleeves, a warm lamp, no faces. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "a9_printer_paper",
+    "seed": 13016,
+    "seconds": 14.3,
+    "prompt": "Close-up of a dot-matrix printer printing endless pages of figures, perforated paper folding onto the floor, the figures blurred and unreadable. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "b1_calculator_night",
+    "seed": 13017,
+    "seconds": 14.1,
+    "prompt": "A man's hands on an old desktop calculator next to stacks of papers late at night, only hands and cuffs visible, a cup of cold coffee, lamp light. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "b2_boston_window",
+    "seed": 13018,
+    "seconds": 14.2,
+    "prompt": "A small office in Boston at night, a desk covered with binders and printouts, a window with city lights and rain, nobody in frame. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "b3_federal_building",
+    "seed": 13019,
+    "seconds": 14.0,
+    "prompt": "The exterior of a grey federal government office building in Washington DC on a cloudy day, American flag, people as small distant figures. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "b4_filing_cabinet",
+    "seed": 13020,
+    "seconds": 14.1,
+    "prompt": "A government filing room with a grey metal filing cabinet drawer half open, folders inside, fluorescent light, nobody in frame. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "b5_memo_desk",
+    "seed": 13021,
+    "seconds": 14.3,
+    "prompt": "A thick typed memo bound with a black clip lying on a desk under a lamp, its pages blank and out of focus, a red pen beside it. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "b6_inbox_tray",
+    "seed": 13022,
+    "seconds": 14.1,
+    "prompt": "A wire in-tray on a government desk stacked high with unopened envelopes and folders, dusty, fluorescent light. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "b8_hearing_room",
+    "seed": 13023,
+    "seconds": 14.2,
+    "prompt": "An empty congressional hearing room with wooden desks, microphones and leather chairs, flags, morning light, nobody in frame. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "b9_magnifier_docs",
+    "seed": 13024,
+    "seconds": 23.5,
+    "prompt": "A magnifying glass held over a spread of documents on a table, only a hand visible, the documents blurred and unreadable. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "b10_phone_on_desk",
+    "seed": 13025,
+    "seconds": 20.7,
+    "prompt": "An old office desk telephone with a long coiled cord, the receiver lifted off and lying on the desk, dim light. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "d1_crisis_screens",
+    "seed": 13026,
+    "seconds": 16.8,
+    "prompt": "A row of financial television screens in a dark office showing red falling charts in 2008, nobody in frame, red glow on the walls. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "d2_crowd_bank",
+    "seed": 13027,
+    "seconds": 18.5,
+    "prompt": "A crowd of anxious people in winter coats waiting outside a Manhattan bank entrance in December, seen from behind and from a distance, faces not visible, grey daylight. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "d3_phones_ringing",
+    "seed": 13028,
+    "seconds": 14.5,
+    "prompt": "An office desk with three old telephones, their lights blinking, a pile of message slips, late at night, nobody in frame. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "d4_empty_safe",
+    "seed": 13029,
+    "seconds": 18.9,
+    "prompt": "An open bank vault safe deposit drawer that is completely empty, cold light, dramatic shadows. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "d5_boardroom_night",
+    "seed": 13030,
+    "seconds": 18.1,
+    "prompt": "A dark wood-panelled private office in Manhattan at night with a large desk and three empty leather chairs facing it, the city glowing through the window. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "d6_window_city_night",
+    "seed": 13031,
+    "seconds": 17.9,
+    "prompt": "View from a high Midtown Manhattan office window at night over the lit city in December, a faint reflection of an empty office in the glass. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "d7_apartment_door_morning",
+    "seed": 13032,
+    "seconds": 14.4,
+    "prompt": "The hallway outside a luxury Upper East Side apartment door early in the morning, two men in dark coats seen from behind waiting at the door, faces not visible. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "d8_fbi_car_street",
+    "seed": 13033,
+    "seconds": 22.7,
+    "prompt": "A dark unmarked sedan parked on a cold New York street at dawn, steam rising from a manhole, brownstones and an apartment awning, nobody visible. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "d9_courtroom_empty",
+    "seed": 13034,
+    "seconds": 19.4,
+    "prompt": "An empty federal courtroom in Manhattan with the judge's bench, wooden benches and a flag, soft daylight from tall windows. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "d10_gavel",
+    "seed": 13035,
+    "seconds": 14.2,
+    "prompt": "A wooden judge's gavel resting on its block on a bench, dramatic side light, dark background. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "e2_paper_fortune",
+    "seed": 13036,
+    "seconds": 14.2,
+    "prompt": "A huge pile of paper statements on a desk slowly scattering in a draught, as if worthless, dim light, no writing visible. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "e3_real_cash_small",
+    "seed": 13037,
+    "seconds": 18.2,
+    "prompt": "A modest neat stack of real US dollar bills on a bare table next to a much larger tall stack of blank paper, side light, documentary realism. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "e5_money_flowing",
+    "seed": 13038,
+    "seconds": 14.7,
+    "prompt": "Many white envelopes falling through the air in slow motion in a dark room, lit by a single shaft of light. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "e6_beach_mansion",
+    "seed": 13039,
+    "seconds": 17.9,
+    "prompt": "A grand beachfront mansion at sunset with a pool and manicured lawn, seen from the dunes, nobody visible. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "e6b_scales_justice",
+    "seed": 13040,
+    "seconds": 16.8,
+    "prompt": "Old brass scales of justice on a lawyer's desk, perfectly balanced, warm lamp light, law books behind. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "e7_trustee_office",
+    "seed": 13041,
+    "seconds": 14.2,
+    "prompt": "A large law-firm office at night with boxes of documents stacked to the ceiling, banker's boxes labelled with blank labels, a long table, nobody in frame. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "e8_lawsuit_boxes",
+    "seed": 13042,
+    "seconds": 14.2,
+    "prompt": "Rows of white archive boxes on metal shelves in a document warehouse, cold light, receding into darkness. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "e9_palm_beach_estate",
+    "seed": 13043,
+    "seconds": 14.1,
+    "prompt": "An elegant Palm Beach estate at dusk with palm trees and a long driveway, warm windows, nobody visible. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "e10_cheque_signing",
+    "seed": 13044,
+    "seconds": 14.0,
+    "prompt": "A hand signing a document with a fountain pen on a polished table, close-up of the hand and pen only, the document blurred. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "e12_bank_lobby",
+    "seed": 13045,
+    "seconds": 17.4,
+    "prompt": "The grand marble lobby of a big New York bank, high ceilings, brass, people as small blurred figures far away, no logos. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "e14_counting_room",
+    "seed": 13046,
+    "seconds": 14.9,
+    "prompt": "A dim room with a long table where bundles of banknotes are being sorted into neat stacks by gloved hands, only hands visible. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "e16_world_map_lights",
+    "seed": 13047,
+    "seconds": 14.3,
+    "prompt": "An old world map on a wall lit by a desk lamp, dozens of small brass pins scattered across many countries, no text visible. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "e17_kitchen_letter",
+    "seed": 13048,
+    "seconds": 14.2,
+    "prompt": "An elderly person's modest kitchen table with an opened envelope and a cheque lying on it, reading glasses, a cup of tea, morning light, nobody in frame. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "f3_empty_chair_window",
+    "seed": 13049,
+    "seconds": 14.1,
+    "prompt": "An empty armchair by a window in a quiet living room at dusk, an unopened letter on the side table, melancholy light. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "f4_prison_corridor",
+    "seed": 13050,
+    "seconds": 21.3,
+    "prompt": "A long prison corridor with closed cell doors under cold fluorescent light, empty, receding into the distance. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "f7_ink_bottle",
+    "seed": 13051,
+    "seconds": 15.2,
+    "prompt": "Close-up of an old glass ink bottle and a fountain pen nib on blank paper, a single drop of black ink spreading, dramatic light. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  },
+  {
+    "id": "f8_hands_return",
+    "seed": 13052,
+    "seconds": 15.9,
+    "prompt": "A hand placing a small stack of banknotes into another open hand across a table, close-up only of hands, warm light. Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face."
+  }
+]
