@@ -1,0 +1,619 @@
+1
+00:00:00,600 --> 00:00:07,558
+Le 1er décembre 2008, environ 4 800 relevés de compte sont partis d'un bureau de Midtown Manhattan.
+
+2
+00:00:07,918 --> 00:00:11,853
+Additionnés, ils disaient que les clients possédaient 64,8 milliards de dollars.
+
+3
+00:00:12,213 --> 00:00:16,183
+Dix jours plus tard, l'homme qui les signait a dit à ses fils que tout n'était qu'un gros mensonge.
+
+4
+00:00:16,543 --> 00:00:18,806
+Alors, où sont passés 65 milliards de dollars ?
+
+5
+00:00:19,166 --> 00:00:21,989
+La réponse honnête est plus étrange que n'importe quel braquage.
+
+6
+00:00:21,989 --> 00:00:23,557
+L'essentiel n'a jamais existé.
+
+7
+00:00:23,917 --> 00:00:25,466
+Et l'argent qui existait ?
+
+8
+00:00:25,466 --> 00:00:26,855
+L'essentiel a été retrouvé.
+
+9
+00:00:26,855 --> 00:00:28,725
+Voici l'histoire de son parcours.
+
+10
+00:00:33,975 --> 00:00:36,535
+Bernard Madoff n'était pas un inconnu à Wall Street.
+
+11
+00:00:36,535 --> 00:00:39,042
+Il avait présidé la bourse du Nasdaq.
+
+12
+00:00:39,402 --> 00:00:40,847
+Sa société avait deux faces.
+
+13
+00:00:40,847 --> 00:00:43,925
+L'une était une vraie activité de courtage, au grand jour.
+
+14
+00:00:44,285 --> 00:00:46,592
+L'autre gérait l'argent de clients privés.
+
+15
+00:00:46,592 --> 00:00:48,113
+Et cette face-là était le secret.
+
+16
+00:00:48,473 --> 00:00:51,049
+Au fil des ans, l'argent est venu de particuliers,
+
+17
+00:00:51,049 --> 00:00:53,919
+d'associations caritatives, de trusts, de fonds de pension et de fonds spéculatifs.
+
+18
+00:00:53,919 --> 00:00:56,085
+Certains, du monde entier.
+
+19
+00:00:56,445 --> 00:00:57,481
+Beaucoup ne l'ont jamais rencontré.
+
+20
+00:00:57,481 --> 00:01:00,973
+Ils étaient dans des fonds qui transmettaient discrètement leur argent à Madoff.
+
+21
+00:01:00,973 --> 00:01:02,991
+À Wall Street, on les appelait des fonds nourriciers.
+
+22
+00:01:03,351 --> 00:01:04,574
+Les clients lui envoyaient de l'argent.
+
+23
+00:01:04,574 --> 00:01:08,020
+Chaque mois, ils recevaient un relevé avec des opérations et des gains.
+
+24
+00:01:08,380 --> 00:01:11,026
+Marché en hausse, marché en baisse, les gains continuaient d'arriver.
+
+25
+00:01:11,026 --> 00:01:13,066
+Petits, réguliers et remarquablement lisses.
+
+26
+00:01:13,426 --> 00:01:16,309
+Mais, selon son propre plaidoyer de culpabilité, il n'y avait aucune opération.
+
+27
+00:01:16,669 --> 00:01:20,705
+L'argent des nouveaux clients servait simplement à payer ceux qui voulaient retirer le leur.
+
+28
+00:01:21,065 --> 00:01:22,284
+C'est une pyramide de Ponzi.
+
+29
+00:01:22,284 --> 00:01:26,274
+Ça marche tant que l'argent neuf entre plus vite que l'ancien ne sort.
+
+30
+00:01:26,634 --> 00:01:28,650
+Imaginez-le avec de petits chiffres.
+
+31
+00:01:28,650 --> 00:01:29,926
+Vous confiez 100 dollars.
+
+32
+00:01:29,926 --> 00:01:32,547
+Un an plus tard, votre relevé indique 110 dollars.
+
+33
+00:01:32,907 --> 00:01:36,467
+Si vous demandez votre argent, on vous paie avec les 100 dollars de la personne suivante.
+
+34
+00:01:36,827 --> 00:01:40,374
+Tant que la plupart laissent leur argent, personne ne remarque le trou.
+
+35
+00:01:40,734 --> 00:01:43,281
+Et chaque relevé faisait grossir la fortune sur papier.
+
+36
+00:01:43,281 --> 00:01:46,440
+Des gains jamais réalisés, sur des opérations qui n'ont jamais eu lieu.
+
+37
+00:01:46,800 --> 00:01:49,876
+Voilà comment 65 milliards de dollars sont apparus. Sur le papier.
+
+38
+00:01:52,376 --> 00:01:55,436
+Les rendements étaient si lisses que certains ont fait le calcul
+
+39
+00:01:55,436 --> 00:01:56,860
+et n'ont pas aimé le résultat.
+
+40
+00:01:57,220 --> 00:02:00,452
+L'un d'eux était un enquêteur spécialisé dans la fraude, Harry Markopolos.
+
+41
+00:02:00,812 --> 00:02:04,422
+Il a fait part de ses soupçons au gendarme boursier américain, la SEC.
+
+42
+00:02:04,422 --> 00:02:05,218
+Plus d'une fois.
+
+43
+00:02:05,578 --> 00:02:08,442
+Il a envoyé sa première alerte en 2000.
+
+44
+00:02:08,442 --> 00:02:10,043
+Puis de nouveau en 2001.
+
+45
+00:02:10,043 --> 00:02:12,570
+Puis une version plus longue en 2005.
+
+46
+00:02:12,930 --> 00:02:15,724
+Les deux premières versions de sa plainte ont été classées.
+
+47
+00:02:15,724 --> 00:02:17,705
+Seule la troisième a mené à une enquête.
+
+48
+00:02:18,065 --> 00:02:20,408
+Son titre ne laissait guère de place au doute.
+
+49
+00:02:20,408 --> 00:02:22,696
+Le plus grand fonds spéculatif du monde est une fraude.
+
+50
+00:02:23,056 --> 00:02:28,805
+Entre 1992 et 2008, la SEC a reçu six plaintes sérieuses au sujet de Madoff.
+
+51
+00:02:29,165 --> 00:02:32,378
+Elle a mené trois contrôles et deux enquêtes.
+
+52
+00:02:32,738 --> 00:02:37,952
+Et son propre inspecteur général a conclu plus tard qu'aucune enquête sérieuse et compétente n'avait été menée.
+
+53
+00:02:38,312 --> 00:02:40,927
+Les enquêteurs l'ont pris en flagrant mensonge, dit le rapport.
+
+54
+00:02:40,927 --> 00:02:43,751
+Mais ils n'ont jamais vérifié où se trouvaient réellement les opérations.
+
+55
+00:02:44,111 --> 00:02:47,970
+Une seule vérification auprès d'un tiers indépendant aurait montré qu'il n'y en avait aucune,
+
+56
+00:02:47,970 --> 00:02:48,790
+selon le rapport.
+
+57
+00:02:49,150 --> 00:02:51,486
+Et il restait un chiffre que personne n'a mis en regard.
+
+58
+00:02:51,846 --> 00:02:56,663
+En janvier 2008, sa société a déclaré à la SEC gérer environ 17 milliards de dollars.
+
+59
+00:02:56,663 --> 00:03:01,268
+En décembre, les relevés totalisaient près de quatre fois plus.
+
+60
+00:03:03,768 --> 00:03:06,503
+Ce qui y a finalement mis fin, ce n'est pas un régulateur.
+
+61
+00:03:06,503 --> 00:03:08,238
+C'est une crise financière.
+
+62
+00:03:08,598 --> 00:03:13,076
+Fin 2008, avec les marchés qui s'effondraient, les clients ont voulu récupérer leur argent.
+
+63
+00:03:13,076 --> 00:03:13,833
+Tous en même temps.
+
+64
+00:03:14,193 --> 00:03:18,181
+Selon la plainte du FBI, les demandes ont atteint environ 7 milliards de dollars.
+
+65
+00:03:18,541 --> 00:03:20,527
+Il n'y avait rien de tel sur le compte.
+
+66
+00:03:20,527 --> 00:03:23,297
+La machine avait besoin d'argent neuf, et l'argent neuf s'était tari.
+
+67
+00:03:23,657 --> 00:03:27,868
+Le 10 décembre, il a réuni des cadres de sa société, dont ses fils.
+
+68
+00:03:28,228 --> 00:03:29,505
+Il a dit qu'il était fini.
+
+69
+00:03:29,505 --> 00:03:30,996
+Que tout n'était qu'un gros mensonge.
+
+70
+00:03:30,996 --> 00:03:32,699
+En gros, une gigantesque pyramide de Ponzi.
+
+71
+00:03:33,059 --> 00:03:34,952
+Ses fils sont allés voir les autorités.
+
+72
+00:03:34,952 --> 00:03:37,762
+Le lendemain matin, des agents du FBI ont frappé à sa porte.
+
+73
+00:03:38,122 --> 00:03:41,000
+L'un d'eux a demandé s'il existait une explication innocente.
+
+74
+00:03:41,000 --> 00:03:43,198
+Il a répondu qu'il n'y avait aucune explication innocente.
+
+75
+00:03:43,558 --> 00:03:47,236
+En mars 2009, il a plaidé coupable de onze crimes fédéraux.
+
+76
+00:03:47,596 --> 00:03:50,728
+En juin, le juge l'a condamné à 150 ans.
+
+77
+00:03:50,728 --> 00:03:51,667
+Le maximum.
+
+78
+00:03:54,167 --> 00:03:55,989
+Alors, revenons à la question.
+
+79
+00:03:55,989 --> 00:03:58,102
+Où sont passés les 65 milliards de dollars ?
+
+80
+00:03:58,462 --> 00:04:01,397
+Commençons par le fait que l'essentiel n'a jamais été là.
+
+81
+00:04:01,397 --> 00:04:03,486
+C'étaient de faux gains, imprimés sur du papier.
+
+82
+00:04:03,846 --> 00:04:08,560
+L'argent réel, celui que les gens avaient vraiment déposé, était bien moindre.
+
+83
+00:04:08,560 --> 00:04:10,132
+Environ 17–20 milliards de dollars.
+
+84
+00:04:10,492 --> 00:04:13,266
+Et l'essentiel de cet argent réel n'a pas disparu non plus.
+
+85
+00:04:13,266 --> 00:04:13,776
+Il a circulé.
+
+86
+00:04:14,136 --> 00:04:17,538
+Pendant des décennies, il a été versé à des clients plus anciens.
+
+87
+00:04:17,538 --> 00:04:19,978
+Sous forme de retraits, de rendements, de gains.
+
+88
+00:04:20,338 --> 00:04:22,931
+Certains ont retiré bien plus qu'ils n'avaient jamais versé.
+
+89
+00:04:23,291 --> 00:04:24,835
+Ce qui a posé une question brutale.
+
+90
+00:04:24,835 --> 00:04:27,376
+Quand la société s'est effondrée, quel chiffre devait compter ?
+
+91
+00:04:27,736 --> 00:04:29,881
+Le solde du dernier relevé du client ?
+
+92
+00:04:29,881 --> 00:04:32,967
+Ou l'argent réellement versé, moins ce qu'il avait retiré ?
+
+93
+00:04:33,327 --> 00:04:34,841
+Le liquidateur a choisi l'argent réel.
+
+94
+00:04:34,841 --> 00:04:37,757
+De faux gains, a-t-il soutenu, ne sont une dette envers personne.
+
+95
+00:04:38,117 --> 00:04:42,694
+Des clients qui avaient cru des années à leurs relevés l'ont attaqué en justice.
+
+96
+00:04:42,694 --> 00:04:44,044
+Et en 2011, ils ont perdu.
+
+97
+00:04:44,404 --> 00:04:49,849
+La cour d'appel a jugé que payer les soldes des relevés reviendrait à traiter de faux gains sur papier comme réels.
+
+98
+00:04:50,209 --> 00:04:52,573
+Cette seule décision a coupé les victimes en deux.
+
+99
+00:04:52,573 --> 00:04:55,802
+Les perdants nets, qui avaient versé plus qu'ils n'avaient récupéré.
+
+100
+00:04:55,802 --> 00:04:58,108
+Et les gagnants nets, qui avaient retiré davantage.
+
+101
+00:04:58,468 --> 00:05:01,173
+Alors, après l'arrestation, un liquidateur nommé par le tribunal,
+
+102
+00:05:01,173 --> 00:05:03,303
+Irving Picard, s'est lancé à la poursuite de cet argent.
+
+103
+00:05:03,663 --> 00:05:06,275
+Il a poursuivi des banques, des fonds nourriciers et les gagnants nets.
+
+104
+00:05:06,275 --> 00:05:08,461
+Des gens qui, souvent sans le savoir,
+
+105
+00:05:08,461 --> 00:05:10,593
+avaient été payés avec l'argent des autres.
+
+106
+00:05:10,953 --> 00:05:15,548
+Le plus gros paiement est venu de la succession d'un des plus anciens clients de Madoff,
+
+107
+00:05:15,548 --> 00:05:16,297
+Jeffry Picower.
+
+108
+00:05:16,657 --> 00:05:18,176
+Picower était mort en 2009.
+
+109
+00:05:18,176 --> 00:05:22,124
+Au fil des ans, il avait retiré des milliards de ses comptes chez Madoff.
+
+110
+00:05:22,124 --> 00:05:24,432
+Il a affirmé n'avoir jamais rien su de la fraude.
+
+111
+00:05:24,792 --> 00:05:28,182
+En 2010, sa veuve a accepté de rendre 7,2 milliards de dollars.
+
+112
+00:05:28,182 --> 00:05:31,963
+Chaque centime qu'il avait reçu, selon les procureurs.
+
+113
+00:05:32,323 --> 00:05:35,872
+À l'époque, c'était la plus grosse confiscation de l'histoire des États-Unis.
+
+114
+00:05:36,232 --> 00:05:37,387
+Puis est venue la banque.
+
+115
+00:05:37,387 --> 00:05:40,061
+Le compte principal de Madoff était chez JPMorgan Chase.
+
+116
+00:05:40,421 --> 00:05:45,374
+En 2014, la banque a reconnu des défaillances dans ses contrôles anti-blanchiment
+
+117
+00:05:45,374 --> 00:05:47,716
+et a accepté une confiscation de 1,7 milliard de dollars.
+
+118
+00:05:48,076 --> 00:05:51,574
+Elle a en plus versé 543 millions de dollars au liquidateur.
+
+119
+00:05:51,934 --> 00:05:54,378
+Le total du liquidateur a continué de grimper.
+
+120
+00:05:54,378 --> 00:05:59,984
+Début 2026, il avait récupéré, ou obtenu un accord pour récupérer, environ 15,4 milliards de dollars.
+
+121
+00:06:00,344 --> 00:06:02,411
+Cet argent est reversé par tranches.
+
+122
+00:06:02,411 --> 00:06:08,958
+Début 2026, tous les comptes dont la créance allait jusqu'à environ 1,8 million de dollars avaient été remboursés intégralement.
+
+123
+00:06:09,318 --> 00:06:13,435
+Les comptes plus importants ont reçu environ 73 % de leur créance,
+
+124
+00:06:13,435 --> 00:06:16,303
+en plus d'une avance pouvant aller jusqu'à 500 000 dollars.
+
+125
+00:06:16,663 --> 00:06:20,660
+Et le coût de la liquidation n'est pas pris aux victimes.
+
+126
+00:06:20,660 --> 00:06:25,178
+Il est payé par la SIPC, l'organisme financé par le secteur qui protège les clients des courtiers.
+
+127
+00:06:25,538 --> 00:06:29,798
+Mais le liquidateur ne pouvait payer que ceux qui avaient un compte direct chez Madoff.
+
+128
+00:06:30,158 --> 00:06:33,980
+Sur environ 16 000 demandes, près des deux tiers ont été rejetées.
+
+129
+00:06:33,980 --> 00:06:38,567
+Ces gens avaient investi via des fonds nourriciers et d'autres véhicules, pas directement.
+
+130
+00:06:38,927 --> 00:06:41,882
+Le ministère de la Justice a donc créé un fonds distinct,
+
+131
+00:06:41,882 --> 00:06:44,233
+pour les victimes que le liquidateur ne pouvait pas atteindre.
+
+132
+00:06:44,233 --> 00:06:46,344
+Il a versé plus de 4,3 milliards de dollars.
+
+133
+00:06:46,704 --> 00:06:51,102
+L'argent est allé à 40 930 victimes dans 127 pays.
+
+134
+00:06:51,462 --> 00:06:54,338
+La plupart avaient perdu moins de 500 000 dollars.
+
+135
+00:06:54,698 --> 00:06:58,753
+Environ 2,2 milliards de dollars de ce fonds venaient de la même source qu'avant.
+
+136
+00:06:58,753 --> 00:06:59,903
+La succession Picower.
+
+137
+00:07:00,263 --> 00:07:04,192
+Ensemble, les deux programmes ont rendu environ 19 milliards de dollars.
+
+138
+00:07:04,552 --> 00:07:09,290
+Pour ces victimes du ministère de la Justice, cela a couvert environ 94 % de leurs pertes.
+
+139
+00:07:11,790 --> 00:07:15,821
+Selon le liquidateur, aucun recouvrement dans une pyramide de Ponzi n'en approche dans l'histoire,
+
+140
+00:07:15,821 --> 00:07:18,327
+ni en dollars ni en proportion de l'argent récupéré.
+
+141
+00:07:18,687 --> 00:07:20,449
+Ici, l'argent se cachait à la vue de tous.
+
+142
+00:07:20,449 --> 00:07:23,268
+Sur les comptes des gens qui avaient été payés avec.
+
+143
+00:07:23,628 --> 00:07:25,462
+Mais tout le monde n'a pas été remboursé en entier.
+
+144
+00:07:25,462 --> 00:07:29,475
+Des pertes jamais déclarées, des années d'attente, des familles brisées.
+
+145
+00:07:29,475 --> 00:07:30,851
+Rien de tout cela ne revient.
+
+146
+00:07:31,211 --> 00:07:34,633
+Bernard Madoff est mort en prison en avril 2021.
+
+147
+00:07:34,633 --> 00:07:35,411
+Il avait 82 ans.
+
+148
+00:07:35,771 --> 00:07:37,376
+Le recouvrement se poursuit.
+
+149
+00:07:37,376 --> 00:07:41,281
+À la date de cette vidéo, le liquidateur effectue encore des paiements.
+
+150
+00:07:45,181 --> 00:07:47,242
+Alors, où sont passés les 65 milliards de dollars ?
+
+151
+00:07:47,602 --> 00:07:51,175
+L'essentiel n'a jamais été que de l'encre, sur 4 800 relevés.
+
+152
+00:07:51,535 --> 00:07:54,349
+L'argent réel était passé de main en main.
+
+153
+00:07:54,349 --> 00:07:56,990
+Et, procès après procès, il a été repris.
+
+154
+00:07:57,350 --> 00:07:58,482
+C'était Siphon Files.
+
+155
+00:07:58,482 --> 00:08:01,502
+Chaque affirmation de cette vidéo est sourcée dans la description.

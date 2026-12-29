@@ -1,0 +1,619 @@
+1
+00:00:00,600 --> 00:00:07,558
+Pada 1 Desember 2008, sekitar 4.800 laporan rekening dikirim dari sebuah kantor di Midtown Manhattan.
+
+2
+00:00:07,918 --> 00:00:11,853
+Jika dijumlahkan, laporan itu menyebut para klien memiliki 64,8 miliar dolar.
+
+3
+00:00:12,213 --> 00:00:16,183
+Sepuluh hari kemudian, pria yang menandatanganinya berkata kepada putra-putranya bahwa semuanya adalah satu kebohongan besar.
+
+4
+00:00:16,543 --> 00:00:18,806
+Jadi, ke mana perginya 65 miliar dolar?
+
+5
+00:00:19,166 --> 00:00:21,989
+Jawaban jujurnya lebih aneh daripada perampokan mana pun.
+
+6
+00:00:21,989 --> 00:00:23,557
+Sebagian besar tidak pernah ada.
+
+7
+00:00:23,917 --> 00:00:25,466
+Lalu uang yang memang ada?
+
+8
+00:00:25,466 --> 00:00:26,855
+Sebagian besar sudah ditemukan.
+
+9
+00:00:26,855 --> 00:00:28,725
+Inilah kisah ke mana uang itu pergi.
+
+10
+00:00:33,975 --> 00:00:36,535
+Bernard Madoff bukan orang asing di Wall Street.
+
+11
+00:00:36,535 --> 00:00:39,042
+Ia pernah menjadi ketua bursa Nasdaq.
+
+12
+00:00:39,402 --> 00:00:40,847
+Perusahaannya punya dua sisi.
+
+13
+00:00:40,847 --> 00:00:43,925
+Satu adalah bisnis perdagangan sungguhan, dijalankan terbuka.
+
+14
+00:00:44,285 --> 00:00:46,592
+Yang lain mengelola uang klien pribadi.
+
+15
+00:00:46,592 --> 00:00:48,113
+Dan sisi itulah rahasianya.
+
+16
+00:00:48,473 --> 00:00:51,049
+Selama bertahun-tahun, uang datang dari perorangan,
+
+17
+00:00:51,049 --> 00:00:53,919
+lembaga amal, trust, dana pensiun, dan dana lindung nilai.
+
+18
+00:00:53,919 --> 00:00:56,085
+Sebagian dari seluruh dunia.
+
+19
+00:00:56,445 --> 00:00:57,481
+Banyak yang tidak pernah bertemu dengannya.
+
+20
+00:00:57,481 --> 00:01:00,973
+Mereka ada di dana yang diam-diam meneruskan uang mereka ke Madoff.
+
+21
+00:01:00,973 --> 00:01:02,991
+Wall Street menyebutnya feeder fund, dana pengumpan.
+
+22
+00:01:03,351 --> 00:01:04,574
+Klien mengirim uang kepadanya.
+
+23
+00:01:04,574 --> 00:01:08,020
+Setiap bulan, mereka menerima laporan berisi transaksi dan keuntungan.
+
+24
+00:01:08,380 --> 00:01:11,026
+Pasar naik atau turun, keuntungan terus datang.
+
+25
+00:01:11,026 --> 00:01:13,066
+Kecil, stabil, dan sangat mulus.
+
+26
+00:01:13,426 --> 00:01:16,309
+Tetapi menurut pengakuan bersalahnya sendiri, tidak ada transaksi.
+
+27
+00:01:16,669 --> 00:01:20,705
+Uang klien baru dipakai begitu saja untuk membayar klien yang ingin menarik dananya.
+
+28
+00:01:21,065 --> 00:01:22,284
+Itulah skema Ponzi.
+
+29
+00:01:22,284 --> 00:01:26,274
+Skema ini berjalan selama uang baru masuk lebih cepat daripada uang lama keluar.
+
+30
+00:01:26,634 --> 00:01:28,650
+Bayangkan dengan angka kecil.
+
+31
+00:01:28,650 --> 00:01:29,926
+Anda menyerahkan 100 dolar.
+
+32
+00:01:29,926 --> 00:01:32,547
+Setahun kemudian, laporan Anda menyebut 110 dolar.
+
+33
+00:01:32,907 --> 00:01:36,467
+Jika Anda meminta uang kembali, Anda dibayar dari 100 dolar milik orang berikutnya.
+
+34
+00:01:36,827 --> 00:01:40,374
+Selama kebanyakan orang membiarkan uangnya, tak ada yang melihat lubangnya.
+
+35
+00:01:40,734 --> 00:01:43,281
+Dan setiap laporan membuat kekayaan di atas kertas makin besar.
+
+36
+00:01:43,281 --> 00:01:46,440
+Keuntungan yang tak pernah dihasilkan, dari transaksi yang tak pernah terjadi.
+
+37
+00:01:46,800 --> 00:01:49,876
+Begitulah 65 miliar dolar muncul. Di atas kertas.
+
+38
+00:01:52,376 --> 00:01:55,436
+Imbal hasilnya begitu mulus sehingga beberapa orang menghitungnya
+
+39
+00:01:55,436 --> 00:01:56,860
+dan tidak suka hasilnya.
+
+40
+00:01:57,220 --> 00:02:00,452
+Salah satunya penyelidik penipuan bernama Harry Markopolos.
+
+41
+00:02:00,812 --> 00:02:04,422
+Ia membawa kecurigaannya ke komisi sekuritas AS, SEC.
+
+42
+00:02:04,422 --> 00:02:05,218
+Lebih dari sekali.
+
+43
+00:02:05,578 --> 00:02:08,442
+Ia mengirim peringatan pertamanya pada 2000.
+
+44
+00:02:08,442 --> 00:02:10,043
+Lalu lagi pada 2001.
+
+45
+00:02:10,043 --> 00:02:12,570
+Lalu versi yang lebih panjang pada 2005.
+
+46
+00:02:12,930 --> 00:02:15,724
+Dua versi pertama pengaduannya dikesampingkan.
+
+47
+00:02:15,724 --> 00:02:17,705
+Hanya yang ketiga yang berujung pada penyelidikan.
+
+48
+00:02:18,065 --> 00:02:20,408
+Judulnya nyaris tak menyisakan keraguan.
+
+49
+00:02:20,408 --> 00:02:22,696
+Dana Lindung Nilai Terbesar di Dunia Adalah Penipuan.
+
+50
+00:02:23,056 --> 00:02:28,805
+Antara 1992 dan 2008, SEC menerima enam pengaduan serius tentang Madoff.
+
+51
+00:02:29,165 --> 00:02:32,378
+SEC melakukan tiga pemeriksaan dan dua penyelidikan.
+
+52
+00:02:32,738 --> 00:02:37,952
+Dan inspektur jenderalnya sendiri kemudian menyimpulkan bahwa penyelidikan yang cermat dan kompeten tak pernah dilakukan.
+
+53
+00:02:38,312 --> 00:02:40,927
+Para penyelidik memergokinya berbohong, kata laporan itu.
+
+54
+00:02:40,927 --> 00:02:43,751
+Tetapi mereka tak pernah memeriksa di mana transaksinya sebenarnya.
+
+55
+00:02:44,111 --> 00:02:47,970
+Satu pengecekan ke pihak ketiga yang independen bisa menunjukkan bahwa transaksinya tidak ada,
+
+56
+00:02:47,970 --> 00:02:48,790
+menurut laporan itu.
+
+57
+00:02:49,150 --> 00:02:51,486
+Dan ada satu angka lagi yang tak pernah dibandingkan siapa pun.
+
+58
+00:02:51,846 --> 00:02:56,663
+Pada Januari 2008, perusahaannya melapor ke SEC bahwa ia mengelola sekitar 17 miliar dolar.
+
+59
+00:02:56,663 --> 00:03:01,268
+Desember itu, total laporan rekening hampir empat kali lipatnya.
+
+60
+00:03:03,768 --> 00:03:06,503
+Yang akhirnya menghentikan semuanya bukan regulator.
+
+61
+00:03:06,503 --> 00:03:08,238
+Melainkan krisis keuangan.
+
+62
+00:03:08,598 --> 00:03:13,076
+Akhir 2008, saat pasar runtuh, para klien ingin uangnya kembali.
+
+63
+00:03:13,076 --> 00:03:13,833
+Semuanya sekaligus.
+
+64
+00:03:14,193 --> 00:03:18,181
+Menurut pengaduan FBI, permintaan penarikan mencapai sekitar 7 miliar dolar.
+
+65
+00:03:18,541 --> 00:03:20,527
+Di rekening tak ada uang sebanyak itu.
+
+66
+00:03:20,527 --> 00:03:23,297
+Mesin itu butuh uang baru, dan uang baru sudah berhenti.
+
+67
+00:03:23,657 --> 00:03:27,868
+Pada 10 Desember, ia bertemu para petinggi perusahaannya, termasuk putra-putranya.
+
+68
+00:03:28,228 --> 00:03:29,505
+Ia berkata ia sudah tamat.
+
+69
+00:03:29,505 --> 00:03:30,996
+Bahwa semuanya satu kebohongan besar.
+
+70
+00:03:30,996 --> 00:03:32,699
+Pada dasarnya, sebuah skema Ponzi raksasa.
+
+71
+00:03:33,059 --> 00:03:34,952
+Putra-putranya melapor ke pihak berwenang.
+
+72
+00:03:34,952 --> 00:03:37,762
+Pagi berikutnya, agen FBI mengetuk pintunya.
+
+73
+00:03:38,122 --> 00:03:41,000
+Salah satu dari mereka bertanya apakah ada penjelasan yang tak bersalah.
+
+74
+00:03:41,000 --> 00:03:43,198
+Ia menjawab tidak ada penjelasan yang tak bersalah.
+
+75
+00:03:43,558 --> 00:03:47,236
+Pada Maret 2009, ia mengaku bersalah atas sebelas kejahatan federal.
+
+76
+00:03:47,596 --> 00:03:50,728
+Bulan Juni itu, hakim menjatuhkan hukuman 150 tahun.
+
+77
+00:03:50,728 --> 00:03:51,667
+Hukuman maksimum.
+
+78
+00:03:54,167 --> 00:03:55,989
+Jadi, kembali ke pertanyaan.
+
+79
+00:03:55,989 --> 00:03:58,102
+Ke mana perginya 65 miliar dolar itu?
+
+80
+00:03:58,462 --> 00:04:01,397
+Mulailah dari fakta bahwa sebagian besar tak pernah ada di sana.
+
+81
+00:04:01,397 --> 00:04:03,486
+Itu keuntungan palsu, dicetak di atas kertas.
+
+82
+00:04:03,846 --> 00:04:08,560
+Uang sungguhan, yang benar-benar disetor orang, jauh lebih kecil.
+
+83
+00:04:08,560 --> 00:04:10,132
+Sekitar 17–20 miliar dolar.
+
+84
+00:04:10,492 --> 00:04:13,266
+Dan sebagian besar uang sungguhan itu juga tidak lenyap.
+
+85
+00:04:13,266 --> 00:04:13,776
+Uang itu berpindah.
+
+86
+00:04:14,136 --> 00:04:17,538
+Selama puluhan tahun, uang itu dibayarkan ke klien terdahulu.
+
+87
+00:04:17,538 --> 00:04:19,978
+Sebagai penarikan, imbal hasil, dan keuntungan.
+
+88
+00:04:20,338 --> 00:04:22,931
+Sebagian menarik jauh lebih banyak daripada yang pernah mereka setor.
+
+89
+00:04:23,291 --> 00:04:24,835
+Hal ini memunculkan pertanyaan yang kejam.
+
+90
+00:04:24,835 --> 00:04:27,376
+Saat perusahaan runtuh, angka mana yang dihitung?
+
+91
+00:04:27,736 --> 00:04:29,881
+Saldo di laporan terakhir klien?
+
+92
+00:04:29,881 --> 00:04:32,967
+Atau uang yang benar-benar disetor, dikurangi yang ditarik?
+
+93
+00:04:33,327 --> 00:04:34,841
+Kurator memilih uang sungguhan.
+
+94
+00:04:34,841 --> 00:04:37,757
+Keuntungan palsu, katanya, bukan uang yang terutang kepada siapa pun.
+
+95
+00:04:38,117 --> 00:04:42,694
+Klien yang bertahun-tahun memercayai laporan mereka menggugatnya ke pengadilan.
+
+96
+00:04:42,694 --> 00:04:44,044
+Dan pada 2011, mereka kalah.
+
+97
+00:04:44,404 --> 00:04:49,849
+Pengadilan banding menyatakan bahwa membayar saldo laporan berarti menganggap keuntungan fiktif di atas kertas sebagai nyata.
+
+98
+00:04:50,209 --> 00:04:52,573
+Satu putusan itu membelah korban menjadi dua.
+
+99
+00:04:52,573 --> 00:04:55,802
+Pihak yang rugi bersih, yang menyetor lebih banyak daripada yang mereka terima kembali.
+
+100
+00:04:55,802 --> 00:04:58,108
+Dan pihak yang untung bersih, yang menarik lebih banyak.
+
+101
+00:04:58,468 --> 00:05:01,173
+Maka setelah penangkapan, seorang kurator yang ditunjuk pengadilan,
+
+102
+00:05:01,173 --> 00:05:03,303
+Irving Picard, mengejar uang itu.
+
+103
+00:05:03,663 --> 00:05:06,275
+Ia menggugat bank, dana pengumpan, dan pihak yang untung bersih.
+
+104
+00:05:06,275 --> 00:05:08,461
+Orang-orang yang, sering tanpa sadar,
+
+105
+00:05:08,461 --> 00:05:10,593
+telah dibayar dengan uang orang lain.
+
+106
+00:05:10,953 --> 00:05:15,548
+Pembayaran tunggal terbesar datang dari harta warisan salah satu klien terlama Madoff,
+
+107
+00:05:15,548 --> 00:05:16,297
+Jeffry Picower.
+
+108
+00:05:16,657 --> 00:05:18,176
+Picower meninggal pada 2009.
+
+109
+00:05:18,176 --> 00:05:22,124
+Selama bertahun-tahun, ia menarik miliaran dari rekeningnya di Madoff.
+
+110
+00:05:22,124 --> 00:05:24,432
+Ia berkata tak pernah tahu soal penipuan itu.
+
+111
+00:05:24,792 --> 00:05:28,182
+Pada 2010, jandanya setuju mengembalikan 7,2 miliar dolar.
+
+112
+00:05:28,182 --> 00:05:31,963
+Setiap sen yang pernah ia terima, menurut jaksa.
+
+113
+00:05:32,323 --> 00:05:35,872
+Saat itu, itulah penyitaan terbesar dalam sejarah Amerika.
+
+114
+00:05:36,232 --> 00:05:37,387
+Lalu giliran bank.
+
+115
+00:05:37,387 --> 00:05:40,061
+Rekening utama Madoff ada di JPMorgan Chase.
+
+116
+00:05:40,421 --> 00:05:45,374
+Pada 2014, bank itu mengakui kelemahan dalam pengendalian antipencucian uang
+
+117
+00:05:45,374 --> 00:05:47,716
+dan setuju menyerahkan 1,7 miliar dolar.
+
+118
+00:05:48,076 --> 00:05:51,574
+Bank itu juga membayar kurator 543 juta dolar lagi.
+
+119
+00:05:51,934 --> 00:05:54,378
+Total kurator terus naik.
+
+120
+00:05:54,378 --> 00:05:59,984
+Hingga awal 2026, ia telah memulihkan, atau sepakat memulihkan, sekitar 15,4 miliar dolar.
+
+121
+00:06:00,344 --> 00:06:02,411
+Uang itu dibayarkan bertahap.
+
+122
+00:06:02,411 --> 00:06:08,958
+Hingga awal 2026, semua rekening dengan klaim hingga sekitar 1,8 juta dolar telah dibayar penuh.
+
+123
+00:06:09,318 --> 00:06:13,435
+Rekening yang lebih besar menerima sekitar 73% dari klaimnya,
+
+124
+00:06:13,435 --> 00:06:16,303
+ditambah uang muka hingga 500.000 dolar.
+
+125
+00:06:16,663 --> 00:06:20,660
+Dan biaya likuidasi tidak diambil dari korban.
+
+126
+00:06:20,660 --> 00:06:25,178
+Biaya itu dibayar SIPC, lembaga yang didanai industri untuk melindungi nasabah pialang.
+
+127
+00:06:25,538 --> 00:06:29,798
+Tetapi kurator hanya bisa membayar orang yang punya rekening langsung di perusahaan Madoff.
+
+128
+00:06:30,158 --> 00:06:33,980
+Dari sekitar 16.000 klaim, sekitar dua pertiganya ditolak.
+
+129
+00:06:33,980 --> 00:06:38,567
+Mereka berinvestasi lewat dana pengumpan dan sarana lain, bukan langsung.
+
+130
+00:06:38,927 --> 00:06:41,882
+Maka Departemen Kehakiman membentuk dana terpisah,
+
+131
+00:06:41,882 --> 00:06:44,233
+untuk korban yang tak bisa dijangkau kurator.
+
+132
+00:06:44,233 --> 00:06:46,344
+Dana itu membayarkan lebih dari 4,3 miliar dolar.
+
+133
+00:06:46,704 --> 00:06:51,102
+Uang itu sampai ke 40.930 korban di 127 negara.
+
+134
+00:06:51,462 --> 00:06:54,338
+Sebagian besar kehilangan kurang dari 500.000 dolar.
+
+135
+00:06:54,698 --> 00:06:58,753
+Sekitar 2,2 miliar dolar dari dana itu berasal dari tempat yang sama seperti sebelumnya.
+
+136
+00:06:58,753 --> 00:06:59,903
+Harta warisan Picower.
+
+137
+00:07:00,263 --> 00:07:04,192
+Bersama-sama, kedua program telah mengembalikan sekitar 19 miliar dolar.
+
+138
+00:07:04,552 --> 00:07:09,290
+Bagi korban Departemen Kehakiman itu, jumlah ini menutup sekitar 94% kerugian mereka.
+
+139
+00:07:11,790 --> 00:07:15,821
+Menurut kurator, tak ada pemulihan skema Ponzi dalam sejarah yang mendekatinya,
+
+140
+00:07:15,821 --> 00:07:18,327
+baik dalam dolar maupun dalam porsi uang yang dipulihkan.
+
+141
+00:07:18,687 --> 00:07:20,449
+Di sini, uang itu tersembunyi di depan mata.
+
+142
+00:07:20,449 --> 00:07:23,268
+Di rekening orang-orang yang dibayar dengan uang itu.
+
+143
+00:07:23,628 --> 00:07:25,462
+Tetapi tidak semua orang mendapat ganti rugi penuh.
+
+144
+00:07:25,462 --> 00:07:29,475
+Kerugian yang tak pernah dilaporkan, bertahun-tahun menunggu, keluarga yang hancur.
+
+145
+00:07:29,475 --> 00:07:30,851
+Semua itu tak akan kembali.
+
+146
+00:07:31,211 --> 00:07:34,633
+Bernard Madoff meninggal di penjara pada April 2021.
+
+147
+00:07:34,633 --> 00:07:35,411
+Usianya 82 tahun.
+
+148
+00:07:35,771 --> 00:07:37,376
+Pemulihan masih berjalan.
+
+149
+00:07:37,376 --> 00:07:41,281
+Per tanggal video ini dibuat, kurator masih melakukan pembayaran.
+
+150
+00:07:45,181 --> 00:07:47,242
+Jadi, ke mana perginya 65 miliar dolar itu?
+
+151
+00:07:47,602 --> 00:07:51,175
+Sebagian besar hanyalah tinta, di atas 4.800 laporan rekening.
+
+152
+00:07:51,535 --> 00:07:54,349
+Uang sungguhannya telah berpindah dari tangan ke tangan.
+
+153
+00:07:54,349 --> 00:07:56,990
+Dan, gugatan demi gugatan, uang itu diambil kembali.
+
+154
+00:07:57,350 --> 00:07:58,482
+Ini Siphon Files.
+
+155
+00:07:58,482 --> 00:08:01,502
+Setiap klaim dalam video ini bersumber di deskripsi.

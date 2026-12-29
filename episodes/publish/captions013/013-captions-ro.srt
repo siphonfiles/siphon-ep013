@@ -1,0 +1,619 @@
+1
+00:00:00,600 --> 00:00:07,558
+Pe 1 decembrie 2008, aproximativ 4.800 de extrase de cont au plecat dintr-un birou din Midtown Manhattan.
+
+2
+00:00:07,918 --> 00:00:11,853
+Adunate, spuneau că clienții dețin 64,8 miliarde de dolari.
+
+3
+00:00:12,213 --> 00:00:16,183
+Zece zile mai târziu, omul care le semnase le-a spus fiilor lui că totul era o mare minciună.
+
+4
+00:00:16,543 --> 00:00:18,806
+Deci unde s-au dus 65 de miliarde de dolari?
+
+5
+00:00:19,166 --> 00:00:21,989
+Răspunsul sincer e mai ciudat decât orice jaf.
+
+6
+00:00:21,989 --> 00:00:23,557
+Cea mai mare parte n-a existat niciodată.
+
+7
+00:00:23,917 --> 00:00:25,466
+Iar banii care au existat?
+
+8
+00:00:25,466 --> 00:00:26,855
+Cei mai mulți au fost găsiți.
+
+9
+00:00:26,855 --> 00:00:28,725
+Asta e povestea drumului lor.
+
+10
+00:00:33,975 --> 00:00:36,535
+Bernard Madoff nu era un necunoscut pe Wall Street.
+
+11
+00:00:36,535 --> 00:00:39,042
+Fusese președintele bursei Nasdaq.
+
+12
+00:00:39,402 --> 00:00:40,847
+Firma lui avea două părți.
+
+13
+00:00:40,847 --> 00:00:43,925
+Una era o afacere reală de tranzacționare, la vedere.
+
+14
+00:00:44,285 --> 00:00:46,592
+Cealaltă administra banii unor clienți privați.
+
+15
+00:00:46,592 --> 00:00:48,113
+Iar partea asta era secretul.
+
+16
+00:00:48,473 --> 00:00:51,049
+De-a lungul anilor, banii au venit de la persoane fizice,
+
+17
+00:00:51,049 --> 00:00:53,919
+organizații caritabile, trusturi, fonduri de pensii și fonduri de hedging.
+
+18
+00:00:53,919 --> 00:00:56,085
+Unii, din toată lumea.
+
+19
+00:00:56,445 --> 00:00:57,481
+Mulți nu l-au întâlnit niciodată.
+
+20
+00:00:57,481 --> 00:01:00,973
+Erau în fonduri care îi trimiteau discret banii lui Madoff.
+
+21
+00:01:00,973 --> 00:01:02,991
+Pe Wall Street li se spunea fonduri de alimentare.
+
+22
+00:01:03,351 --> 00:01:04,574
+Clienții îi trimiteau bani.
+
+23
+00:01:04,574 --> 00:01:08,020
+În fiecare lună primeau un extras cu tranzacții și profituri.
+
+24
+00:01:08,380 --> 00:01:11,026
+Piață pe creștere, piață pe scădere, câștigurile tot veneau.
+
+25
+00:01:11,026 --> 00:01:13,066
+Mici, constante și remarcabil de liniștite.
+
+26
+00:01:13,426 --> 00:01:16,309
+Dar, după propria lui pledoarie de vinovăție, nu existau tranzacții.
+
+27
+00:01:16,669 --> 00:01:20,705
+Banii clienților noi erau folosiți pur și simplu ca să-i plătească pe cei care voiau să retragă.
+
+28
+00:01:21,065 --> 00:01:22,284
+Asta e o schemă Ponzi.
+
+29
+00:01:22,284 --> 00:01:26,274
+Merge cât timp banii noi intră mai repede decât ies banii vechi.
+
+30
+00:01:26,634 --> 00:01:28,650
+Imaginați-vă cu sume mici.
+
+31
+00:01:28,650 --> 00:01:29,926
+Dați 100 de dolari.
+
+32
+00:01:29,926 --> 00:01:32,547
+Peste un an, extrasul spune 110 dolari.
+
+33
+00:01:32,907 --> 00:01:36,467
+Dacă vreți banii înapoi, sunt plătiți din cei 100 de dolari ai următorului om.
+
+34
+00:01:36,827 --> 00:01:40,374
+Cât timp majoritatea își lasă banii acolo, nimeni nu observă gaura.
+
+35
+00:01:40,734 --> 00:01:43,281
+Și fiecare extras făcea averea de pe hârtie tot mai mare.
+
+36
+00:01:43,281 --> 00:01:46,440
+Profituri care n-au fost câștigate niciodată, din tranzacții care n-au avut loc niciodată.
+
+37
+00:01:46,800 --> 00:01:49,876
+Așa au apărut 65 de miliarde de dolari. Pe hârtie.
+
+38
+00:01:52,376 --> 00:01:55,436
+Randamentele erau atât de netede încât unii au făcut calculul
+
+39
+00:01:55,436 --> 00:01:56,860
+și nu le-a plăcut rezultatul.
+
+40
+00:01:57,220 --> 00:02:00,452
+Unul dintre ei era un investigator de fraude pe nume Harry Markopolos.
+
+41
+00:02:00,812 --> 00:02:04,422
+A mers la Comisia pentru Valori Mobiliare și Burse (SEC) cu suspiciunile lui.
+
+42
+00:02:04,422 --> 00:02:05,218
+Nu o singură dată.
+
+43
+00:02:05,578 --> 00:02:08,442
+Primul avertisment l-a trimis în 2000.
+
+44
+00:02:08,442 --> 00:02:10,043
+Apoi din nou în 2001.
+
+45
+00:02:10,043 --> 00:02:12,570
+Apoi o versiune mai lungă în 2005.
+
+46
+00:02:12,930 --> 00:02:15,724
+Primele două versiuni ale plângerii au fost lăsate deoparte.
+
+47
+00:02:15,724 --> 00:02:17,705
+Abia a treia a dus la o anchetă.
+
+48
+00:02:18,065 --> 00:02:20,408
+Titlul nu lăsa loc de îndoială.
+
+49
+00:02:20,408 --> 00:02:22,696
+Cel mai mare fond de hedging din lume este o fraudă.
+
+50
+00:02:23,056 --> 00:02:28,805
+Între 1992 și 2008, SEC a primit șase plângeri serioase despre Madoff.
+
+51
+00:02:29,165 --> 00:02:32,378
+A făcut trei inspecții și două anchete.
+
+52
+00:02:32,738 --> 00:02:37,952
+Iar propriul inspector general a concluzionat mai târziu că nu s-a făcut niciodată o anchetă temeinică și competentă.
+
+53
+00:02:38,312 --> 00:02:40,927
+Anchetatorii l-au prins cu minciuni, spune raportul.
+
+54
+00:02:40,927 --> 00:02:43,751
+Dar n-au verificat niciodată unde erau de fapt tranzacțiile.
+
+55
+00:02:44,111 --> 00:02:47,970
+O singură verificare la o terță parte independentă ar fi arătat că nu existau,
+
+56
+00:02:47,970 --> 00:02:48,790
+a constatat raportul.
+
+57
+00:02:49,150 --> 00:02:51,486
+Și mai era un număr pe care nu l-a pus nimeni alături.
+
+58
+00:02:51,846 --> 00:02:56,663
+În ianuarie 2008, firma lui i-a spus SEC că administra aproximativ 17 miliarde de dolari.
+
+59
+00:02:56,663 --> 00:03:01,268
+În decembrie, extrasele însumau aproape de patru ori mai mult.
+
+60
+00:03:03,768 --> 00:03:06,503
+Ce a pus capăt de fapt nu a fost un regulator.
+
+61
+00:03:06,503 --> 00:03:08,238
+A fost o criză financiară.
+
+62
+00:03:08,598 --> 00:03:13,076
+La sfârșitul lui 2008, cu piețele prăbușindu-se, clienții și-au cerut banii înapoi.
+
+63
+00:03:13,076 --> 00:03:13,833
+Toți deodată.
+
+64
+00:03:14,193 --> 00:03:18,181
+Potrivit plângerii FBI, cererile ajunseseră la aproximativ 7 miliarde de dolari.
+
+65
+00:03:18,541 --> 00:03:20,527
+În cont nu era nimic de felul ăsta.
+
+66
+00:03:20,527 --> 00:03:23,297
+Mașinăria avea nevoie de bani noi, iar banii noi se opriseră.
+
+67
+00:03:23,657 --> 00:03:27,868
+Pe 10 decembrie s-a întâlnit cu oameni din conducerea firmei, printre care fiii lui.
+
+68
+00:03:28,228 --> 00:03:29,505
+A spus că s-a terminat.
+
+69
+00:03:29,505 --> 00:03:30,996
+Că totul era o mare minciună.
+
+70
+00:03:30,996 --> 00:03:32,699
+Practic, o uriașă schemă Ponzi.
+
+71
+00:03:33,059 --> 00:03:34,952
+Fiii lui au mers la autorități.
+
+72
+00:03:34,952 --> 00:03:37,762
+A doua zi dimineață, agenții FBI i-au bătut la ușă.
+
+73
+00:03:38,122 --> 00:03:41,000
+Unul dintre ei l-a întrebat dacă există o explicație nevinovată.
+
+74
+00:03:41,000 --> 00:03:43,198
+A spus că nu există nicio explicație nevinovată.
+
+75
+00:03:43,558 --> 00:03:47,236
+În martie 2009 a pledat vinovat pentru unsprezece infracțiuni federale.
+
+76
+00:03:47,596 --> 00:03:50,728
+În iunie, judecătorul i-a dat 150 de ani.
+
+77
+00:03:50,728 --> 00:03:51,667
+Maximul.
+
+78
+00:03:54,167 --> 00:03:55,989
+Deci, înapoi la întrebare.
+
+79
+00:03:55,989 --> 00:03:58,102
+Unde s-au dus cele 65 de miliarde de dolari?
+
+80
+00:03:58,462 --> 00:04:01,397
+Începeți cu faptul că cea mai mare parte n-a fost niciodată acolo.
+
+81
+00:04:01,397 --> 00:04:03,486
+Era profit fals, tipărit pe hârtie.
+
+82
+00:04:03,846 --> 00:04:08,560
+Banii reali, cei depuși efectiv de oameni, erau mult mai puțini.
+
+83
+00:04:08,560 --> 00:04:10,132
+Aproximativ 17–20 de miliarde de dolari.
+
+84
+00:04:10,492 --> 00:04:13,266
+Și nici cea mai mare parte din banii reali nu a dispărut.
+
+85
+00:04:13,266 --> 00:04:13,776
+S-a mutat.
+
+86
+00:04:14,136 --> 00:04:17,538
+De-a lungul deceniilor, a fost plătită clienților mai vechi.
+
+87
+00:04:17,538 --> 00:04:19,978
+Ca retrageri, ca randamente, ca profit.
+
+88
+00:04:20,338 --> 00:04:22,931
+Unii au scos mult mai mult decât puseseră vreodată.
+
+89
+00:04:23,291 --> 00:04:24,835
+Ceea ce a ridicat o întrebare dură.
+
+90
+00:04:24,835 --> 00:04:27,376
+Când firma s-a prăbușit, care număr trebuia să conteze?
+
+91
+00:04:27,736 --> 00:04:29,881
+Soldul de pe ultimul extras al clientului?
+
+92
+00:04:29,881 --> 00:04:32,967
+Sau banii puși efectiv, minus ce au scos?
+
+93
+00:04:33,327 --> 00:04:34,841
+Lichidatorul a ales banii.
+
+94
+00:04:34,841 --> 00:04:37,757
+Profitul fals, a susținut el, nu e o sumă datorată cuiva.
+
+95
+00:04:38,117 --> 00:04:42,694
+Clienți care crezuseră ani la rând în extrasele lor l-au dat în judecată.
+
+96
+00:04:42,694 --> 00:04:44,044
+Și în 2011 au pierdut.
+
+97
+00:04:44,404 --> 00:04:49,849
+Curtea de apel a spus că plata soldurilor de pe extrase ar trata profiturile fictive de pe hârtie ca reale.
+
+98
+00:04:50,209 --> 00:04:52,573
+Hotărârea asta a împărțit victimele în două.
+
+99
+00:04:52,573 --> 00:04:55,802
+Perdanții neți, care puseseră mai mult decât primiseră înapoi.
+
+100
+00:04:55,802 --> 00:04:58,108
+Și câștigătorii neți, care scoseseră mai mult.
+
+101
+00:04:58,468 --> 00:05:01,173
+Așa că, după arestare, un lichidator numit de instanță,
+
+102
+00:05:01,173 --> 00:05:03,303
+Irving Picard, a pornit după acești bani.
+
+103
+00:05:03,663 --> 00:05:06,275
+A dat în judecată bănci, fonduri de alimentare și câștigătorii neți.
+
+104
+00:05:06,275 --> 00:05:08,461
+Oameni care, adesea fără să știe,
+
+105
+00:05:08,461 --> 00:05:10,593
+fuseseră plătiți cu banii altora.
+
+106
+00:05:10,953 --> 00:05:15,548
+Cea mai mare plată a venit din averea unuia dintre cei mai vechi clienți ai lui Madoff,
+
+107
+00:05:15,548 --> 00:05:16,297
+Jeffry Picower.
+
+108
+00:05:16,657 --> 00:05:18,176
+Picower murise în 2009.
+
+109
+00:05:18,176 --> 00:05:22,124
+De-a lungul anilor scosese miliarde din conturile de la Madoff.
+
+110
+00:05:22,124 --> 00:05:24,432
+A spus că n-a știut niciodată de fraudă.
+
+111
+00:05:24,792 --> 00:05:28,182
+În 2010, văduva lui a acceptat să returneze 7,2 miliarde de dolari.
+
+112
+00:05:28,182 --> 00:05:31,963
+Fiecare bănuț primit de el, potrivit procurorilor.
+
+113
+00:05:32,323 --> 00:05:35,872
+La acea vreme, a fost cea mai mare confiscare din istoria Americii.
+
+114
+00:05:36,232 --> 00:05:37,387
+Apoi a venit banca.
+
+115
+00:05:37,387 --> 00:05:40,061
+Contul principal al lui Madoff era la JPMorgan Chase.
+
+116
+00:05:40,421 --> 00:05:45,374
+În 2014, banca a recunoscut deficiențe în controalele anti-spălare de bani
+
+117
+00:05:45,374 --> 00:05:47,716
+și a acceptat confiscarea a 1,7 miliarde de dolari.
+
+118
+00:05:48,076 --> 00:05:51,574
+I-a mai plătit lichidatorului încă 543 de milioane de dolari pe deasupra.
+
+119
+00:05:51,934 --> 00:05:54,378
+Totalul lichidatorului a tot crescut.
+
+120
+00:05:54,378 --> 00:05:59,984
+La începutul lui 2026 recuperase sau convenise să recupereze aproximativ 15,4 miliarde de dolari.
+
+121
+00:06:00,344 --> 00:06:02,411
+Banii aceștia se plătesc în tranșe.
+
+122
+00:06:02,411 --> 00:06:08,958
+La începutul lui 2026, toate conturile cu creanțe de până la aproximativ 1,8 milioane de dolari au fost plătite integral.
+
+123
+00:06:09,318 --> 00:06:13,435
+Conturile mai mari au primit aproximativ 73% din creanțe,
+
+124
+00:06:13,435 --> 00:06:16,303
+pe lângă un avans de până la 500.000 de dolari.
+
+125
+00:06:16,663 --> 00:06:20,660
+Iar costul lichidării nu se ia de la victime.
+
+126
+00:06:20,660 --> 00:06:25,178
+Îl plătește SIPC, organismul finanțat de industrie care protejează clienții firmelor de brokeraj.
+
+127
+00:06:25,538 --> 00:06:29,798
+Dar lichidatorul putea plăti doar oamenii care aveau conturi direct la firma lui Madoff.
+
+128
+00:06:30,158 --> 00:06:33,980
+Din aproximativ 16.000 de cereri, circa două treimi au fost respinse.
+
+129
+00:06:33,980 --> 00:06:38,567
+Investiseră prin fonduri de alimentare și alte vehicule, nu direct.
+
+130
+00:06:38,927 --> 00:06:41,882
+Așa că Departamentul de Justiție a creat un fond separat,
+
+131
+00:06:41,882 --> 00:06:44,233
+pentru victimele la care lichidatorul nu putea ajunge.
+
+132
+00:06:44,233 --> 00:06:46,344
+A plătit peste 4,3 miliarde de dolari.
+
+133
+00:06:46,704 --> 00:06:51,102
+Au ajuns la 40.930 de victime din 127 de țări.
+
+134
+00:06:51,462 --> 00:06:54,338
+Cei mai mulți pierduseră sub 500.000 de dolari.
+
+135
+00:06:54,698 --> 00:06:58,753
+Aproximativ 2,2 miliarde de dolari din fond au venit din același loc ca înainte.
+
+136
+00:06:58,753 --> 00:06:59,903
+Averea Picower.
+
+137
+00:07:00,263 --> 00:07:04,192
+Împreună, cele două programe au returnat în jur de 19 miliarde de dolari.
+
+138
+00:07:04,552 --> 00:07:09,290
+Pentru victimele Departamentului de Justiție, asta a acoperit aproximativ 94% din ce pierduseră.
+
+139
+00:07:11,790 --> 00:07:15,821
+Potrivit lichidatorului, nicio recuperare dintr-o schemă Ponzi din istorie nu se apropie,
+
+140
+00:07:15,821 --> 00:07:18,327
+nici ca sumă, nici ca proporție din banii recuperați.
+
+141
+00:07:18,687 --> 00:07:20,449
+Aici, banii stăteau la vedere.
+
+142
+00:07:20,449 --> 00:07:23,268
+În conturile oamenilor care fuseseră plătiți cu ei.
+
+143
+00:07:23,628 --> 00:07:25,462
+Dar nu toată lumea a fost despăgubită complet.
+
+144
+00:07:25,462 --> 00:07:29,475
+Pierderi nedeclarate niciodată, ani de așteptare, familii destrămate.
+
+145
+00:07:29,475 --> 00:07:30,851
+Nimic din toate astea nu se mai întoarce.
+
+146
+00:07:31,211 --> 00:07:34,633
+Bernard Madoff a murit în închisoare în aprilie 2021.
+
+147
+00:07:34,633 --> 00:07:35,411
+Avea 82 de ani.
+
+148
+00:07:35,771 --> 00:07:37,376
+Recuperarea continuă.
+
+149
+00:07:37,376 --> 00:07:41,281
+La data realizării acestui video, lichidatorul încă face plăți.
+
+150
+00:07:45,181 --> 00:07:47,242
+Deci unde s-au dus cele 65 de miliarde de dolari?
+
+151
+00:07:47,602 --> 00:07:51,175
+Cea mai mare parte n-a fost decât cerneală, pe 4.800 de extrase.
+
+152
+00:07:51,535 --> 00:07:54,349
+Banii reali trecuseră din mână în mână.
+
+153
+00:07:54,349 --> 00:07:56,990
+Și, proces după proces, au fost luați înapoi.
+
+154
+00:07:57,350 --> 00:07:58,482
+Acesta este Siphon Files.
+
+155
+00:07:58,482 --> 00:08:01,502
+Fiecare afirmație din acest video are sursa în descriere.

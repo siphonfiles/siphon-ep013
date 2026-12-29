@@ -1,0 +1,619 @@
+1
+00:00:00,600 --> 00:00:07,558
+1 Aralık 2008'de Midtown Manhattan'daki bir ofisten yaklaşık 4.800 hesap ekstresi gönderildi.
+
+2
+00:00:07,918 --> 00:00:11,853
+Toplandığında, müşterilerin 64,8 milyar dolarının olduğu yazıyordu.
+
+3
+00:00:12,213 --> 00:00:16,183
+On gün sonra, onları imzalayan adam oğullarına her şeyin büyük bir yalan olduğunu söyledi.
+
+4
+00:00:16,543 --> 00:00:18,806
+Peki 65 milyar dolar nereye gitti?
+
+5
+00:00:19,166 --> 00:00:21,989
+Dürüst cevap, herhangi bir soygundan daha tuhaf.
+
+6
+00:00:21,989 --> 00:00:23,557
+Çoğu hiç var olmadı.
+
+7
+00:00:23,917 --> 00:00:25,466
+Ya var olan para?
+
+8
+00:00:25,466 --> 00:00:26,855
+Çoğu bulundu.
+
+9
+00:00:26,855 --> 00:00:28,725
+Bu, onun nereye gittiğinin hikâyesi.
+
+10
+00:00:33,975 --> 00:00:36,535
+Bernard Madoff, Wall Street'te bir yabancı değildi.
+
+11
+00:00:36,535 --> 00:00:39,042
+Nasdaq borsasının başkanlığını yapmıştı.
+
+12
+00:00:39,402 --> 00:00:40,847
+Şirketinin iki yüzü vardı.
+
+13
+00:00:40,847 --> 00:00:43,925
+Biri gerçek, açık yürütülen bir alım satım işiydi.
+
+14
+00:00:44,285 --> 00:00:46,592
+Diğeri özel müşterilerin parasını yönetiyordu.
+
+15
+00:00:46,592 --> 00:00:48,113
+Ve sır o taraftaydı.
+
+16
+00:00:48,473 --> 00:00:51,049
+Yıllar içinde para bireylerden,
+
+17
+00:00:51,049 --> 00:00:53,919
+hayır kurumlarından, vakıflardan, emeklilik fonlarından ve hedge fonlardan geldi.
+
+18
+00:00:53,919 --> 00:00:56,085
+Bazıları dünyanın dört bir yanından.
+
+19
+00:00:56,445 --> 00:00:57,481
+Çoğu onunla hiç tanışmadı.
+
+20
+00:00:57,481 --> 00:01:00,973
+Paralarını sessizce Madoff'a aktaran fonlardaydılar.
+
+21
+00:01:00,973 --> 00:01:02,991
+Wall Street bunlara besleyici fonlar diyordu.
+
+22
+00:01:03,351 --> 00:01:04,574
+Müşteriler ona para gönderdi.
+
+23
+00:01:04,574 --> 00:01:08,020
+Her ay işlemleri ve kârları gösteren bir ekstre aldılar.
+
+24
+00:01:08,380 --> 00:01:11,026
+Piyasa yükselse de düşse de kazançlar gelmeye devam etti.
+
+25
+00:01:11,026 --> 00:01:13,066
+Küçük, istikrarlı ve şaşırtıcı derecede düzgün.
+
+26
+00:01:13,426 --> 00:01:16,309
+Ama kendi suç ikrarına göre hiçbir işlem yoktu.
+
+27
+00:01:16,669 --> 00:01:20,705
+Yeni müşterilerin parası, çıkmak isteyenlere ödeme yapmak için kullanılıyordu.
+
+28
+00:01:21,065 --> 00:01:22,284
+Buna Ponzi şeması denir.
+
+29
+00:01:22,284 --> 00:01:26,274
+Yeni para, eski paranın çıktığından hızlı girdiği sürece işler.
+
+30
+00:01:26,634 --> 00:01:28,650
+Bunu küçük rakamlarla düşünün.
+
+31
+00:01:28,650 --> 00:01:29,926
+100 dolar veriyorsunuz.
+
+32
+00:01:29,926 --> 00:01:32,547
+Bir yıl sonra ekstreniz 110 dolar diyor.
+
+33
+00:01:32,907 --> 00:01:36,467
+Paranızı geri isterseniz, size bir sonraki kişinin 100 dolarından ödenir.
+
+34
+00:01:36,827 --> 00:01:40,374
+Çoğu kişi parasını içeride bıraktıkça kimse deliği fark etmez.
+
+35
+00:01:40,734 --> 00:01:43,281
+Ve her ekstre kâğıt üstündeki serveti büyütüyordu.
+
+36
+00:01:43,281 --> 00:01:46,440
+Hiç kazanılmamış kârlar, hiç gerçekleşmemiş işlemlerden.
+
+37
+00:01:46,800 --> 00:01:49,876
+65 milyar dolar böyle ortaya çıktı. Kâğıt üzerinde.
+
+38
+00:01:52,376 --> 00:01:55,436
+Getiriler o kadar düzgündü ki bazıları hesap yaptı
+
+39
+00:01:55,436 --> 00:01:56,860
+ve sonuçtan hoşlanmadı.
+
+40
+00:01:57,220 --> 00:02:00,452
+Bunlardan biri Harry Markopolos adında bir dolandırıcılık araştırmacısıydı.
+
+41
+00:02:00,812 --> 00:02:04,422
+Şüphelerini ABD Menkul Kıymetler ve Borsa Komisyonu SEC'e götürdü.
+
+42
+00:02:04,422 --> 00:02:05,218
+Bir kereden fazla.
+
+43
+00:02:05,578 --> 00:02:08,442
+İlk uyarısını 2000'de gönderdi.
+
+44
+00:02:08,442 --> 00:02:10,043
+Sonra 2001'de tekrar.
+
+45
+00:02:10,043 --> 00:02:12,570
+Sonra 2005'te daha uzun bir versiyon.
+
+46
+00:02:12,930 --> 00:02:15,724
+Şikâyetinin ilk iki versiyonu bir kenara bırakıldı.
+
+47
+00:02:15,724 --> 00:02:17,705
+Ancak üçüncüsü bir soruşturmaya yol açtı.
+
+48
+00:02:18,065 --> 00:02:20,408
+Başlığı şüpheye pek yer bırakmıyordu.
+
+49
+00:02:20,408 --> 00:02:22,696
+Dünyanın en büyük hedge fonu bir dolandırıcılık.
+
+50
+00:02:23,056 --> 00:02:28,805
+1992 ile 2008 arasında SEC, Madoff hakkında altı ciddi şikâyet aldı.
+
+51
+00:02:29,165 --> 00:02:32,378
+Üç inceleme ve iki soruşturma yürüttü.
+
+52
+00:02:32,738 --> 00:02:37,952
+Ve kendi başmüfettişi daha sonra hiçbir zaman kapsamlı ve yetkin bir soruşturma yapılmadığı sonucuna vardı.
+
+53
+00:02:38,312 --> 00:02:40,927
+Raporlara göre müfettişler onu yalan söylerken yakaladı.
+
+54
+00:02:40,927 --> 00:02:43,751
+Ama işlemlerin gerçekte nerede olduğunu hiç kontrol etmediler.
+
+55
+00:02:44,111 --> 00:02:47,970
+Bağımsız bir üçüncü tarafla tek bir kontrol, hiç işlem olmadığını gösterebilirdi,
+
+56
+00:02:47,970 --> 00:02:48,790
+diye tespit etti rapor.
+
+57
+00:02:49,150 --> 00:02:51,486
+Ve kimsenin yan yana koymadığı bir rakam daha vardı.
+
+58
+00:02:51,846 --> 00:02:56,663
+Ocak 2008'de şirketi SEC'e yaklaşık 17 milyar dolar yönettiğini bildirdi.
+
+59
+00:02:56,663 --> 00:03:01,268
+O aralık ayında ekstrelerin toplamı bunun neredeyse dört katıydı.
+
+60
+00:03:03,768 --> 00:03:06,503
+Sonunda işi bitiren bir düzenleyici değildi.
+
+61
+00:03:06,503 --> 00:03:08,238
+Bir finansal krizdi.
+
+62
+00:03:08,598 --> 00:03:13,076
+2008'in sonunda piyasalar çökerken müşteriler paralarını geri istedi.
+
+63
+00:03:13,076 --> 00:03:13,833
+Hepsi aynı anda.
+
+64
+00:03:14,193 --> 00:03:18,181
+FBI şikâyetine göre talepler yaklaşık 7 milyar dolara ulaştı.
+
+65
+00:03:18,541 --> 00:03:20,527
+Hesapta bunun yakınında bir para yoktu.
+
+66
+00:03:20,527 --> 00:03:23,297
+Makinenin yeni paraya ihtiyacı vardı ve yeni para durmuştu.
+
+67
+00:03:23,657 --> 00:03:27,868
+10 Aralık'ta oğulları da dahil şirketin üst düzey isimleriyle görüştü.
+
+68
+00:03:28,228 --> 00:03:29,505
+İşinin bittiğini söyledi.
+
+69
+00:03:29,505 --> 00:03:30,996
+Her şeyin büyük bir yalan olduğunu.
+
+70
+00:03:30,996 --> 00:03:32,699
+Temelde devasa bir Ponzi şeması.
+
+71
+00:03:33,059 --> 00:03:34,952
+Oğulları yetkililere gitti.
+
+72
+00:03:34,952 --> 00:03:37,762
+Ertesi sabah FBI ajanları kapısını çaldı.
+
+73
+00:03:38,122 --> 00:03:41,000
+İçlerinden biri masum bir açıklama olup olmadığını sordu.
+
+74
+00:03:41,000 --> 00:03:43,198
+Masum bir açıklama olmadığını söyledi.
+
+75
+00:03:43,558 --> 00:03:47,236
+Mart 2009'da on bir federal suçu kabul etti.
+
+76
+00:03:47,596 --> 00:03:50,728
+Haziranda hâkim ona 150 yıl verdi.
+
+77
+00:03:50,728 --> 00:03:51,667
+Azami ceza.
+
+78
+00:03:54,167 --> 00:03:55,989
+Soruya geri dönelim.
+
+79
+00:03:55,989 --> 00:03:58,102
+65 milyar dolar nereye gitti?
+
+80
+00:03:58,462 --> 00:04:01,397
+İşe şu gerçekle başlayın: çoğu hiç orada değildi.
+
+81
+00:04:01,397 --> 00:04:03,486
+Kâğıda basılmış sahte kârdı.
+
+82
+00:04:03,846 --> 00:04:08,560
+Gerçek para, insanların gerçekten yatırdığı nakit, çok daha azdı.
+
+83
+00:04:08,560 --> 00:04:10,132
+Yaklaşık 17–20 milyar dolar.
+
+84
+00:04:10,492 --> 00:04:13,266
+Ve o gerçek paranın çoğu da yok olmadı.
+
+85
+00:04:13,266 --> 00:04:13,776
+Yer değiştirdi.
+
+86
+00:04:14,136 --> 00:04:17,538
+On yıllar boyunca önceki müşterilere ödendi.
+
+87
+00:04:17,538 --> 00:04:19,978
+Çekim olarak, getiri olarak, kâr olarak.
+
+88
+00:04:20,338 --> 00:04:22,931
+Bazıları yatırdığından çok daha fazlasını çekti.
+
+89
+00:04:23,291 --> 00:04:24,835
+Bu da acımasız bir soruyu gündeme getirdi.
+
+90
+00:04:24,835 --> 00:04:27,376
+Şirket çöktüğünde hangi rakam geçerli olmalıydı?
+
+91
+00:04:27,736 --> 00:04:29,881
+Müşterinin son ekstresindeki bakiye mi?
+
+92
+00:04:29,881 --> 00:04:32,967
+Yoksa gerçekten yatırdığı nakit eksi çektiği para mı?
+
+93
+00:04:33,327 --> 00:04:34,841
+Kayyum gerçek nakdi seçti.
+
+94
+00:04:34,841 --> 00:04:37,757
+Sahte kâr, diye savundu, kimseye borçlu olunan para değildir.
+
+95
+00:04:38,117 --> 00:04:42,694
+Yıllarca ekstrelerine inanan müşteriler ona dava açtı.
+
+96
+00:04:42,694 --> 00:04:44,044
+Ve 2011'de kaybettiler.
+
+97
+00:04:44,404 --> 00:04:49,849
+İstinaf mahkemesi, ekstre bakiyelerini ödemenin hayali kâğıt kârlarını gerçekmiş gibi saymak olacağını söyledi.
+
+98
+00:04:50,209 --> 00:04:52,573
+Bu tek karar mağdurları ikiye böldü.
+
+99
+00:04:52,573 --> 00:04:55,802
+Net kaybedenler, geri aldıklarından fazlasını yatırmışlardı.
+
+100
+00:04:55,802 --> 00:04:58,108
+Ve net kazananlar, daha fazlasını çekmişlerdi.
+
+101
+00:04:58,468 --> 00:05:01,173
+Tutuklamanın ardından mahkemenin atadığı kayyum,
+
+102
+00:05:01,173 --> 00:05:03,303
+Irving Picard, bu paranın peşine düştü.
+
+103
+00:05:03,663 --> 00:05:06,275
+Bankalara, besleyici fonlara ve net kazananlara dava açtı.
+
+104
+00:05:06,275 --> 00:05:08,461
+Çoğu zaman farkında olmadan
+
+105
+00:05:08,461 --> 00:05:10,593
+başkalarının parasıyla ödeme almış insanlara.
+
+106
+00:05:10,953 --> 00:05:15,548
+En büyük tek ödeme, Madoff'un en eski müşterilerinden birinin terekesinden geldi:
+
+107
+00:05:15,548 --> 00:05:16,297
+Jeffry Picower.
+
+108
+00:05:16,657 --> 00:05:18,176
+Picower 2009'da ölmüştü.
+
+109
+00:05:18,176 --> 00:05:22,124
+Yıllar içinde Madoff hesaplarından milyarlarca dolar çekmişti.
+
+110
+00:05:22,124 --> 00:05:24,432
+Dolandırıcılıktan hiç haberi olmadığını söyledi.
+
+111
+00:05:24,792 --> 00:05:28,182
+2010'da dul eşi 7,2 milyar doları iade etmeyi kabul etti.
+
+112
+00:05:28,182 --> 00:05:31,963
+Savcılara göre aldığı her kuruşu.
+
+113
+00:05:32,323 --> 00:05:35,872
+O dönemde ABD tarihindeki en büyük müsadereydi.
+
+114
+00:05:36,232 --> 00:05:37,387
+Sonra sıra bankaya geldi.
+
+115
+00:05:37,387 --> 00:05:40,061
+Madoff'un ana hesabı JPMorgan Chase'teydi.
+
+116
+00:05:40,421 --> 00:05:45,374
+2014'te banka kara para aklamayla mücadele kontrollerinde eksiklikler olduğunu kabul etti
+
+117
+00:05:45,374 --> 00:05:47,716
+ve 1,7 milyar dolarlık müsadereyi kabul etti.
+
+118
+00:05:48,076 --> 00:05:51,574
+Ayrıca kayyuma 543 milyon dolar daha ödedi.
+
+119
+00:05:51,934 --> 00:05:54,378
+Kayyumun toplamı artmaya devam etti.
+
+120
+00:05:54,378 --> 00:05:59,984
+2026 başında yaklaşık 15,4 milyar dolar geri almış ya da geri almak için anlaşmıştı.
+
+121
+00:06:00,344 --> 00:06:02,411
+Bu para turlar hâlinde ödeniyor.
+
+122
+00:06:02,411 --> 00:06:08,958
+2026 başı itibarıyla yaklaşık 1,8 milyon dolara kadar alacağı olan tüm hesaplar tamamen ödendi.
+
+123
+00:06:09,318 --> 00:06:13,435
+Daha büyük hesaplar alacaklarının yaklaşık %73'ünü aldı,
+
+124
+00:06:13,435 --> 00:06:16,303
+üstüne 500.000 dolara kadar bir avans.
+
+125
+00:06:16,663 --> 00:06:20,660
+Ve tasfiyenin maliyeti mağdurlardan alınmıyor.
+
+126
+00:06:20,660 --> 00:06:25,178
+Onu, aracı kurum müşterilerini koruyan ve sektörce finanse edilen SIPC ödüyor.
+
+127
+00:06:25,538 --> 00:06:29,798
+Ama kayyum yalnızca Madoff'un şirketinde doğrudan hesabı olanlara ödeme yapabiliyordu.
+
+128
+00:06:30,158 --> 00:06:33,980
+Yaklaşık 16.000 talebin üçte ikisi kadarı reddedildi.
+
+129
+00:06:33,980 --> 00:06:38,567
+Doğrudan değil, besleyici fonlar ve başka araçlar üzerinden yatırım yapmışlardı.
+
+130
+00:06:38,927 --> 00:06:41,882
+Bu yüzden Adalet Bakanlığı ayrı bir fon kurdu,
+
+131
+00:06:41,882 --> 00:06:44,233
+kayyumun ulaşamadığı mağdurlar için.
+
+132
+00:06:44,233 --> 00:06:46,344
+4,3 milyar dolardan fazla ödedi.
+
+133
+00:06:46,704 --> 00:06:51,102
+127 ülkedeki 40.930 mağdura gitti.
+
+134
+00:06:51,462 --> 00:06:54,338
+Çoğu 500.000 dolardan az kaybetmişti.
+
+135
+00:06:54,698 --> 00:06:58,753
+O fonun yaklaşık 2,2 milyar doları da öncekiyle aynı yerden geldi.
+
+136
+00:06:58,753 --> 00:06:59,903
+Picower terekesinden.
+
+137
+00:07:00,263 --> 00:07:04,192
+İki program birlikte yaklaşık 19 milyar dolar geri verdi.
+
+138
+00:07:04,552 --> 00:07:09,290
+Adalet Bakanlığı'nın mağdurları için bu, kayıplarının yaklaşık %94'ünü karşıladı.
+
+139
+00:07:11,790 --> 00:07:15,821
+Kayyuma göre tarihteki hiçbir Ponzi geri kazanımı buna yaklaşamıyor,
+
+140
+00:07:15,821 --> 00:07:18,327
+ne dolar olarak ne de geri alınan paranın oranı olarak.
+
+141
+00:07:18,687 --> 00:07:20,449
+Burada para göz önünde saklanıyordu.
+
+142
+00:07:20,449 --> 00:07:23,268
+Onunla ödeme almış insanların hesaplarında.
+
+143
+00:07:23,628 --> 00:07:25,462
+Ama herkesin kaybı tamamen karşılanmadı.
+
+144
+00:07:25,462 --> 00:07:29,475
+Hiç bildirilmemiş kayıplar, yıllarca bekleyiş, dağılmış aileler.
+
+145
+00:07:29,475 --> 00:07:30,851
+Bunların hiçbiri geri gelmiyor.
+
+146
+00:07:31,211 --> 00:07:34,633
+Bernard Madoff Nisan 2021'de cezaevinde öldü.
+
+147
+00:07:34,633 --> 00:07:35,411
+82 yaşındaydı.
+
+148
+00:07:35,771 --> 00:07:37,376
+Geri kazanım sürüyor.
+
+149
+00:07:37,376 --> 00:07:41,281
+Bu videonun yapıldığı tarihte kayyum hâlâ ödeme yapıyor.
+
+150
+00:07:45,181 --> 00:07:47,242
+Peki 65 milyar dolar nereye gitti?
+
+151
+00:07:47,602 --> 00:07:51,175
+Çoğu, 4.800 ekstrenin üzerindeki mürekkepten ibaretti.
+
+152
+00:07:51,535 --> 00:07:54,349
+Gerçek para elden ele geçmişti.
+
+153
+00:07:54,349 --> 00:07:56,990
+Ve dava dava geri alındı.
+
+154
+00:07:57,350 --> 00:07:58,482
+Burası Siphon Files.
+
+155
+00:07:58,482 --> 00:08:01,502
+Bu videodaki her iddianın kaynağı açıklamada.

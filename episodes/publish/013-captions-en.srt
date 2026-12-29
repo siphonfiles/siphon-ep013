@@ -1,0 +1,620 @@
+1
+00:00:00,600 --> 00:00:07,558
+On 1 December 2008, about 4,800 account statements went out from an office in Midtown Manhattan.
+
+2
+00:00:07,918 --> 00:00:11,853
+Added together, they said the clients owned $64.8 billion.
+
+3
+00:00:12,213 --> 00:00:16,183
+Ten days later, the man who signed them told his sons it was all one big lie.
+
+4
+00:00:16,543 --> 00:00:18,806
+So where did $65 billion go?
+
+5
+00:00:19,166 --> 00:00:21,989
+The honest answer is stranger than any heist.
+
+6
+00:00:21,989 --> 00:00:23,557
+Most of it never existed.
+
+7
+00:00:23,917 --> 00:00:25,466
+And the money that did exist?
+
+8
+00:00:25,466 --> 00:00:26,855
+Most of it has been found.
+
+9
+00:00:26,855 --> 00:00:28,725
+This is the story of where it went.
+
+10
+00:00:33,975 --> 00:00:36,535
+Bernard Madoff was not a stranger on Wall Street.
+
+11
+00:00:36,535 --> 00:00:39,042
+He had been chairman of the Nasdaq stock market.
+
+12
+00:00:39,402 --> 00:00:40,847
+His firm had two sides.
+
+13
+00:00:40,847 --> 00:00:43,925
+One was a real trading business, run in the open.
+
+14
+00:00:44,285 --> 00:00:46,592
+The other managed money for private clients.
+
+15
+00:00:46,592 --> 00:00:48,113
+And that side was the secret.
+
+16
+00:00:48,473 --> 00:00:51,049
+Over the years, money came from individuals,
+
+17
+00:00:51,049 --> 00:00:53,919
+charities, trusts, pension funds and hedge funds.
+
+18
+00:00:53,919 --> 00:00:56,085
+Some of them from all over the world.
+
+19
+00:00:56,445 --> 00:00:57,481
+Many never met him.
+
+20
+00:00:57,481 --> 00:01:00,973
+They were in funds that quietly passed their money on to Madoff.
+
+21
+00:01:00,973 --> 00:01:02,991
+Wall Street called them feeder funds.
+
+22
+00:01:03,351 --> 00:01:04,574
+Clients sent him cash.
+
+23
+00:01:04,574 --> 00:01:08,020
+Every month, they got a statement showing trades, and profits.
+
+24
+00:01:08,380 --> 00:01:11,026
+Up markets, down markets, the gains kept coming.
+
+25
+00:01:11,026 --> 00:01:13,066
+Small, steady, and remarkably smooth.
+
+26
+00:01:13,426 --> 00:01:16,309
+But according to his own guilty plea, there were no trades.
+
+27
+00:01:16,669 --> 00:01:20,705
+The money from new clients was simply used to pay the clients who wanted to cash out.
+
+28
+00:01:21,065 --> 00:01:22,284
+That's a Ponzi scheme.
+
+29
+00:01:22,284 --> 00:01:26,274
+It works for as long as new money comes in faster than old money leaves.
+
+30
+00:01:26,634 --> 00:01:28,650
+Picture it with small numbers.
+
+31
+00:01:28,650 --> 00:01:29,926
+You hand over $100.
+
+32
+00:01:29,926 --> 00:01:32,547
+A year later, your statement says $110.
+
+33
+00:01:32,907 --> 00:01:36,467
+If you ask for your money back, it's paid out of the next person's $100.
+
+34
+00:01:36,827 --> 00:01:40,374
+As long as most people leave their money in, nobody notices the hole.
+
+35
+00:01:40,734 --> 00:01:43,281
+And every statement made the paper fortune bigger.
+
+36
+00:01:43,281 --> 00:01:46,440
+Profits that were never earned, on trades that never happened.
+
+37
+00:01:46,800 --> 00:01:49,876
+That's how $65 billion appeared. On paper.
+
+38
+00:01:52,376 --> 00:01:55,436
+The returns were so smooth that some people did the maths,
+
+39
+00:01:55,436 --> 00:01:56,860
+and didn't like the answer.
+
+40
+00:01:57,220 --> 00:02:00,452
+One of them was a fraud investigator called Harry Markopolos.
+
+41
+00:02:00,812 --> 00:02:04,422
+He went to the Securities and Exchange Commission with his concerns.
+
+42
+00:02:04,422 --> 00:02:05,218
+More than once.
+
+43
+00:02:05,578 --> 00:02:08,442
+He sent his first warning in 2000.
+
+44
+00:02:08,442 --> 00:02:10,043
+Then again in 2001.
+
+45
+00:02:10,043 --> 00:02:12,570
+Then a longer version in 2005.
+
+46
+00:02:12,930 --> 00:02:15,724
+The first two versions of his complaint were set aside.
+
+47
+00:02:15,724 --> 00:02:17,705
+Only the third led to an investigation.
+
+48
+00:02:18,065 --> 00:02:20,408
+Its title didn't leave much room for doubt.
+
+49
+00:02:20,408 --> 00:02:22,696
+The World's Largest Hedge Fund Is a Fraud.
+
+50
+00:02:23,056 --> 00:02:28,805
+Between 1992 and 2008, the SEC received six substantive complaints about Madoff.
+
+51
+00:02:29,165 --> 00:02:32,378
+It ran three examinations and two investigations.
+
+52
+00:02:32,738 --> 00:02:37,952
+And its own inspector general later concluded that a thorough and competent investigation was never performed.
+
+53
+00:02:38,312 --> 00:02:40,927
+Investigators caught him in lies, the report says.
+
+54
+00:02:40,927 --> 00:02:43,751
+But they never checked where the trades actually were.
+
+55
+00:02:44,111 --> 00:02:47,970
+A single check with an independent third party could have shown there were none,
+
+56
+00:02:47,970 --> 00:02:48,790
+the report found.
+
+57
+00:02:49,150 --> 00:02:51,486
+And there was one more number nobody lined up.
+
+58
+00:02:51,846 --> 00:02:56,663
+In January 2008, his firm told the SEC it managed about $17 billion.
+
+59
+00:02:56,663 --> 00:03:01,268
+That December, the statements added up to almost four times that.
+
+60
+00:03:03,768 --> 00:03:06,503
+What finally ended it wasn't a regulator.
+
+61
+00:03:06,503 --> 00:03:08,238
+It was a financial crisis.
+
+62
+00:03:08,598 --> 00:03:13,076
+In late 2008, with markets collapsing, clients wanted their money back.
+
+63
+00:03:13,076 --> 00:03:13,833
+All at once.
+
+64
+00:03:14,193 --> 00:03:18,181
+According to the FBI complaint, requests reached about $7 billion.
+
+65
+00:03:18,541 --> 00:03:20,527
+There was nothing like that in the account.
+
+66
+00:03:20,527 --> 00:03:23,297
+The machine needed new money, and the new money had stopped.
+
+67
+00:03:23,657 --> 00:03:27,868
+On 10 December, he met senior people at his firm, including his sons.
+
+68
+00:03:28,228 --> 00:03:29,505
+He said he was finished.
+
+69
+00:03:29,505 --> 00:03:30,996
+That it was all one big lie.
+
+70
+00:03:30,996 --> 00:03:32,699
+Basically, a giant Ponzi scheme.
+
+71
+00:03:33,059 --> 00:03:34,952
+His sons went to the authorities.
+
+72
+00:03:34,952 --> 00:03:37,762
+The next morning, FBI agents knocked on his door.
+
+73
+00:03:38,122 --> 00:03:41,000
+One of them asked if there was an innocent explanation.
+
+74
+00:03:41,000 --> 00:03:43,198
+He said there was no innocent explanation.
+
+75
+00:03:43,558 --> 00:03:47,236
+In March 2009, he pleaded guilty to eleven federal crimes.
+
+76
+00:03:47,596 --> 00:03:50,728
+That June, the judge gave him 150 years.
+
+77
+00:03:50,728 --> 00:03:51,667
+The maximum.
+
+78
+00:03:54,167 --> 00:03:55,989
+So, back to the question.
+
+79
+00:03:55,989 --> 00:03:58,102
+Where did the $65 billion go?
+
+80
+00:03:58,462 --> 00:04:01,397
+Start with the fact that most of it was never there.
+
+81
+00:04:01,397 --> 00:04:03,486
+It was fake profit, printed on paper.
+
+82
+00:04:03,846 --> 00:04:08,560
+The real money, the cash people actually deposited, was much smaller.
+
+83
+00:04:08,560 --> 00:04:10,132
+Roughly $17–20 billion.
+
+84
+00:04:10,492 --> 00:04:13,266
+And most of that real money didn't vanish either.
+
+85
+00:04:13,266 --> 00:04:13,776
+It moved.
+
+86
+00:04:14,136 --> 00:04:17,538
+Over the decades, it was paid out to earlier clients.
+
+87
+00:04:17,538 --> 00:04:19,978
+As withdrawals, as returns, as profit.
+
+88
+00:04:20,338 --> 00:04:22,931
+Some of them took out far more than they ever put in.
+
+89
+00:04:23,291 --> 00:04:24,835
+Which raised a brutal question.
+
+90
+00:04:24,835 --> 00:04:27,376
+When the firm collapsed, which number should count?
+
+91
+00:04:27,736 --> 00:04:29,881
+The balance on a client's last statement?
+
+92
+00:04:29,881 --> 00:04:32,967
+Or the cash they actually put in, minus what they took out?
+
+93
+00:04:33,327 --> 00:04:34,841
+The trustee chose the cash.
+
+94
+00:04:34,841 --> 00:04:37,757
+Fake profit, he argued, is not money anyone is owed.
+
+95
+00:04:38,117 --> 00:04:42,694
+Clients who had spent years believing in their statements fought him in court.
+
+96
+00:04:42,694 --> 00:04:44,044
+And in 2011, they lost.
+
+97
+00:04:44,404 --> 00:04:49,849
+The appeals court said that paying out the statement balances would treat fictitious paper profits as real.
+
+98
+00:04:50,209 --> 00:04:52,573
+That one ruling split the victims in two.
+
+99
+00:04:52,573 --> 00:04:55,802
+Net losers, who had put in more than they ever got back.
+
+100
+00:04:55,802 --> 00:04:58,108
+And net winners, who had taken out more.
+
+101
+00:04:58,468 --> 00:05:01,173
+So after the arrest, a court-appointed trustee,
+
+102
+00:05:01,173 --> 00:05:03,303
+Irving Picard, went after that money.
+
+103
+00:05:03,663 --> 00:05:06,275
+He sued banks, feeder funds, and the net winners.
+
+104
+00:05:06,275 --> 00:05:08,461
+The people who, often without knowing it,
+
+105
+00:05:08,461 --> 00:05:10,593
+had been paid with other people's money.
+
+106
+00:05:10,953 --> 00:05:15,548
+The biggest single payment came from the estate of one of Madoff's longest-standing clients,
+
+107
+00:05:15,548 --> 00:05:16,297
+Jeffry Picower.
+
+108
+00:05:16,657 --> 00:05:18,176
+Picower had died in 2009.
+
+109
+00:05:18,176 --> 00:05:22,124
+Over the years, he had taken billions out of his Madoff accounts.
+
+110
+00:05:22,124 --> 00:05:24,432
+He said he never knew about the fraud.
+
+111
+00:05:24,792 --> 00:05:28,182
+In 2010, his widow agreed to hand back $7.2 billion.
+
+112
+00:05:28,182 --> 00:05:31,963
+Every penny he had received, according to the prosecutors.
+
+113
+00:05:32,323 --> 00:05:35,872
+At the time, it was the largest forfeiture in American history.
+
+114
+00:05:36,232 --> 00:05:37,387
+Then came the bank.
+
+115
+00:05:37,387 --> 00:05:40,061
+Madoff's main account was at JPMorgan Chase.
+
+116
+00:05:40,421 --> 00:05:45,374
+In 2014, the bank admitted failures in its anti-money laundering controls,
+
+117
+00:05:45,374 --> 00:05:47,716
+and agreed to forfeit $1.7 billion.
+
+118
+00:05:48,076 --> 00:05:51,574
+It paid the trustee another $543 million on top.
+
+119
+00:05:51,934 --> 00:05:54,378
+The trustee's total kept climbing.
+
+120
+00:05:54,378 --> 00:05:59,984
+As of early 2026, he had recovered, or agreed to recover, about $15.4 billion.
+
+121
+00:06:00,344 --> 00:06:02,411
+That money goes out in rounds.
+
+122
+00:06:02,411 --> 00:06:08,958
+As of early 2026, every account with a claim of up to about $1.8 million has been paid in full.
+
+123
+00:06:09,318 --> 00:06:13,435
+Larger accounts have received about 73% of their claims,
+
+124
+00:06:13,435 --> 00:06:16,303
+on top of an advance of up to $500,000.
+
+125
+00:06:16,663 --> 00:06:20,660
+And the cost of running the liquidation isn't taken from the victims.
+
+126
+00:06:20,660 --> 00:06:25,178
+It's paid by SIPC, the industry-funded body that protects brokerage customers.
+
+127
+00:06:25,538 --> 00:06:29,798
+But the trustee could only pay people who had accounts directly with Madoff's firm.
+
+128
+00:06:30,158 --> 00:06:33,980
+Of roughly 16,000 claims, about two thirds were turned down.
+
+129
+00:06:33,980 --> 00:06:38,567
+They had invested through feeder funds and other vehicles, not directly.
+
+130
+00:06:38,927 --> 00:06:41,882
+So the Justice Department set up a separate fund,
+
+131
+00:06:41,882 --> 00:06:44,233
+for victims the trustee couldn't reach.
+
+132
+00:06:44,233 --> 00:06:46,344
+It paid out more than $4.3 billion.
+
+133
+00:06:46,704 --> 00:06:51,102
+It went to 40,930 victims in 127 countries.
+
+134
+00:06:51,462 --> 00:06:54,338
+Most of them had lost less than $500,000.
+
+135
+00:06:54,698 --> 00:06:58,753
+About $2.2 billion of that fund came from the same place as before.
+
+136
+00:06:58,753 --> 00:06:59,903
+The Picower estate.
+
+137
+00:07:00,263 --> 00:07:04,192
+Together, the two programmes have returned around $19 billion.
+
+138
+00:07:04,552 --> 00:07:09,290
+For those Justice Department victims, that covered about 94% of what they lost.
+
+139
+00:07:11,790 --> 00:07:15,821
+According to the trustee, no Ponzi scheme recovery in history comes close,
+
+140
+00:07:15,821 --> 00:07:18,327
+in dollars or in share of the money recovered.
+
+141
+00:07:18,687 --> 00:07:20,449
+Here, it was hiding in plain sight.
+
+142
+00:07:20,449 --> 00:07:23,268
+In the accounts of the people who had been paid with it.
+
+143
+00:07:23,628 --> 00:07:25,462
+But not everyone was made whole.
+
+144
+00:07:25,462 --> 00:07:29,475
+Losses that were never filed, years of waiting, families broken apart.
+
+145
+00:07:29,475 --> 00:07:30,851
+None of that comes back.
+
+146
+00:07:31,211 --> 00:07:34,633
+Bernard Madoff died in prison in April 2021.
+
+147
+00:07:34,633 --> 00:07:35,411
+He was 82.
+
+148
+00:07:35,771 --> 00:07:37,376
+The recovery is still running.
+
+149
+00:07:37,376 --> 00:07:41,281
+As of the date this video was made, the trustee is still making payments.
+
+150
+00:07:45,181 --> 00:07:47,242
+So where did the $65 billion go?
+
+151
+00:07:47,602 --> 00:07:51,175
+Most of it was only ever ink, on 4,800 statements.
+
+152
+00:07:51,535 --> 00:07:54,349
+The real money had been passed from hand to hand.
+
+153
+00:07:54,349 --> 00:07:56,990
+And, one lawsuit at a time, it was taken back.
+
+154
+00:07:57,350 --> 00:07:58,482
+This is Siphon Files.
+
+155
+00:07:58,482 --> 00:08:01,502
+Every claim in this video is sourced in the description.
+

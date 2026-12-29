@@ -1,0 +1,619 @@
+1
+00:00:00,600 --> 00:00:07,558
+1 grudnia 2008 roku z biura na Midtown Manhattan wyszło około 4800 wyciągów z kont.
+
+2
+00:00:07,918 --> 00:00:11,853
+Po zsumowaniu wynikało z nich, że klienci mają 64,8 miliarda dolarów.
+
+3
+00:00:12,213 --> 00:00:16,183
+Dziesięć dni później człowiek, który je podpisywał, powiedział synom, że to wszystko jedno wielkie kłamstwo.
+
+4
+00:00:16,543 --> 00:00:18,806
+Więc gdzie podziało się 65 miliardów dolarów?
+
+5
+00:00:19,166 --> 00:00:21,989
+Uczciwa odpowiedź jest dziwniejsza niż jakikolwiek skok.
+
+6
+00:00:21,989 --> 00:00:23,557
+Większość nigdy nie istniała.
+
+7
+00:00:23,917 --> 00:00:25,466
+A pieniądze, które istniały?
+
+8
+00:00:25,466 --> 00:00:26,855
+Większość odnaleziono.
+
+9
+00:00:26,855 --> 00:00:28,725
+To jest historia o tym, dokąd trafiły.
+
+10
+00:00:33,975 --> 00:00:36,535
+Bernard Madoff nie był na Wall Street nieznajomym.
+
+11
+00:00:36,535 --> 00:00:39,042
+Był prezesem giełdy Nasdaq.
+
+12
+00:00:39,402 --> 00:00:40,847
+Jego firma miała dwie strony.
+
+13
+00:00:40,847 --> 00:00:43,925
+Jedna to prawdziwy biznes handlowy, prowadzony jawnie.
+
+14
+00:00:44,285 --> 00:00:46,592
+Druga zarządzała pieniędzmi prywatnych klientów.
+
+15
+00:00:46,592 --> 00:00:48,113
+I ta strona była tajemnicą.
+
+16
+00:00:48,473 --> 00:00:51,049
+Przez lata pieniądze płynęły od osób prywatnych,
+
+17
+00:00:51,049 --> 00:00:53,919
+organizacji charytatywnych, trustów, funduszy emerytalnych i funduszy hedgingowych.
+
+18
+00:00:53,919 --> 00:00:56,085
+Niektóre z całego świata.
+
+19
+00:00:56,445 --> 00:00:57,481
+Wielu nigdy go nie spotkało.
+
+20
+00:00:57,481 --> 00:01:00,973
+Byli w funduszach, które po cichu przekazywały ich pieniądze Madoffowi.
+
+21
+00:01:00,973 --> 00:01:02,991
+Na Wall Street nazywano je funduszami zasilającymi.
+
+22
+00:01:03,351 --> 00:01:04,574
+Klienci przysyłali mu pieniądze.
+
+23
+00:01:04,574 --> 00:01:08,020
+Co miesiąc dostawali wyciąg z transakcjami i zyskami.
+
+24
+00:01:08,380 --> 00:01:11,026
+Rynki rosły czy spadały, zyski wciąż przychodziły.
+
+25
+00:01:11,026 --> 00:01:13,066
+Małe, stałe i zadziwiająco równe.
+
+26
+00:01:13,426 --> 00:01:16,309
+Ale według jego własnego przyznania się do winy żadnych transakcji nie było.
+
+27
+00:01:16,669 --> 00:01:20,705
+Pieniądze nowych klientów po prostu szły na wypłaty dla tych, którzy chcieli wyjść.
+
+28
+00:01:21,065 --> 00:01:22,284
+To jest piramida Ponziego.
+
+29
+00:01:22,284 --> 00:01:26,274
+Działa, dopóki nowe pieniądze wpływają szybciej, niż wypływają stare.
+
+30
+00:01:26,634 --> 00:01:28,650
+Wyobraźcie to sobie na małych liczbach.
+
+31
+00:01:28,650 --> 00:01:29,926
+Oddajecie 100 dolarów.
+
+32
+00:01:29,926 --> 00:01:32,547
+Rok później wasz wyciąg pokazuje 110 dolarów.
+
+33
+00:01:32,907 --> 00:01:36,467
+Jeśli poprosicie o zwrot, dostaniecie go ze 100 dolarów następnej osoby.
+
+34
+00:01:36,827 --> 00:01:40,374
+Dopóki większość zostawia pieniądze, nikt nie zauważa dziury.
+
+35
+00:01:40,734 --> 00:01:43,281
+A każdy wyciąg powiększał papierową fortunę.
+
+36
+00:01:43,281 --> 00:01:46,440
+Zyski, których nikt nie zarobił, z transakcji, które nigdy się nie odbyły.
+
+37
+00:01:46,800 --> 00:01:49,876
+Tak pojawiło się 65 miliardów dolarów. Na papierze.
+
+38
+00:01:52,376 --> 00:01:55,436
+Zwroty były tak równe, że niektórzy to przeliczyli
+
+39
+00:01:55,436 --> 00:01:56,860
+i wynik im się nie spodobał.
+
+40
+00:01:57,220 --> 00:02:00,452
+Jednym z nich był śledczy od oszustw Harry Markopolos.
+
+41
+00:02:00,812 --> 00:02:04,422
+Zgłosił swoje podejrzenia do amerykańskiej komisji papierów wartościowych SEC.
+
+42
+00:02:04,422 --> 00:02:05,218
+Nie raz.
+
+43
+00:02:05,578 --> 00:02:08,442
+Pierwsze ostrzeżenie wysłał w 2000 roku.
+
+44
+00:02:08,442 --> 00:02:10,043
+Potem znowu w 2001.
+
+45
+00:02:10,043 --> 00:02:12,570
+Potem dłuższą wersję w 2005.
+
+46
+00:02:12,930 --> 00:02:15,724
+Pierwsze dwie wersje jego skargi odłożono na bok.
+
+47
+00:02:15,724 --> 00:02:17,705
+Dopiero trzecia doprowadziła do dochodzenia.
+
+48
+00:02:18,065 --> 00:02:20,408
+Jej tytuł nie zostawiał wiele miejsca na wątpliwości.
+
+49
+00:02:20,408 --> 00:02:22,696
+Największy fundusz hedgingowy świata to oszustwo.
+
+50
+00:02:23,056 --> 00:02:28,805
+W latach 1992–2008 SEC otrzymała sześć poważnych skarg na Madoffa.
+
+51
+00:02:29,165 --> 00:02:32,378
+Przeprowadziła trzy kontrole i dwa dochodzenia.
+
+52
+00:02:32,738 --> 00:02:37,952
+A jej własny inspektor generalny stwierdził potem, że nigdy nie przeprowadzono rzetelnego i kompetentnego dochodzenia.
+
+53
+00:02:38,312 --> 00:02:40,927
+Śledczy przyłapali go na kłamstwach, mówi raport.
+
+54
+00:02:40,927 --> 00:02:43,751
+Ale nigdy nie sprawdzili, gdzie naprawdę są transakcje.
+
+55
+00:02:44,111 --> 00:02:47,970
+Jedno sprawdzenie u niezależnej strony trzeciej pokazałoby, że ich nie ma,
+
+56
+00:02:47,970 --> 00:02:48,790
+stwierdził raport.
+
+57
+00:02:49,150 --> 00:02:51,486
+I była jeszcze jedna liczba, której nikt nie zestawił.
+
+58
+00:02:51,846 --> 00:02:56,663
+W styczniu 2008 roku jego firma poinformowała SEC, że zarządza około 17 miliardami dolarów.
+
+59
+00:02:56,663 --> 00:03:01,268
+W grudniu wyciągi sumowały się do prawie czterech razy tyle.
+
+60
+00:03:03,768 --> 00:03:06,503
+Koniec nie przyszedł od regulatora.
+
+61
+00:03:06,503 --> 00:03:08,238
+Przyniósł go kryzys finansowy.
+
+62
+00:03:08,598 --> 00:03:13,076
+Pod koniec 2008 roku, gdy rynki się waliły, klienci chcieli odzyskać pieniądze.
+
+63
+00:03:13,076 --> 00:03:13,833
+Wszyscy naraz.
+
+64
+00:03:14,193 --> 00:03:18,181
+Według skargi FBI wnioski sięgnęły około 7 miliardów dolarów.
+
+65
+00:03:18,541 --> 00:03:20,527
+Na koncie nie było niczego podobnego.
+
+66
+00:03:20,527 --> 00:03:23,297
+Maszyna potrzebowała nowych pieniędzy, a nowe pieniądze przestały płynąć.
+
+67
+00:03:23,657 --> 00:03:27,868
+10 grudnia spotkał się z kierownictwem firmy, w tym z synami.
+
+68
+00:03:28,228 --> 00:03:29,505
+Powiedział, że to koniec.
+
+69
+00:03:29,505 --> 00:03:30,996
+Że to wszystko jedno wielkie kłamstwo.
+
+70
+00:03:30,996 --> 00:03:32,699
+W zasadzie gigantyczna piramida Ponziego.
+
+71
+00:03:33,059 --> 00:03:34,952
+Jego synowie poszli do władz.
+
+72
+00:03:34,952 --> 00:03:37,762
+Następnego ranka agenci FBI zapukali do jego drzwi.
+
+73
+00:03:38,122 --> 00:03:41,000
+Jeden z nich zapytał, czy istnieje niewinne wyjaśnienie.
+
+74
+00:03:41,000 --> 00:03:43,198
+Odpowiedział, że nie ma żadnego niewinnego wyjaśnienia.
+
+75
+00:03:43,558 --> 00:03:47,236
+W marcu 2009 roku przyznał się do jedenastu przestępstw federalnych.
+
+76
+00:03:47,596 --> 00:03:50,728
+W czerwcu sędzia skazał go na 150 lat.
+
+77
+00:03:50,728 --> 00:03:51,667
+Maksymalny wymiar kary.
+
+78
+00:03:54,167 --> 00:03:55,989
+Wróćmy więc do pytania.
+
+79
+00:03:55,989 --> 00:03:58,102
+Gdzie podziało się 65 miliardów dolarów?
+
+80
+00:03:58,462 --> 00:04:01,397
+Zacznijmy od tego, że większości nigdy tam nie było.
+
+81
+00:04:01,397 --> 00:04:03,486
+To był fałszywy zysk, wydrukowany na papierze.
+
+82
+00:04:03,846 --> 00:04:08,560
+Prawdziwe pieniądze, te faktycznie wpłacone przez ludzi, były dużo mniejsze.
+
+83
+00:04:08,560 --> 00:04:10,132
+Około 17–20 miliardów dolarów.
+
+84
+00:04:10,492 --> 00:04:13,266
+I większość tych prawdziwych pieniędzy też nie zniknęła.
+
+85
+00:04:13,266 --> 00:04:13,776
+Przemieściła się.
+
+86
+00:04:14,136 --> 00:04:17,538
+Przez dziesięciolecia wypłacano je wcześniejszym klientom.
+
+87
+00:04:17,538 --> 00:04:19,978
+Jako wypłaty, jako zwroty, jako zysk.
+
+88
+00:04:20,338 --> 00:04:22,931
+Niektórzy wyjęli dużo więcej, niż kiedykolwiek włożyli.
+
+89
+00:04:23,291 --> 00:04:24,835
+To postawiło brutalne pytanie.
+
+90
+00:04:24,835 --> 00:04:27,376
+Kiedy firma upadła, która liczba miała się liczyć?
+
+91
+00:04:27,736 --> 00:04:29,881
+Saldo z ostatniego wyciągu klienta?
+
+92
+00:04:29,881 --> 00:04:32,967
+Czy pieniądze faktycznie wpłacone, minus to, co wypłacił?
+
+93
+00:04:33,327 --> 00:04:34,841
+Syndyk wybrał prawdziwe pieniądze.
+
+94
+00:04:34,841 --> 00:04:37,757
+Fałszywy zysk, przekonywał, to nie dług wobec kogokolwiek.
+
+95
+00:04:38,117 --> 00:04:42,694
+Klienci, którzy latami wierzyli w swoje wyciągi, pozwali go do sądu.
+
+96
+00:04:42,694 --> 00:04:44,044
+I w 2011 roku przegrali.
+
+97
+00:04:44,404 --> 00:04:49,849
+Sąd apelacyjny orzekł, że wypłata sald z wyciągów oznaczałaby traktowanie fikcyjnych zysków na papierze jak prawdziwych.
+
+98
+00:04:50,209 --> 00:04:52,573
+To jedno orzeczenie podzieliło ofiary na dwie grupy.
+
+99
+00:04:52,573 --> 00:04:55,802
+Stratnych netto, którzy wpłacili więcej, niż odzyskali.
+
+100
+00:04:55,802 --> 00:04:58,108
+I zyskownych netto, którzy wypłacili więcej.
+
+101
+00:04:58,468 --> 00:05:01,173
+Po aresztowaniu wyznaczony przez sąd syndyk,
+
+102
+00:05:01,173 --> 00:05:03,303
+Irving Picard, ruszył po te pieniądze.
+
+103
+00:05:03,663 --> 00:05:06,275
+Pozwał banki, fundusze zasilające i zyskownych netto.
+
+104
+00:05:06,275 --> 00:05:08,461
+Ludzi, którzy często nieświadomie
+
+105
+00:05:08,461 --> 00:05:10,593
+dostawali pieniądze innych.
+
+106
+00:05:10,953 --> 00:05:15,548
+Największa pojedyncza wpłata pochodziła z majątku jednego z najdawniejszych klientów Madoffa,
+
+107
+00:05:15,548 --> 00:05:16,297
+Jeffry'ego Picowera.
+
+108
+00:05:16,657 --> 00:05:18,176
+Picower zmarł w 2009 roku.
+
+109
+00:05:18,176 --> 00:05:22,124
+Przez lata wyjął miliardy ze swoich kont u Madoffa.
+
+110
+00:05:22,124 --> 00:05:24,432
+Twierdził, że nigdy nie wiedział o oszustwie.
+
+111
+00:05:24,792 --> 00:05:28,182
+W 2010 roku wdowa po nim zgodziła się oddać 7,2 miliarda dolarów.
+
+112
+00:05:28,182 --> 00:05:31,963
+Każdy cent, który otrzymał, według prokuratury.
+
+113
+00:05:32,323 --> 00:05:35,872
+Była to wtedy największa konfiskata w historii USA.
+
+114
+00:05:36,232 --> 00:05:37,387
+Potem przyszła kolej na bank.
+
+115
+00:05:37,387 --> 00:05:40,061
+Główne konto Madoffa było w JPMorgan Chase.
+
+116
+00:05:40,421 --> 00:05:45,374
+W 2014 roku bank przyznał się do uchybień w kontroli przeciw praniu pieniędzy
+
+117
+00:05:45,374 --> 00:05:47,716
+i zgodził się na konfiskatę 1,7 miliarda dolarów.
+
+118
+00:05:48,076 --> 00:05:51,574
+Zapłacił też syndykowi dodatkowe 543 miliony dolarów.
+
+119
+00:05:51,934 --> 00:05:54,378
+Suma syndyka wciąż rosła.
+
+120
+00:05:54,378 --> 00:05:59,984
+Na początku 2026 roku odzyskał lub uzgodnił odzyskanie około 15,4 miliarda dolarów.
+
+121
+00:06:00,344 --> 00:06:02,411
+Te pieniądze wypłaca się w transzach.
+
+122
+00:06:02,411 --> 00:06:08,958
+Na początku 2026 roku wszystkie konta z roszczeniami do około 1,8 miliona dolarów spłacono w całości.
+
+123
+00:06:09,318 --> 00:06:13,435
+Większe konta dostały około 73% swoich roszczeń,
+
+124
+00:06:13,435 --> 00:06:16,303
+plus zaliczkę do 500 000 dolarów.
+
+125
+00:06:16,663 --> 00:06:20,660
+A koszt likwidacji nie obciąża ofiar.
+
+126
+00:06:20,660 --> 00:06:25,178
+Płaci go SIPC, finansowana przez branżę instytucja chroniąca klientów domów maklerskich.
+
+127
+00:06:25,538 --> 00:06:29,798
+Ale syndyk mógł wypłacać tylko tym, którzy mieli konto bezpośrednio w firmie Madoffa.
+
+128
+00:06:30,158 --> 00:06:33,980
+Z około 16 000 roszczeń mniej więcej dwie trzecie odrzucono.
+
+129
+00:06:33,980 --> 00:06:38,567
+Ci ludzie inwestowali przez fundusze zasilające i inne podmioty, nie bezpośrednio.
+
+130
+00:06:38,927 --> 00:06:41,882
+Więc Departament Sprawiedliwości utworzył osobny fundusz,
+
+131
+00:06:41,882 --> 00:06:44,233
+dla ofiar, do których syndyk nie mógł dotrzeć.
+
+132
+00:06:44,233 --> 00:06:46,344
+Wypłacił ponad 4,3 miliarda dolarów.
+
+133
+00:06:46,704 --> 00:06:51,102
+Trafiły one do 40 930 ofiar w 127 krajach.
+
+134
+00:06:51,462 --> 00:06:54,338
+Większość straciła mniej niż 500 000 dolarów.
+
+135
+00:06:54,698 --> 00:06:58,753
+Około 2,2 miliarda dolarów tego funduszu pochodziło z tego samego źródła co wcześniej.
+
+136
+00:06:58,753 --> 00:06:59,903
+Z majątku Picowera.
+
+137
+00:07:00,263 --> 00:07:04,192
+Razem oba programy zwróciły około 19 miliardów dolarów.
+
+138
+00:07:04,552 --> 00:07:09,290
+Ofiarom Departamentu Sprawiedliwości pokryło to około 94% strat.
+
+139
+00:07:11,790 --> 00:07:15,821
+Według syndyka żadne odzyskanie środków z piramidy Ponziego w historii nawet się do tego nie zbliża,
+
+140
+00:07:15,821 --> 00:07:18,327
+ani w dolarach, ani w odsetku odzyskanych pieniędzy.
+
+141
+00:07:18,687 --> 00:07:20,449
+Tutaj pieniądze ukrywały się na widoku.
+
+142
+00:07:20,449 --> 00:07:23,268
+Na kontach ludzi, którym nimi zapłacono.
+
+143
+00:07:23,628 --> 00:07:25,462
+Ale nie wszyscy odzyskali wszystko.
+
+144
+00:07:25,462 --> 00:07:29,475
+Straty nigdy niezgłoszone, lata czekania, rozbite rodziny.
+
+145
+00:07:29,475 --> 00:07:30,851
+Nic z tego nie wróci.
+
+146
+00:07:31,211 --> 00:07:34,633
+Bernard Madoff zmarł w więzieniu w kwietniu 2021 roku.
+
+147
+00:07:34,633 --> 00:07:35,411
+Miał 82 lata.
+
+148
+00:07:35,771 --> 00:07:37,376
+Odzyskiwanie trwa.
+
+149
+00:07:37,376 --> 00:07:41,281
+W dniu powstania tego filmu syndyk wciąż dokonuje wypłat.
+
+150
+00:07:45,181 --> 00:07:47,242
+Więc gdzie podziało się 65 miliardów dolarów?
+
+151
+00:07:47,602 --> 00:07:51,175
+Większość była zawsze tylko atramentem, na 4800 wyciągach.
+
+152
+00:07:51,535 --> 00:07:54,349
+Prawdziwe pieniądze przechodziły z rąk do rąk.
+
+153
+00:07:54,349 --> 00:07:56,990
+I pozew po pozwie zostały odebrane.
+
+154
+00:07:57,350 --> 00:07:58,482
+To jest Siphon Files.
+
+155
+00:07:58,482 --> 00:08:01,502
+Każde twierdzenie w tym filmie ma źródło w opisie.
