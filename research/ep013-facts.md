@@ -44,6 +44,8 @@ Data-limită a informației: 29 dec 2026. Doar surse primare sau oficiale; „ap
 - S9 SDNY, DPA JPMorgan, 7 ian 2014 (justice.gov)
 - S10 SIPC / madofftrustee.com, 27 feb 2026 (a 17-a distribuire)
 - S11 DOJ / SDNY, a 10-a distribuire MVF, 30 dec 2024
+- S12 Second Circuit, In re Bernard L. Madoff Investment Securities LLC, 654 F.3d 229 (2d Cir., 16 aug 2011) — metoda „net investment”; profiturile fictive nu se plătesc („would have the absurd effect of treating fictitious and arbitrarily assigned paper profits as real”)
+- S13 GAO, raport despre creanțele Madoff: din ~16.000 de creanțe, ~66% respinse pentru că nu erau titulari direcți (investiseră prin fonduri sau alte vehicule)
 
 ## Fotografii (Wikimedia Commons, licență liberă) — de descărcat
 | Fișier Commons | Licență | Autor / atribuire |
