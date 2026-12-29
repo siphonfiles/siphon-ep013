@@ -80,6 +80,21 @@
   "seed": 1
  },
  {
+  "id": "a8b",
+  "text": "Picture it with small numbers. You hand over a hundred dollars. A year later, your statement says a hundred and ten.",
+  "seed": 1
+ },
+ {
+  "id": "a8c",
+  "text": "If you ask for your money back, it's paid out of the next person's hundred.",
+  "seed": 1
+ },
+ {
+  "id": "a8d",
+  "text": "As long as most people leave their money in, nobody notices the hole.",
+  "seed": 1
+ },
+ {
   "id": "a9",
   "text": "And every statement made the paper fortune bigger. Profits that were never earned, on trades that never happened.",
   "seed": 1
@@ -105,6 +120,11 @@
   "seed": 1
  },
  {
+  "id": "b3b",
+  "text": "He sent his first warning in 2000. Then again in 2001. Then a longer version in 2005.",
+  "seed": 1
+ },
+ {
   "id": "b4",
   "text": "The first two versions of his complaint were set aside. Only the third led to an investigation.",
   "seed": 1
@@ -122,11 +142,6 @@
  {
   "id": "b7",
   "text": "It ran three examinations and two investigations.",
-  "seed": 1
- },
- {
-  "id": "b8",
-  "text": "And its own inspector general later concluded that a thorough and competent investigation was never performed.",
   "seed": 1
  }
 ]

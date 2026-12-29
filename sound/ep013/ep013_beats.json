@@ -108,6 +108,24 @@
   "src": null
  },
  {
+  "id": "a8b",
+  "kind": "vo",
+  "text": "Picture it with small numbers. You hand over a hundred dollars. A year later, your statement says a hundred and ten.",
+  "src": null
+ },
+ {
+  "id": "a8c",
+  "kind": "vo",
+  "text": "If you ask for your money back, it's paid out of the next person's hundred.",
+  "src": null
+ },
+ {
+  "id": "a8d",
+  "kind": "vo",
+  "text": "As long as most people leave their money in, nobody notices the hole.",
+  "src": null
+ },
+ {
   "id": "a9",
   "kind": "vo",
   "text": "And every statement made the paper fortune bigger. Profits that were never earned, on trades that never happened.",
@@ -141,6 +159,12 @@
   "id": "b3",
   "kind": "vo",
   "text": "He went to the Securities and Exchange Commission with his concerns. More than once.",
+  "src": "S6"
+ },
+ {
+  "id": "b3b",
+  "kind": "vo",
+  "text": "He sent his first warning in 2000. Then again in 2001. Then a longer version in 2005.",
   "src": "S6"
  },
  {
@@ -184,6 +208,18 @@
   "kind": "vo",
   "text": "A single check with an independent third party could have shown there were none, the report found.",
   "src": "S6"
+ },
+ {
+  "id": "b11",
+  "kind": "vo",
+  "text": "And there was one more number nobody lined up.",
+  "src": null
+ },
+ {
+  "id": "b12",
+  "kind": "vo",
+  "text": "In January 2008, his firm told the SEC it managed about seventeen billion dollars. That December, the statements added up to almost four times that.",
+  "src": "S1, S2, S3"
  },
  {
   "id": "c3",
@@ -387,6 +423,24 @@
   "id": "e14",
   "kind": "vo",
   "text": "The trustee's total kept climbing. As of early 2026, he had recovered, or agreed to recover, about fifteen point four billion dollars.",
+  "src": "S10"
+ },
+ {
+  "id": "e14d",
+  "kind": "vo",
+  "text": "That money goes out in rounds. As of early 2026, every account with a claim of up to about one point eight million dollars has been paid in full.",
+  "src": "S10"
+ },
+ {
+  "id": "e14e",
+  "kind": "vo",
+  "text": "Larger accounts have received about seventy-three per cent of their claims, on top of an advance of up to five hundred thousand dollars.",
+  "src": "S10"
+ },
+ {
+  "id": "e14f",
+  "kind": "vo",
+  "text": "And the cost of running the liquidation isn't taken from the victims. It's paid by SIPC, the industry-funded body that protects brokerage customers.",
   "src": "S10"
  },
  {

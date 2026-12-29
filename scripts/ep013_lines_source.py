@@ -41,6 +41,9 @@ vo("a5", "Up markets, down markets, the gains kept coming. Small, steady, and re
 vo("a6", "But according to his own guilty plea, there were no trades.", "S4")
 vo("a7", "The money from new clients was simply used to pay the clients who wanted to cash out.", "S3, S4")
 vo("a8", "That's a Ponzi scheme. It works for as long as new money comes in faster than old money leaves.", None)
+vo("a8b", "Picture it with small numbers. You hand over a hundred dollars. A year later, your statement says a hundred and ten.", None)
+vo("a8c", "If you ask for your money back, it's paid out of the next person's hundred.", None)
+vo("a8d", "As long as most people leave their money in, nobody notices the hole.", None)
 vo("a9", "And every statement made the paper fortune bigger. Profits that were never earned, on trades that never happened.", "S3")
 vo("a10", "That's how sixty-five billion dollars appeared. On paper.", "S3")
 
@@ -49,6 +52,7 @@ card("c2", 1.8, "2 · THE WARNINGS")
 vo("b1", "The returns were so smooth that some people did the maths, and didn't like the answer.", "S6")
 vo("b2", "One of them was a fraud investigator called Harry Markopolos.", "S6")
 vo("b3", "He went to the Securities and Exchange Commission with his concerns. More than once.", "S6")
+vo("b3b", "He sent his first warning in 2000. Then again in 2001. Then a longer version in 2005.", "S6")
 vo("b4", "The first two versions of his complaint were set aside. Only the third led to an investigation.", "S6")
 vo("b5", "Its title didn't leave much room for doubt. The World's Largest Hedge Fund Is a Fraud.", "S6")
 vo("b6", "Between 1992 and 2008, the SEC received six substantive complaints about Madoff.", "S6")
@@ -56,6 +60,8 @@ vo("b7", "It ran three examinations and two investigations.", "S6")
 vo("b8", "And its own inspector general later concluded that a thorough and competent investigation was never performed.", "S6")
 vo("b9", "Investigators caught him in lies, the report says. But they never checked where the trades actually were.", "S6")
 vo("b10", "A single check with an independent third party could have shown there were none, the report found.", "S6")
+vo("b11", "And there was one more number nobody lined up.", None)
+vo("b12", "In January 2008, his firm told the SEC it managed about seventeen billion dollars. That December, the statements added up to almost four times that.", "S1, S2, S3")
 
 # ------------------------------------------------------------------ act 3: the run
 card("c3", 1.8, "3 · THE RUN")
@@ -94,6 +100,9 @@ vo("e12", "Then came the bank. Madoff's main account was at JPMorgan Chase.", "S
 vo("e13", "In 2014, the bank admitted failures in its anti-money laundering controls, and agreed to forfeit one point seven billion dollars.", "S9")
 vo("e13b", "It paid the trustee another five hundred and forty-three million on top.", "S9")
 vo("e14", "The trustee's total kept climbing. As of early 2026, he had recovered, or agreed to recover, about fifteen point four billion dollars.", "S10")
+vo("e14d", "That money goes out in rounds. As of early 2026, every account with a claim of up to about one point eight million dollars has been paid in full.", "S10")
+vo("e14e", "Larger accounts have received about seventy-three per cent of their claims, on top of an advance of up to five hundred thousand dollars.", "S10")
+vo("e14f", "And the cost of running the liquidation isn't taken from the victims. It's paid by SIPC, the industry-funded body that protects brokerage customers.", "S10")
 vo("e14b", "But the trustee could only pay people who had accounts directly with Madoff's firm.", "S13")
 vo("e14c", "Of roughly sixteen thousand claims, about two thirds were turned down. They had invested through feeder funds and other vehicles, not directly.", "S13")
 vo("e15", "So the Justice Department set up a separate fund, for victims the trustee couldn't reach. It paid out more than four point three billion dollars.", "S11")
@@ -132,7 +141,7 @@ if __name__ == "__main__":
     words = sum(len(b["text"].split()) for b in B if b["kind"] == "vo")
     with open(f"{root}/episodes/013-madoff.md", "w") as f:
         f.write("# Ep. 013 — Where Did Bernie Madoff's $65 Billion Actually Go?\n\n")
-        f.write(f"Script v1, {sum(1 for b in B if b['kind']=='vo')} lines, {words} words. Facts: research/ep013-facts.md.\n\n")
+        f.write(f"Script v2, {sum(1 for b in B if b['kind']=='vo')} lines, {words} words. Facts: research/ep013-facts.md.\n\n")
         for b in B:
             if b["kind"] == "card":
                 f.write(f"\n**[CARD {b['dur']}s] {b['text']}**\n\n")

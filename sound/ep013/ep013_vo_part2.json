@@ -1,5 +1,10 @@
 [
  {
+  "id": "b8",
+  "text": "And its own inspector general later concluded that a thorough and competent investigation was never performed.",
+  "seed": 1
+ },
+ {
   "id": "b9",
   "text": "Investigators caught him in lies, the report says. But they never checked where the trades actually were.",
   "seed": 1
@@ -7,6 +12,16 @@
  {
   "id": "b10",
   "text": "A single check with an independent third party could have shown there were none, the report found.",
+  "seed": 1
+ },
+ {
+  "id": "b11",
+  "text": "And there was one more number nobody lined up.",
+  "seed": 1
+ },
+ {
+  "id": "b12",
+  "text": "In January 2008, his firm told the SEC it managed about seventeen billion dollars. That December, the statements added up to almost four times that.",
   "seed": 1
  },
  {

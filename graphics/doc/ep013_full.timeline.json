@@ -1,0 +1,600 @@
+{
+ "beats": [
+  {
+   "id": "t1",
+   "kind": "vo",
+   "start": 0.6,
+   "end": 7.558,
+   "text": "On the first of December, 2008, about forty-eight hundred account statements went out from an office in Midtown Manhattan."
+  },
+  {
+   "id": "t2",
+   "kind": "vo",
+   "start": 7.858,
+   "end": 11.793,
+   "text": "Added together, they said the clients owned sixty-four point eight billion dollars."
+  },
+  {
+   "id": "t3",
+   "kind": "vo",
+   "start": 12.093,
+   "end": 16.063,
+   "text": "Ten days later, the man who signed them told his sons it was all one big lie."
+  },
+  {
+   "id": "t4",
+   "kind": "vo",
+   "start": 16.363,
+   "end": 18.626,
+   "text": "So where did sixty-five billion dollars go?"
+  },
+  {
+   "id": "t5",
+   "kind": "vo",
+   "start": 18.926,
+   "end": 23.317,
+   "text": "The honest answer is stranger than any heist. Most of it never existed."
+  },
+  {
+   "id": "t6",
+   "kind": "vo",
+   "start": 23.617,
+   "end": 28.425,
+   "text": "And the money that did exist? Most of it has been found. This is the story of where it went."
+  },
+  {
+   "id": "c0",
+   "kind": "card",
+   "start": 28.775,
+   "end": 31.175,
+   "text": "WHERE DID THE $65 BILLION GO?"
+  },
+  {
+   "id": "c1",
+   "kind": "card",
+   "start": 31.525,
+   "end": 33.325,
+   "text": "1 \u00b7 THE MACHINE"
+  },
+  {
+   "id": "a1",
+   "kind": "vo",
+   "start": 33.675,
+   "end": 38.742,
+   "text": "Bernard Madoff was not a stranger on Wall Street. He had been chairman of the Nasdaq stock market."
+  },
+  {
+   "id": "a2",
+   "kind": "vo",
+   "start": 39.042,
+   "end": 43.565,
+   "text": "His firm had two sides. One was a real trading business, run in the open."
+  },
+  {
+   "id": "a3",
+   "kind": "vo",
+   "start": 43.865,
+   "end": 47.693,
+   "text": "The other managed money for private clients. And that side was the secret."
+  },
+  {
+   "id": "a3b",
+   "kind": "vo",
+   "start": 47.993,
+   "end": 55.605,
+   "text": "Over the years, money came from individuals, charities, trusts, pension funds and hedge funds. Some of them from all over the world."
+  },
+  {
+   "id": "a3c",
+   "kind": "vo",
+   "start": 55.905,
+   "end": 62.451,
+   "text": "Many never met him. They were in funds that quietly passed their money on to Madoff. Wall Street called them feeder funds."
+  },
+  {
+   "id": "a4",
+   "kind": "vo",
+   "start": 62.751,
+   "end": 67.42,
+   "text": "Clients sent him cash. Every month, they got a statement showing trades, and profits."
+  },
+  {
+   "id": "a5",
+   "kind": "vo",
+   "start": 67.72,
+   "end": 72.406,
+   "text": "Up markets, down markets, the gains kept coming. Small, steady, and remarkably smooth."
+  },
+  {
+   "id": "a6",
+   "kind": "vo",
+   "start": 72.706,
+   "end": 75.589,
+   "text": "But according to his own guilty plea, there were no trades."
+  },
+  {
+   "id": "a7",
+   "kind": "vo",
+   "start": 75.889,
+   "end": 79.925,
+   "text": "The money from new clients was simply used to pay the clients who wanted to cash out."
+  },
+  {
+   "id": "a8",
+   "kind": "vo",
+   "start": 80.225,
+   "end": 85.434,
+   "text": "That's a Ponzi scheme. It works for as long as new money comes in faster than old money leaves."
+  },
+  {
+   "id": "a9",
+   "kind": "vo",
+   "start": 85.734,
+   "end": 91.44,
+   "text": "And every statement made the paper fortune bigger. Profits that were never earned, on trades that never happened."
+  },
+  {
+   "id": "a10",
+   "kind": "vo",
+   "start": 91.74,
+   "end": 94.817,
+   "text": "That's how sixty-five billion dollars appeared. On paper."
+  },
+  {
+   "id": "c2",
+   "kind": "card",
+   "start": 95.167,
+   "end": 96.967,
+   "text": "2 \u00b7 THE WARNINGS"
+  },
+  {
+   "id": "b1",
+   "kind": "vo",
+   "start": 97.317,
+   "end": 101.801,
+   "text": "The returns were so smooth that some people did the maths, and didn't like the answer."
+  },
+  {
+   "id": "b2",
+   "kind": "vo",
+   "start": 102.101,
+   "end": 105.333,
+   "text": "One of them was a fraud investigator called Harry Markopolos."
+  },
+  {
+   "id": "b3",
+   "kind": "vo",
+   "start": 105.633,
+   "end": 110.039,
+   "text": "He went to the Securities and Exchange Commission with his concerns. More than once."
+  },
+  {
+   "id": "b4",
+   "kind": "vo",
+   "start": 110.339,
+   "end": 115.115,
+   "text": "The first two versions of his complaint were set aside. Only the third led to an investigation."
+  },
+  {
+   "id": "b5",
+   "kind": "vo",
+   "start": 115.415,
+   "end": 120.046,
+   "text": "Its title didn't leave much room for doubt. The World's Largest Hedge Fund Is a Fraud."
+  },
+  {
+   "id": "b6",
+   "kind": "vo",
+   "start": 120.346,
+   "end": 126.094,
+   "text": "Between 1992 and 2008, the SEC received six substantive complaints about Madoff."
+  },
+  {
+   "id": "b7",
+   "kind": "vo",
+   "start": 126.394,
+   "end": 129.608,
+   "text": "It ran three examinations and two investigations."
+  },
+  {
+   "id": "b8",
+   "kind": "vo",
+   "start": 129.908,
+   "end": 135.121,
+   "text": "And its own inspector general later concluded that a thorough and competent investigation was never performed."
+  },
+  {
+   "id": "b9",
+   "kind": "vo",
+   "start": 135.421,
+   "end": 140.86,
+   "text": "Investigators caught him in lies, the report says. But they never checked where the trades actually were."
+  },
+  {
+   "id": "b10",
+   "kind": "vo",
+   "start": 141.16,
+   "end": 145.84,
+   "text": "A single check with an independent third party could have shown there were none, the report found."
+  },
+  {
+   "id": "c3",
+   "kind": "card",
+   "start": 146.19,
+   "end": 147.99,
+   "text": "3 \u00b7 THE RUN"
+  },
+  {
+   "id": "d1",
+   "kind": "vo",
+   "start": 148.34,
+   "end": 152.81,
+   "text": "What finally ended it wasn't a regulator. It was a financial crisis."
+  },
+  {
+   "id": "d2",
+   "kind": "vo",
+   "start": 153.11,
+   "end": 158.345,
+   "text": "In late 2008, with markets collapsing, clients wanted their money back. All at once."
+  },
+  {
+   "id": "d3",
+   "kind": "vo",
+   "start": 158.645,
+   "end": 162.633,
+   "text": "According to the FBI complaint, requests reached about seven billion dollars."
+  },
+  {
+   "id": "d4",
+   "kind": "vo",
+   "start": 162.933,
+   "end": 167.689,
+   "text": "There was nothing like that in the account. The machine needed new money, and the new money had stopped."
+  },
+  {
+   "id": "d5",
+   "kind": "vo",
+   "start": 167.989,
+   "end": 172.2,
+   "text": "On the tenth of December, he met senior people at his firm, including his sons."
+  },
+  {
+   "id": "d6",
+   "kind": "vo",
+   "start": 172.5,
+   "end": 176.971,
+   "text": "He said he was finished. That it was all one big lie. Basically, a giant Ponzi scheme."
+  },
+  {
+   "id": "d7",
+   "kind": "vo",
+   "start": 177.271,
+   "end": 181.974,
+   "text": "His sons went to the authorities. The next morning, FBI agents knocked on his door."
+  },
+  {
+   "id": "d8",
+   "kind": "vo",
+   "start": 182.274,
+   "end": 187.349,
+   "text": "One of them asked if there was an innocent explanation. He said there was no innocent explanation."
+  },
+  {
+   "id": "d9",
+   "kind": "vo",
+   "start": 187.649,
+   "end": 191.328,
+   "text": "In March 2009, he pleaded guilty to eleven federal crimes."
+  },
+  {
+   "id": "d10",
+   "kind": "vo",
+   "start": 191.628,
+   "end": 195.699,
+   "text": "That June, the judge gave him one hundred and fifty years. The maximum."
+  },
+  {
+   "id": "c4",
+   "kind": "card",
+   "start": 196.049,
+   "end": 197.849,
+   "text": "4 \u00b7 WHERE IT WENT"
+  },
+  {
+   "id": "e1",
+   "kind": "vo",
+   "start": 198.199,
+   "end": 202.134,
+   "text": "So, back to the question. Where did the sixty-five billion dollars go?"
+  },
+  {
+   "id": "e2",
+   "kind": "vo",
+   "start": 202.434,
+   "end": 207.458,
+   "text": "Start with the fact that most of it was never there. It was fake profit, printed on paper."
+  },
+  {
+   "id": "e3",
+   "kind": "vo",
+   "start": 207.758,
+   "end": 214.043,
+   "text": "The real money, the cash people actually deposited, was much smaller. Roughly seventeen to twenty billion dollars."
+  },
+  {
+   "id": "e4",
+   "kind": "vo",
+   "start": 214.343,
+   "end": 217.628,
+   "text": "And most of that real money didn't vanish either. It moved."
+  },
+  {
+   "id": "e5",
+   "kind": "vo",
+   "start": 217.928,
+   "end": 223.77,
+   "text": "Over the decades, it was paid out to earlier clients. As withdrawals, as returns, as profit."
+  },
+  {
+   "id": "e6",
+   "kind": "vo",
+   "start": 224.07,
+   "end": 226.663,
+   "text": "Some of them took out far more than they ever put in."
+  },
+  {
+   "id": "e6b",
+   "kind": "vo",
+   "start": 226.963,
+   "end": 231.048,
+   "text": "Which raised a brutal question. When the firm collapsed, which number should count?"
+  },
+  {
+   "id": "e6c",
+   "kind": "vo",
+   "start": 231.348,
+   "end": 236.579,
+   "text": "The balance on a client's last statement? Or the cash they actually put in, minus what they took out?"
+  },
+  {
+   "id": "e6d",
+   "kind": "vo",
+   "start": 236.879,
+   "end": 241.309,
+   "text": "The trustee chose the cash. Fake profit, he argued, is not money anyone is owed."
+  },
+  {
+   "id": "e6e",
+   "kind": "vo",
+   "start": 241.609,
+   "end": 247.536,
+   "text": "Clients who had spent years believing in their statements fought him in court. And in 2011, they lost."
+  },
+  {
+   "id": "e6f",
+   "kind": "vo",
+   "start": 247.836,
+   "end": 253.28,
+   "text": "The appeals court said that paying out the statement balances would treat fictitious paper profits as real."
+  },
+  {
+   "id": "e6g",
+   "kind": "vo",
+   "start": 253.58,
+   "end": 261.48,
+   "text": "That one ruling split the victims in two. Net losers, who had put in more than they ever got back. And net winners, who had taken out more."
+  },
+  {
+   "id": "e7",
+   "kind": "vo",
+   "start": 261.78,
+   "end": 266.615,
+   "text": "So after the arrest, a court-appointed trustee, Irving Picard, went after that money."
+  },
+  {
+   "id": "e8",
+   "kind": "vo",
+   "start": 266.915,
+   "end": 273.845,
+   "text": "He sued banks, feeder funds, and the net winners. The people who, often without knowing it, had been paid with other people's money."
+  },
+  {
+   "id": "e9",
+   "kind": "vo",
+   "start": 274.145,
+   "end": 279.658,
+   "text": "The biggest single payment came from the estate of one of Madoff's longest-standing clients, Jeffry Picower."
+  },
+  {
+   "id": "e9b",
+   "kind": "vo",
+   "start": 279.958,
+   "end": 287.624,
+   "text": "Picower had died in 2009. Over the years, he had taken billions out of his Madoff accounts. He said he never knew about the fraud."
+  },
+  {
+   "id": "e10",
+   "kind": "vo",
+   "start": 287.924,
+   "end": 295.094,
+   "text": "In 2010, his widow agreed to hand back seven point two billion dollars. Every penny he had received, according to the prosecutors."
+  },
+  {
+   "id": "e11",
+   "kind": "vo",
+   "start": 295.394,
+   "end": 298.943,
+   "text": "At the time, it was the largest forfeiture in American history."
+  },
+  {
+   "id": "e12",
+   "kind": "vo",
+   "start": 299.243,
+   "end": 302.995,
+   "text": "Then came the bank. Madoff's main account was at JPMorgan Chase."
+  },
+  {
+   "id": "e13",
+   "kind": "vo",
+   "start": 303.295,
+   "end": 310.59,
+   "text": "In 2014, the bank admitted failures in its anti-money laundering controls, and agreed to forfeit one point seven billion dollars."
+  },
+  {
+   "id": "e13b",
+   "kind": "vo",
+   "start": 310.89,
+   "end": 314.388,
+   "text": "It paid the trustee another five hundred and forty-three million on top."
+  },
+  {
+   "id": "e14",
+   "kind": "vo",
+   "start": 314.688,
+   "end": 322.738,
+   "text": "The trustee's total kept climbing. As of early 2026, he had recovered, or agreed to recover, about fifteen point four billion dollars."
+  },
+  {
+   "id": "e14b",
+   "kind": "vo",
+   "start": 323.038,
+   "end": 327.298,
+   "text": "But the trustee could only pay people who had accounts directly with Madoff's firm."
+  },
+  {
+   "id": "e14c",
+   "kind": "vo",
+   "start": 327.598,
+   "end": 336.007,
+   "text": "Of roughly sixteen thousand claims, about two thirds were turned down. They had invested through feeder funds and other vehicles, not directly."
+  },
+  {
+   "id": "e15",
+   "kind": "vo",
+   "start": 336.307,
+   "end": 343.724,
+   "text": "So the Justice Department set up a separate fund, for victims the trustee couldn't reach. It paid out more than four point three billion dollars."
+  },
+  {
+   "id": "e16",
+   "kind": "vo",
+   "start": 344.024,
+   "end": 348.422,
+   "text": "It went to forty thousand nine hundred and thirty victims in a hundred and twenty-seven countries."
+  },
+  {
+   "id": "e17",
+   "kind": "vo",
+   "start": 348.722,
+   "end": 351.598,
+   "text": "Most of them had lost less than half a million dollars."
+  },
+  {
+   "id": "e17b",
+   "kind": "vo",
+   "start": 351.898,
+   "end": 357.029,
+   "text": "About two point two billion of that fund came from the same place as before. The Picower estate."
+  },
+  {
+   "id": "e18",
+   "kind": "vo",
+   "start": 357.329,
+   "end": 361.258,
+   "text": "Together, the two programmes have returned around nineteen billion dollars."
+  },
+  {
+   "id": "e19",
+   "kind": "vo",
+   "start": 361.558,
+   "end": 366.296,
+   "text": "For those Justice Department victims, that covered about ninety-four per cent of what they lost."
+  },
+  {
+   "id": "c5",
+   "kind": "card",
+   "start": 366.646,
+   "end": 368.446,
+   "text": "5 \u00b7 THE PAPER"
+  },
+  {
+   "id": "f1",
+   "kind": "vo",
+   "start": 368.796,
+   "end": 375.333,
+   "text": "According to the trustee, no Ponzi scheme recovery in history comes close, in dollars or in share of the money recovered."
+  },
+  {
+   "id": "f2",
+   "kind": "vo",
+   "start": 375.633,
+   "end": 380.214,
+   "text": "Here, it was hiding in plain sight. In the accounts of the people who had been paid with it."
+  },
+  {
+   "id": "f3",
+   "kind": "vo",
+   "start": 380.514,
+   "end": 387.737,
+   "text": "But not everyone was made whole. Losses that were never filed, years of waiting, families broken apart. None of that comes back."
+  },
+  {
+   "id": "f4",
+   "kind": "vo",
+   "start": 388.037,
+   "end": 392.237,
+   "text": "Bernard Madoff died in prison in April 2021. He was eighty-two."
+  },
+  {
+   "id": "f5",
+   "kind": "vo",
+   "start": 392.537,
+   "end": 398.048,
+   "text": "The recovery is still running. As of the date this video was made, the trustee is still making payments."
+  },
+  {
+   "id": "c6",
+   "kind": "card",
+   "start": 398.398,
+   "end": 401.598,
+   "text": "STATUS AS OF 29 DECEMBER 2026\nTrustee: ~$15.4B recovered \u00b7 DOJ fund: $4.3B paid \u00b7 ~94% of DOJ victims' losses"
+  },
+  {
+   "id": "f6",
+   "kind": "vo",
+   "start": 401.948,
+   "end": 404.009,
+   "text": "So where did the sixty-five billion go?"
+  },
+  {
+   "id": "f7",
+   "kind": "vo",
+   "start": 404.309,
+   "end": 407.882,
+   "text": "Most of it was only ever ink, on forty-eight hundred statements."
+  },
+  {
+   "id": "f8",
+   "kind": "vo",
+   "start": 408.182,
+   "end": 413.636,
+   "text": "The real money had been passed from hand to hand. And, one lawsuit at a time, it was taken back."
+  },
+  {
+   "id": "f9",
+   "kind": "vo",
+   "start": 413.936,
+   "end": 418.089,
+   "text": "This is Siphon Files. Every claim in this video is sourced in the description."
+  },
+  {
+   "id": "c7",
+   "kind": "card",
+   "start": 418.439,
+   "end": 421.439,
+   "text": "SOURCES IN THE DESCRIPTION"
+  }
+ ],
+ "total": 422.989
+}
