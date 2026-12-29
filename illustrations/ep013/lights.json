@@ -1,0 +1,146 @@
+{
+ "a1_trading_floor_2000s": [
+  567,
+  671,
+  102,
+  "flicker"
+ ],
+ "a2_trading_desk_real": [
+  339,
+  508,
+  70,
+  "slow"
+ ],
+ "a3c_offshore_office": [
+  340,
+  602,
+  71,
+  "slow"
+ ],
+ "a5_steady_chart_paper": [
+  505,
+  215,
+  115,
+  "flicker"
+ ],
+ "a6_empty_server_room": [
+  1625,
+  388,
+  88,
+  "flicker"
+ ],
+ "b10_phone_on_desk": [
+  418,
+  79,
+  70,
+  "slow"
+ ],
+ "b6_inbox_tray": [
+  414,
+  156,
+  220,
+  "flicker"
+ ],
+ "b8_hearing_room": [
+  567,
+  641,
+  70,
+  "slow"
+ ],
+ "d10_gavel": [
+  228,
+  195,
+  70,
+  "slow"
+ ],
+ "d2_crowd_bank": [
+  265,
+  83,
+  124,
+  "flicker"
+ ],
+ "d3_phones_ringing": [
+  1533,
+  841,
+  70,
+  "slow"
+ ],
+ "d4_empty_safe": [
+  487,
+  63,
+  70,
+  "slow"
+ ],
+ "d7_apartment_door_morning": [
+  8,
+  689,
+  70,
+  "slow"
+ ],
+ "e12_bank_lobby": [
+  340,
+  445,
+  70,
+  "slow"
+ ],
+ "e14_counting_room": [
+  1021,
+  262,
+  180,
+  "flicker"
+ ],
+ "e16_world_map_lights": [
+  44,
+  688,
+  153,
+  "flicker"
+ ],
+ "e3_real_cash_small": [
+  400,
+  44,
+  135,
+  "flicker"
+ ],
+ "e6b_scales_justice": [
+  345,
+  296,
+  121,
+  "flicker"
+ ],
+ "e7_trustee_office": [
+  306,
+  660,
+  70,
+  "slow"
+ ],
+ "e8_lawsuit_boxes": [
+  239,
+  788,
+  70,
+  "slow"
+ ],
+ "f4_prison_corridor": [
+  176,
+  636,
+  70,
+  "slow"
+ ],
+ "f7_ink_bottle": [
+  660,
+  701,
+  70,
+  "slow"
+ ],
+ "f8_hands_return": [
+  1305,
+  61,
+  114,
+  "flicker"
+ ],
+ "t2b_stacked_statements": [
+  1318,
+  403,
+  123,
+  "flicker"
+ ]
+}
