@@ -20,10 +20,10 @@ sys.path.insert(0, SOUND)
 from sting_design import SR, lowpass  # noqa: E402
 import heist_tracks as HT  # noqa: E402
 
-GAP_VO = 0.30
+GAP_VO = 0.36
 GAP_CARD = 0.35
 LEAD_IN = 0.6
-TAIL = 1.2
+TAIL = 3.0
 # (track, first beat id, last beat id) — music only here
 MUSIC = [("clockwork", "t1", "t6"), ("spy_wire", "a3", "a10"), ("vault_run", "d1", "d8"),
          ("curious_pluck", "e6b", "e11"), ("memory_piano", "f3", None)]

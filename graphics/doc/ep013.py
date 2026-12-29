@@ -163,7 +163,8 @@ def build(tl):
     L("b3b", P(M.three_versions, source="[S6]"), ST("2000. 2001. 2005.", S.AMBER, v=2))
     L("b4", IL("b5_memo_desk", "in", statement="Only the third led to an investigation."), ST("Set aside. Twice.", S.RED, v=7))
     L("b5", P(E.quote_v, v=0, quote="The World's Largest Hedge Fund Is a Fraud", who="MARKOPOLOS · COMPLAINT TITLE",
-              source="[S6]"))
+              source="[S6]"),
+        ST("The title said it plainly.", S.AMBER, v=3))
     L("b6", P(M.sec_tally, source="[S6]"), ST("Six warnings in sixteen years.", S.AMBER, v=2))
     L("b7", IL("b8_hearing_room", "in", kicker="3 EXAMINATIONS · 2 INVESTIGATIONS", source="[S6]"))
     L("b8", P(E.quote_v, v=1, quote="A thorough and competent investigation or examination was never performed.",
