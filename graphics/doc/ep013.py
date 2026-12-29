@@ -139,7 +139,7 @@ def build(tl):
         P(M.photo_card, v=1, kicker="BERNARD L. MADOFF", line="Not a stranger on Wall Street.", source="[S2]"))
     L("a2", P(M.two_sides, source="[S2]"), IL("a2_trading_desk_real", "in"))
     L("a3", IL("a3_closed_door_17th", "in", statement="That side was the secret."))
-    L("a3b", IL("a3b_charity_hall", "in", kicker="CHARITIES · TRUSTS · PENSION FUNDS"),
+    L("a3b", ST("Individuals. Charities. Pension funds.", v=2),
         IL("a3c_offshore_office", "in", kicker="FROM ALL OVER THE WORLD", source="[S3]"))
     L("a3c", P(M.feeder_tree, source="[S3] [S13]"), IL("a4_wire_transfer_desk", "in", statement="Feeder funds."))
     L("a4", P(M.statement_sheet, v=0, source="[S3]"), IL("a9_printer_paper", "in"))
@@ -159,8 +159,8 @@ def build(tl):
     C("c2", 2, "THE WARNINGS")
     L("b1", IL("b1_calculator_night", "in", kicker="SOME PEOPLE DID THE MATHS"), ST("They didn't like the answer.", v=6))
     L("b2", IL("b2_boston_window", "in", kicker="HARRY MARKOPOLOS · FRAUD INVESTIGATOR", source="[S6]"))
-    L("b3", IL("b3_federal_building", "in", kicker="THE SEC", statement="More than once."))
-    L("b3b", P(M.three_versions, source="[S6]"), IL("b4_filing_cabinet", "in"))
+    L("b3", ST("He went to the SEC. More than once.", v=1))
+    L("b3b", P(M.three_versions, source="[S6]"), ST("2000. 2001. 2005.", S.AMBER, v=2))
     L("b4", IL("b5_memo_desk", "in", statement="Only the third led to an investigation."), ST("Set aside. Twice.", S.RED, v=7))
     L("b5", P(E.quote_v, v=0, quote="The World's Largest Hedge Fund Is a Fraud", who="MARKOPOLOS · COMPLAINT TITLE",
               source="[S6]"))
