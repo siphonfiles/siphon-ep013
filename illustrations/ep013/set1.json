@@ -1,0 +1,270 @@
+{
+ "style": " Photorealistic cinematic film still from a prestige financial-crime documentary, New York City, late 2000s, shot on 35mm film with a 40mm lens, low-key moody lighting, warm tungsten desk lamps against cold blue-grey night light, deep charcoal and amber shadows, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions. No hands near any face.",
+ "images": [
+  {
+   "id": "t1_statements_mailroom",
+   "prompt": "A long table in an old office mailroom at night, hundreds of white envelopes stacked in neat towers, a postal scale, a desk lamp, blank account statements fanned out, no readable writing.",
+   "seed": 13000
+  },
+  {
+   "id": "t1b_envelope_slot",
+   "prompt": "Close-up of a white business envelope sliding into a brass mail slot of a Manhattan apartment door, evening light, no writing visible.",
+   "seed": 13001
+  },
+  {
+   "id": "t2_statement_closeup",
+   "prompt": "Extreme close-up of a printed brokerage account statement on a mahogany desk, columns of tiny blurred figures out of focus, a fountain pen and reading glasses beside it, warm lamp light, nothing legible.",
+   "seed": 13002
+  },
+  {
+   "id": "t2b_stacked_statements",
+   "prompt": "A tall stack of paper statements on a wooden desk lit by a single green banker's lamp, the rest of the office in darkness.",
+   "seed": 13003
+  },
+  {
+   "id": "t3_office_corridor_night",
+   "prompt": "An empty elegant Midtown Manhattan office corridor at night, glass walls, polished floor, one office at the end still lit, nobody visible.",
+   "seed": 13004
+  },
+  {
+   "id": "t5_burning_paper_dark",
+   "prompt": "A single sheet of blank white paper slowly curling at the edges in a dark room, lit only from one side, smoke wisps, dramatic contrast.",
+   "seed": 13005
+  },
+  {
+   "id": "t6_ledger_open",
+   "prompt": "An old leather-bound ledger open on a desk with columns of blurred handwriting out of focus, a magnifying glass resting on it, amber light.",
+   "seed": 13006
+  },
+  {
+   "id": "a1_trading_floor_2000s",
+   "prompt": "A busy 2000s Wall Street trading floor seen from above, rows of desks with old flat monitors glowing green and blue, traders seen from behind and far away, faces not visible.",
+   "seed": 13007
+  },
+  {
+   "id": "a2_trading_desk_real",
+   "prompt": "A real stock trading desk with several monitors showing abstract green and red charts, telephones, headsets, morning light, nobody in frame.",
+   "seed": 13008
+  },
+  {
+   "id": "a3_closed_door_17th",
+   "prompt": "A frosted glass office door at the end of a quiet carpeted hallway, closed, a thin line of light under it, a sense of secrecy.",
+   "seed": 13009
+  },
+  {
+   "id": "a3b_charity_hall",
+   "prompt": "An elegant charity gala hall in New York with round tables and white tablecloths, chandeliers, guests seen as soft blurred silhouettes in the background, no faces in focus.",
+   "seed": 13010
+  },
+  {
+   "id": "a3c_offshore_office",
+   "prompt": "A sleek modern office of an offshore investment fund at dusk, glass desk, palm trees and a harbour visible through the window, nobody in frame.",
+   "seed": 13011
+  },
+  {
+   "id": "a4_wire_transfer_desk",
+   "prompt": "A bank teller counter in the late 2000s with a stack of cash and a wire transfer form, blurred figures behind, no faces, no writing.",
+   "seed": 13012
+  },
+  {
+   "id": "a5_steady_chart_paper",
+   "prompt": "A sheet of graph paper on a desk with a perfectly straight rising pencil line drawn on it, a ruler and a sharpened pencil beside it, lamp light.",
+   "seed": 13013
+  },
+  {
+   "id": "a6_empty_server_room",
+   "prompt": "A small dim back-office room with an old IBM-style computer terminal and dot-matrix printer, printer paper spilling to the floor, nobody in frame.",
+   "seed": 13014
+  },
+  {
+   "id": "a7_cash_in_out",
+   "prompt": "Two hands passing a thick envelope across a desk to two other hands, seen from above, close-up only of hands and sleeves, a warm lamp, no faces.",
+   "seed": 13015
+  },
+  {
+   "id": "a9_printer_paper",
+   "prompt": "Close-up of a dot-matrix printer printing endless pages of figures, perforated paper folding onto the floor, the figures blurred and unreadable.",
+   "seed": 13016
+  },
+  {
+   "id": "b1_calculator_night",
+   "prompt": "A man's hands on an old desktop calculator next to stacks of papers late at night, only hands and cuffs visible, a cup of cold coffee, lamp light.",
+   "seed": 13017
+  },
+  {
+   "id": "b2_boston_window",
+   "prompt": "A small office in Boston at night, a desk covered with binders and printouts, a window with city lights and rain, nobody in frame.",
+   "seed": 13018
+  },
+  {
+   "id": "b3_federal_building",
+   "prompt": "The exterior of a grey federal government office building in Washington DC on a cloudy day, American flag, people as small distant figures.",
+   "seed": 13019
+  },
+  {
+   "id": "b4_filing_cabinet",
+   "prompt": "A government filing room with a grey metal filing cabinet drawer half open, folders inside, fluorescent light, nobody in frame.",
+   "seed": 13020
+  },
+  {
+   "id": "b5_memo_desk",
+   "prompt": "A thick typed memo bound with a black clip lying on a desk under a lamp, its pages blank and out of focus, a red pen beside it.",
+   "seed": 13021
+  },
+  {
+   "id": "b6_inbox_tray",
+   "prompt": "A wire in-tray on a government desk stacked high with unopened envelopes and folders, dusty, fluorescent light.",
+   "seed": 13022
+  },
+  {
+   "id": "b8_hearing_room",
+   "prompt": "An empty congressional hearing room with wooden desks, microphones and leather chairs, flags, morning light, nobody in frame.",
+   "seed": 13023
+  },
+  {
+   "id": "b9_magnifier_docs",
+   "prompt": "A magnifying glass held over a spread of documents on a table, only a hand visible, the documents blurred and unreadable.",
+   "seed": 13024
+  },
+  {
+   "id": "b10_phone_on_desk",
+   "prompt": "An old office desk telephone with a long coiled cord, the receiver lifted off and lying on the desk, dim light.",
+   "seed": 13025
+  },
+  {
+   "id": "d1_crisis_screens",
+   "prompt": "A row of financial television screens in a dark office showing red falling charts in 2008, nobody in frame, red glow on the walls.",
+   "seed": 13026
+  },
+  {
+   "id": "d2_crowd_bank",
+   "prompt": "A crowd of anxious people in winter coats waiting outside a Manhattan bank entrance in December, seen from behind and from a distance, faces not visible, grey daylight.",
+   "seed": 13027
+  },
+  {
+   "id": "d3_phones_ringing",
+   "prompt": "An office desk with three old telephones, their lights blinking, a pile of message slips, late at night, nobody in frame.",
+   "seed": 13028
+  },
+  {
+   "id": "d4_empty_safe",
+   "prompt": "An open bank vault safe deposit drawer that is completely empty, cold light, dramatic shadows.",
+   "seed": 13029
+  },
+  {
+   "id": "d5_boardroom_night",
+   "prompt": "A dark wood-panelled private office in Manhattan at night with a large desk and three empty leather chairs facing it, the city glowing through the window.",
+   "seed": 13030
+  },
+  {
+   "id": "d6_window_city_night",
+   "prompt": "View from a high Midtown Manhattan office window at night over the lit city in December, a faint reflection of an empty office in the glass.",
+   "seed": 13031
+  },
+  {
+   "id": "d7_apartment_door_morning",
+   "prompt": "The hallway outside a luxury Upper East Side apartment door early in the morning, two men in dark coats seen from behind waiting at the door, faces not visible.",
+   "seed": 13032
+  },
+  {
+   "id": "d8_fbi_car_street",
+   "prompt": "A dark unmarked sedan parked on a cold New York street at dawn, steam rising from a manhole, brownstones and an apartment awning, nobody visible.",
+   "seed": 13033
+  },
+  {
+   "id": "d9_courtroom_empty",
+   "prompt": "An empty federal courtroom in Manhattan with the judge's bench, wooden benches and a flag, soft daylight from tall windows.",
+   "seed": 13034
+  },
+  {
+   "id": "d10_gavel",
+   "prompt": "A wooden judge's gavel resting on its block on a bench, dramatic side light, dark background.",
+   "seed": 13035
+  },
+  {
+   "id": "e2_paper_fortune",
+   "prompt": "A huge pile of paper statements on a desk slowly scattering in a draught, as if worthless, dim light, no writing visible.",
+   "seed": 13036
+  },
+  {
+   "id": "e3_real_cash_small",
+   "prompt": "A modest neat stack of real US dollar bills on a bare table next to a much larger tall stack of blank paper, side light, documentary realism.",
+   "seed": 13037
+  },
+  {
+   "id": "e5_money_flowing",
+   "prompt": "Many white envelopes falling through the air in slow motion in a dark room, lit by a single shaft of light.",
+   "seed": 13038
+  },
+  {
+   "id": "e6_beach_mansion",
+   "prompt": "A grand beachfront mansion at sunset with a pool and manicured lawn, seen from the dunes, nobody visible.",
+   "seed": 13039
+  },
+  {
+   "id": "e6b_scales_justice",
+   "prompt": "Old brass scales of justice on a lawyer's desk, perfectly balanced, warm lamp light, law books behind.",
+   "seed": 13040
+  },
+  {
+   "id": "e7_trustee_office",
+   "prompt": "A large law-firm office at night with boxes of documents stacked to the ceiling, banker's boxes labelled with blank labels, a long table, nobody in frame.",
+   "seed": 13041
+  },
+  {
+   "id": "e8_lawsuit_boxes",
+   "prompt": "Rows of white archive boxes on metal shelves in a document warehouse, cold light, receding into darkness.",
+   "seed": 13042
+  },
+  {
+   "id": "e9_palm_beach_estate",
+   "prompt": "An elegant Palm Beach estate at dusk with palm trees and a long driveway, warm windows, nobody visible.",
+   "seed": 13043
+  },
+  {
+   "id": "e10_cheque_signing",
+   "prompt": "A hand signing a document with a fountain pen on a polished table, close-up of the hand and pen only, the document blurred.",
+   "seed": 13044
+  },
+  {
+   "id": "e12_bank_lobby",
+   "prompt": "The grand marble lobby of a big New York bank, high ceilings, brass, people as small blurred figures far away, no logos.",
+   "seed": 13045
+  },
+  {
+   "id": "e14_counting_room",
+   "prompt": "A dim room with a long table where bundles of banknotes are being sorted into neat stacks by gloved hands, only hands visible.",
+   "seed": 13046
+  },
+  {
+   "id": "e16_world_map_lights",
+   "prompt": "An old world map on a wall lit by a desk lamp, dozens of small brass pins scattered across many countries, no text visible.",
+   "seed": 13047
+  },
+  {
+   "id": "e17_kitchen_letter",
+   "prompt": "An elderly person's modest kitchen table with an opened envelope and a cheque lying on it, reading glasses, a cup of tea, morning light, nobody in frame.",
+   "seed": 13048
+  },
+  {
+   "id": "f3_empty_chair_window",
+   "prompt": "An empty armchair by a window in a quiet living room at dusk, an unopened letter on the side table, melancholy light.",
+   "seed": 13049
+  },
+  {
+   "id": "f4_prison_corridor",
+   "prompt": "A long prison corridor with closed cell doors under cold fluorescent light, empty, receding into the distance.",
+   "seed": 13050
+  },
+  {
+   "id": "f7_ink_bottle",
+   "prompt": "Close-up of an old glass ink bottle and a fountain pen nib on blank paper, a single drop of black ink spreading, dramatic light.",
+   "seed": 13051
+  },
+  {
+   "id": "f8_hands_return",
+   "prompt": "A hand placing a small stack of banknotes into another open hand across a table, close-up only of hands, warm light.",
+   "seed": 13052
+  }
+ ]
+}
