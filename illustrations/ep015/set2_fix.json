@@ -1,0 +1,25 @@
+{
+ "style": "Photorealistic cinematic film still from a prestige cyber-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold steel-blue server glow against warm amber lamps, deep charcoal shadows with an amber-gold accent, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions, no readable screens. No hands near any face. No visible faces. No recognisable real people.",
+ "images": [
+  {
+   "id": "r4_frost_on_glass",
+   "prompt": "Extreme close-up of ice crystals spreading across a dark empty glass pane, a blurred blue server light behind it, no people, no hands.",
+   "seed": 1635
+  },
+  {
+   "id": "r4_frost_on_glass_v2",
+   "prompt": "Macro shot of frost creeping over a black glass panel in a dark server room, blurred cyan LEDs behind, no people, no hands.",
+   "seed": 1735
+  },
+  {
+   "id": "r1_light_banknotes",
+   "prompt": "Neat stacks of plain blank paper money bricks with paper bands, seen from the side on a dark desk, soft lamp light, no printed faces, no text.",
+   "seed": 1632
+  },
+  {
+   "id": "r1_light_banknotes_v2",
+   "prompt": "Rows of plain banded cash bricks seen edge-on on a dark wooden desk, warm lamp glow, blurred server racks behind, no faces, no text.",
+   "seed": 1732
+  }
+ ]
+}
