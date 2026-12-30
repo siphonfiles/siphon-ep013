@@ -1,0 +1,435 @@
+{
+ "style": "Photorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face.",
+ "images": [
+  {
+   "id": "t1_alarm_light_dark_bank",
+   "prompt": "A red fire-alarm beacon glowing on a bare concrete wall inside a dark windowless bank corridor, faint haze, nobody present",
+   "seed": 2600
+  },
+  {
+   "id": "t2_fire_truck_dawn",
+   "prompt": "A fire engine parked on a wet empty town street at grey winter dawn, blue lights reflecting on the asphalt, nobody visible",
+   "seed": 2601
+  },
+  {
+   "id": "t3_roll_shutter_closed",
+   "prompt": "A closed steel roll shutter at the end of a dim windowless basement corridor, a torch beam crossing it, nobody present",
+   "seed": 2602
+  },
+  {
+   "id": "t3b_footsteps_leaving",
+   "prompt": "Wet boot prints on a polished stone floor of a closed bank hall leading away towards a glass door with cold grey morning light, nobody present",
+   "seed": 2603
+  },
+  {
+   "id": "t4_clock_1045",
+   "prompt": "A plain analogue wall clock without numerals on a bare wall in a dim windowless basement, hands at quarter to eleven",
+   "seed": 2604
+  },
+  {
+   "id": "t5_empty_boxes_wall",
+   "prompt": "A long wall of small metal safe deposit box doors in a windowless vault, nearly all hanging open and empty, cold light, debris on the floor",
+   "seed": 2605
+  },
+  {
+   "id": "t6_cash_gold_pile",
+   "prompt": "A dark table with scattered banknotes without faces, gold bars and jewellery under a single warm lamp, the rest of the room black",
+   "seed": 2606
+  },
+  {
+   "id": "t6b_vault_hole_beam",
+   "prompt": "A torch beam shining through a round hole drilled through a thick concrete wall into a dark vault, dust in the beam, nobody present",
+   "seed": 2607
+  },
+  {
+   "id": "a1_town_street_night",
+   "prompt": "A quiet German town shopping street at night in winter, wet cobblestones, closed shops, warm street lamps, light mist, nobody around",
+   "seed": 2608
+  },
+  {
+   "id": "a1b_car_park_exterior",
+   "prompt": "A grey multi-storey concrete car park at night next to an older plain bank building, sodium-orange lights on each level, wet empty street",
+   "seed": 2609
+  },
+  {
+   "id": "a2_christmas_window",
+   "prompt": "A shop window with small warm Christmas lights on a dark empty winter street, snow flakes, nobody around",
+   "seed": 2610
+  },
+  {
+   "id": "a3_basement_stairs",
+   "prompt": "Concrete stairs leading down into a dark basement inside a building, a single bulb at the bottom, no windows, nobody present",
+   "seed": 2611
+  },
+  {
+   "id": "a4_box_wall_closed",
+   "prompt": "A neat wall of closed brushed-steel safe deposit boxes inside a clean windowless bank vault, soft warm light, symmetrical",
+   "seed": 2612
+  },
+  {
+   "id": "a5_open_box_valuables",
+   "prompt": "An open safe deposit box drawer on a table in a windowless vault viewing room, holding a velvet ring box, a small gold bar and an envelope, warm lamp light",
+   "seed": 2613
+  },
+  {
+   "id": "a5b_key_in_lock",
+   "prompt": "Close-up of a small brass key in the lock of a steel safe deposit box door inside a windowless vault, shallow depth of field",
+   "seed": 2614
+  },
+  {
+   "id": "a6_envelope_cash",
+   "prompt": "A thick paper envelope of cash lying on a kitchen table at dusk, a cup of tea beside it, warm lamp light, nobody present",
+   "seed": 2615
+  },
+  {
+   "id": "a7_insurance_paper",
+   "prompt": "A plain blank paper form and a fountain pen on a dark wooden desk under a lamp, windowless office",
+   "seed": 2616
+  },
+  {
+   "id": "a8_scale_coins",
+   "prompt": "An old brass weighing scale on a dark table with a single coin on one pan and a pile of jewellery on the other, black background",
+   "seed": 2617
+  },
+  {
+   "id": "b1_car_park_level",
+   "prompt": "Inside an empty multi-storey car park level at night, rows of concrete pillars, sodium-orange lights, oil stains, mist, nobody present",
+   "seed": 2618
+  },
+  {
+   "id": "b2_emergency_exit_door",
+   "prompt": "A grey steel emergency exit door in a concrete car park stairwell standing slightly ajar, faint green glow from the gap, no sign text, nobody present",
+   "seed": 2619
+  },
+  {
+   "id": "b3_corridor_cameras",
+   "prompt": "A narrow windowless basement service corridor with a ceiling security camera and cable trays, dim fluorescent light, nobody present",
+   "seed": 2620
+  },
+  {
+   "id": "b3b_shadow_on_wall",
+   "prompt": "Long shadows of three figures cast on a concrete wall in a dim basement corridor, the people themselves out of frame",
+   "seed": 2621
+  },
+  {
+   "id": "b4_silicone_lock",
+   "prompt": "Close-up of the lock of a grey metal door with a smear of white silicone across the latch, torch light, dark basement",
+   "seed": 2622
+  },
+  {
+   "id": "b5_archive_shelves",
+   "prompt": "A cramped windowless bank archive room in a basement with metal shelves full of cardboard file boxes, one bare bulb, dust, nobody present",
+   "seed": 2623
+  },
+  {
+   "id": "b6_core_drill",
+   "prompt": "A heavy industrial core drill rig bolted to a thick concrete wall inside a dark windowless basement room, drill bit biting in, concrete dust, work light, nobody present",
+   "seed": 2624
+  },
+  {
+   "id": "b6b_concrete_core",
+   "prompt": "A cylindrical concrete drill core lying on the dusty floor of a dark basement room next to a freshly drilled round hole in the wall",
+   "seed": 2625
+  },
+  {
+   "id": "b7_crawl_hole_vault",
+   "prompt": "View through a round hole in a thick concrete wall into a dark windowless room lined with small metal box doors, a torch glow inside, nobody visible",
+   "seed": 2626
+  },
+  {
+   "id": "b8_smoke_detector",
+   "prompt": "A ceiling smoke detector with its small red light glowing in a dusty dark windowless basement room, haze, nobody present",
+   "seed": 2627
+  },
+  {
+   "id": "b9_firefighters_leaving",
+   "prompt": "Two figures in plain dark fire-service jackets without any lettering, seen from behind, walking away down an empty bank corridor towards grey daylight",
+   "seed": 2628
+  },
+  {
+   "id": "b10_parliament_hall",
+   "prompt": "An empty modern parliament committee room with a long curved table, microphones and empty chairs, cool light, nobody present",
+   "seed": 2629
+  },
+  {
+   "id": "b10b_patrol_car_away",
+   "prompt": "An unmarked dark estate car seen from behind driving away down a wet empty town street in the grey morning, tail lights glowing",
+   "seed": 2630
+  },
+  {
+   "id": "c1_server_cabinet",
+   "prompt": "A small old server cabinet in a windowless bank basement with blinking green and amber lights and cables, no readable labels",
+   "seed": 2631
+  },
+  {
+   "id": "c2_afternoon_light",
+   "prompt": "Low winter afternoon sunlight through a small high barred basement window onto a bare concrete floor, dust floating, no view outside",
+   "seed": 2632
+  },
+  {
+   "id": "c3_counter_stopped",
+   "prompt": "An old mechanical tally counter on a dark desk beside the faint glow of a monitor, windowless room, nobody present",
+   "seed": 2633
+  },
+  {
+   "id": "c3b_sunday_empty_street",
+   "prompt": "A deserted German town square on a cold Sunday morning in winter, church tower in the distance, light mist, nobody around",
+   "seed": 2634
+  },
+  {
+   "id": "c4_stairwell_bags",
+   "prompt": "Three large black duffel bags on the landing of a concrete car park stairwell at night, sodium-orange light, nobody present",
+   "seed": 2635
+  },
+  {
+   "id": "c5_scattered_jewelry",
+   "prompt": "Rings and necklaces scattered across a concrete vault floor among loose papers, cold torch light",
+   "seed": 2636
+  },
+  {
+   "id": "c6_watches_left",
+   "prompt": "Several wristwatches without any brand marks lying abandoned on a dusty metal shelf in a dark vault, cold light",
+   "seed": 2637
+  },
+  {
+   "id": "c7_silver_bars",
+   "prompt": "A stack of heavy silver bars left on a concrete vault floor beside an empty open drawer, cold light",
+   "seed": 2638
+  },
+  {
+   "id": "c7b_cash_bundles_floor",
+   "prompt": "Banded bundles of plain paper money lying on a wet vault floor among scattered papers, no printed faces",
+   "seed": 2639
+  },
+  {
+   "id": "c8_melting_gold",
+   "prompt": "Close-up of molten gold being poured from a small crucible into a mould on a workbench in a dark workshop, glowing orange, sparks, only gloved hands visible",
+   "seed": 2640
+  },
+  {
+   "id": "c9_chemical_haze",
+   "prompt": "A dark windowless vault room filled with white chemical haze and powder, rows of open small metal box doors faintly visible, nobody present",
+   "seed": 2641
+  },
+  {
+   "id": "c9b_extinguisher_floor",
+   "prompt": "Two emptied red fire extinguishers lying on a vault floor covered in white powder, dark windowless room",
+   "seed": 2642
+  },
+  {
+   "id": "c10_hair_evidence",
+   "prompt": "A small clear plastic evidence bag holding a few strands of hair lying on a dark steel forensic table under a cold lamp, nobody present",
+   "seed": 2643
+  },
+  {
+   "id": "c11_alarm_night",
+   "prompt": "A blue flashing light reflected on a wet empty street outside a closed old bank building in the middle of the night, nobody around",
+   "seed": 2644
+  },
+  {
+   "id": "c12_vault_chaos",
+   "prompt": "A ransacked windowless bank vault seen from the doorway, hundreds of open small box doors, papers, photographs and items strewn across the floor, torch beams",
+   "seed": 2645
+  },
+  {
+   "id": "c12b_wet_photos",
+   "prompt": "Old family photographs and letters lying soaked in water on a concrete vault floor, close-up, cold light",
+   "seed": 2646
+  },
+  {
+   "id": "d1_crowd_outside_bank",
+   "prompt": "A crowd of people in winter coats seen only from behind standing in front of a closed old bank entrance on a grey winter morning, breath visible in the cold air",
+   "seed": 2647
+  },
+  {
+   "id": "d2_police_tape_night",
+   "prompt": "Red and white plastic barrier fences in front of a closed old bank entrance at night, blue light reflecting on the facade, nobody around",
+   "seed": 2648
+  },
+  {
+   "id": "d2b_rising_graph",
+   "prompt": "A sheet of graph paper on a dark desk with a hand-drawn pencil line rising sharply, a pencil lying beside it, lamp light, no hands",
+   "seed": 2649
+  },
+  {
+   "id": "d3_incident_room",
+   "prompt": "An empty incident room at night, desks with paper files, a pinboard with a map, desk lamps, no windows, nobody present",
+   "seed": 2650
+  },
+  {
+   "id": "d3b_files_stack",
+   "prompt": "Stacks of thick case files on a long table in a dim windowless office, coffee cups, lamp light",
+   "seed": 2651
+  },
+  {
+   "id": "d4_green_gloves",
+   "prompt": "A pair of bright green work gloves lying on a wet concrete car park floor, sodium-orange light, nobody present",
+   "seed": 2652
+  },
+  {
+   "id": "d5_black_sport_car",
+   "prompt": "A black sport estate car seen from behind driving up a concrete car park ramp at night, red tail lights, no number plate visible",
+   "seed": 2653
+  },
+  {
+   "id": "d5b_white_van",
+   "prompt": "A plain white small delivery van without any markings parked in a dark empty concrete car park, seen from the side, sodium-orange light",
+   "seed": 2654
+  },
+  {
+   "id": "d6_license_plate_blank",
+   "prompt": "A blank car number plate with no characters lying on wet gravel beside railway tracks at night",
+   "seed": 2655
+  },
+  {
+   "id": "d6b_highway_night",
+   "prompt": "A long empty motorway at night with light trails, seen from a bridge",
+   "seed": 2656
+  },
+  {
+   "id": "d7_fingerprint_powder",
+   "prompt": "Close-up of grey fingerprint powder on a steel box door with a soft brush lying beside it, torch light",
+   "seed": 2657
+  },
+  {
+   "id": "d7b_shoe_print",
+   "prompt": "A dusty shoe print on a concrete floor in a dark basement, lit by a torch beam",
+   "seed": 2658
+  },
+  {
+   "id": "d8_evidence_shelves",
+   "prompt": "Rows of clear plastic evidence bags with jewellery and envelopes on long metal shelves in a windowless storage room, cold light",
+   "seed": 2659
+  },
+  {
+   "id": "d8b_viewing_table",
+   "prompt": "A long table covered with photographs of jewellery and objects laid out in a neat grid, lamp light, windowless room, nobody present",
+   "seed": 2660
+  },
+  {
+   "id": "d9_tv_studio",
+   "prompt": "An empty dark television studio with a presenter's desk and soft studio lights, cameras in the foreground, nobody present",
+   "seed": 2661
+  },
+  {
+   "id": "d10_red_seatbelt",
+   "prompt": "Close-up of a bright red seat belt across a black leather car seat inside a dark car interior at night",
+   "seed": 2662
+  },
+  {
+   "id": "d10b_sport_rim",
+   "prompt": "Close-up of a dark multi-spoke alloy sport wheel rim of a black car on a wet concrete car park floor, sodium-orange light",
+   "seed": 2663
+  },
+  {
+   "id": "d11_phone_ringing",
+   "prompt": "An old desk phone with a glowing button beside an open notebook on a desk in a dark windowless office, nobody present",
+   "seed": 2664
+  },
+  {
+   "id": "d11b_car_options",
+   "prompt": "A car configuration sample board with leather and paint colour swatches on a table in a dim empty showroom, nobody present",
+   "seed": 2665
+  },
+  {
+   "id": "d12_open_question",
+   "prompt": "A single empty chair facing a wall covered with pinned photographs of empty corridors, cars and objects, red string between them, dim lamp",
+   "seed": 2666
+  },
+  {
+   "id": "d12b_drill_silence",
+   "prompt": "A heavy power drill lying on a concrete basement floor next to its coiled cable, dust, dark basement room, nobody present",
+   "seed": 2667
+  },
+  {
+   "id": "e1_dark_road_out",
+   "prompt": "A dark country road leading out of a town at night, distant tail lights disappearing into mist, nobody visible",
+   "seed": 2668
+  },
+  {
+   "id": "e2_crucible_cooling",
+   "prompt": "A small empty crucible cooling on a dark workshop bench, faint orange glow, tools around, nobody present",
+   "seed": 2669
+  },
+  {
+   "id": "e3_scale_justice",
+   "prompt": "An empty wood-panelled courtroom with benches and a judge's bench, cold daylight from high windows, nobody present",
+   "seed": 2670
+  },
+  {
+   "id": "e4_bank_facade_day",
+   "prompt": "The facade of an older plain stone bank building on an overcast winter day, entrance doors closed, no signs or lettering anywhere",
+   "seed": 2671
+  },
+  {
+   "id": "e5_returned_boxes",
+   "prompt": "Small sealed cardboard boxes and envelopes neatly stacked on a bank counter inside a closed bank hall, warm light, nobody present",
+   "seed": 2672
+  },
+  {
+   "id": "e6_kitchen_letter",
+   "prompt": "An unopened letter on a kitchen table beside reading glasses, late evening lamp light, curtains drawn",
+   "seed": 2673
+  },
+  {
+   "id": "e7_court_corridor",
+   "prompt": "A long empty corridor in an old courthouse with wooden doors and benches, cold light, nobody present",
+   "seed": 2674
+  },
+  {
+   "id": "e8_report_binder",
+   "prompt": "A thick bound report with a plain cover lying on a dark desk under a lamp, windowless office",
+   "seed": 2675
+  },
+  {
+   "id": "e10_alarm_panel_old",
+   "prompt": "An old beige security alarm control panel on a concrete wall in a dim windowless basement, small indicator lights, no readable text",
+   "seed": 2676
+  },
+  {
+   "id": "e11_wall_sensor_missing",
+   "prompt": "A bare concrete vault wall with empty screw holes and a faint outline where a sensor once was, torch light, windowless",
+   "seed": 2677
+  },
+  {
+   "id": "e12_old_camera_1998",
+   "prompt": "An old boxy beige CCTV camera from the late 1990s mounted in a corner of a dim windowless basement ceiling, yellowed casing, cobwebs",
+   "seed": 2678
+  },
+  {
+   "id": "e14_court_files",
+   "prompt": "Stacks of thick legal files tied with string on shelves in a dim windowless records room",
+   "seed": 2679
+  },
+  {
+   "id": "e14b_staff_desks",
+   "prompt": "Empty back-office desks late in the evening with piles of folders and desk lamps, empty chairs, no windows",
+   "seed": 2680
+  },
+  {
+   "id": "f1_vault_now_empty",
+   "prompt": "An empty repaired windowless bank vault with closed new box doors, clean, cold light",
+   "seed": 2681
+  },
+  {
+   "id": "f2_three_objects",
+   "prompt": "A pair of green work gloves, a car key and a small evidence bag laid out on a dark table under a lamp",
+   "seed": 2682
+  },
+  {
+   "id": "f3_family_window",
+   "prompt": "A single lit apartment window at night seen from the street in winter, curtains drawn, warm light",
+   "seed": 2683
+  },
+  {
+   "id": "f5_alarm_dawn_return",
+   "prompt": "A red alarm beacon on a bare concrete wall in a quiet windowless corridor, haze, grey light",
+   "seed": 2684
+  },
+  {
+   "id": "f6_shutter_down",
+   "prompt": "A steel roll shutter closing down to the floor in a dark windowless corridor, the last light under it",
+   "seed": 2685
+  }
+ ]
+}
