@@ -1,0 +1,7 @@
+{
+ "style": ". Photorealistic cinematic film still from a prestige investigative documentary, 2026, shot on 35mm film with a 40mm lens, night, low-key moody lighting, deep navy shadows, cold cyan light from an ATM screen, warm sodium streetlight far behind, shallow depth of field, subtle film grain, muted realistic colours.",
+ "images": [
+  {"id": "th_hood_atm_a", "prompt": "A man in a dark hooded sweatshirt with the hood up, seen from behind and slightly to the side, standing very close to a plain unbranded street ATM at night, his hands at the open service panel below the screen, the screen glowing cyan, a thick wad of banknotes sticking out of the cash slot, his face completely hidden inside the shadow of the hood, empty street behind", "seed": 13100},
+  {"id": "th_hood_atm_b", "prompt": "A man in a black hooded jacket with the hood pulled up, seen from behind, both hands on a plain unbranded ATM at night, the ATM screen glowing bright cyan on his shoulders, banknotes spilling from the cash slot, his face not visible, wet pavement, empty street", "seed": 13101}
+ ]
+}
