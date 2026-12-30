@@ -1,0 +1,35 @@
+{
+ "style": ". Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep teal-blue shadows with a warm saffron-orange accent light, deep charcoal blacks, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture.",
+ "images": [
+  {
+   "id": "b13_night_office_clock",
+   "prompt": "An empty bank operations room at night with rows of switched-off black monitors and a round wall clock, cold blue light",
+   "seed": 7525
+  },
+  {
+   "id": "b1_calendar_monday",
+   "prompt": "A closed leather desk diary and a cup of tea on an office desk in the early morning, blue light from a window blind",
+   "seed": 7515
+  },
+  {
+   "id": "d6_cash_counting_machine",
+   "prompt": "A cash counting machine on a bank counter beside tight bricks of banknotes wrapped in plain brown paper bands, photographed from the side so only the paper edges show, warm light",
+   "seed": 7535
+  },
+  {
+   "id": "t6b_cricket_ground_night",
+   "prompt": "An empty cricket stadium at night with floodlights on, the green field completely empty, empty stands, deserted",
+   "seed": 7506
+  },
+  {
+   "id": "b7_rubber_stamp",
+   "prompt": "An old office rubber stamp and an ink pad on a stack of blank white sheets, warm lamp, close-up",
+   "seed": 7521
+  },
+  {
+   "id": "a7_phone_code",
+   "prompt": "A smartphone lying on a dark table, its screen glowing with a soft plain blue gradient, a warm desk lamp behind it",
+   "seed": 7513
+  }
+ ]
+}
