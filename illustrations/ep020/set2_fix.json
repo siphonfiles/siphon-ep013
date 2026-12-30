@@ -1,0 +1,25 @@
+{
+ "style": ". Photorealistic cinematic film still from a prestige investigative documentary, 2026, shot on 35mm film with a 40mm lens, humid tropical night, low-key moody lighting, deep teal-green shadows, warm amber lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture.",
+ "images": [
+  {
+   "id": "h4b_plain_notes",
+   "prompt": "Neat stacks of plain paper banknotes in teal and red tones with simple geometric patterns and large numerals, a blank oval window, on a dark table under a lamp",
+   "seed": 12200
+  },
+  {
+   "id": "k8b_bar_chart",
+   "prompt": "A printed paper bar chart lying on a desk under a lamp, one tall red bar among grey bars, a pen beside it, the labels blurred and unreadable",
+   "seed": 12201
+  },
+  {
+   "id": "f5b_superyacht_dawn",
+   "prompt": "A huge white motor superyacht with several decks cruising away on a calm sea at sunrise, a long white wake behind it, soft warm light",
+   "seed": 12202
+  },
+  {
+   "id": "d11b_press_room",
+   "prompt": "An empty press conference room with a wooden podium and microphones in front of plain dark blue curtains, rows of empty chairs, warm stage lights",
+   "seed": 12203
+  }
+ ]
+}
