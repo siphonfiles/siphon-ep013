@@ -1,0 +1,10 @@
+{
+ "style": ". Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture.",
+ "images": [
+  {
+   "id": "e3_courtroom_empty",
+   "prompt": "An unoccupied wood-panelled courtroom in New York at night, the judge's high bench empty with a vacant leather chair under a single lamp, rows of empty wooden benches in the foreground",
+   "seed": 9101
+  }
+ ]
+}
