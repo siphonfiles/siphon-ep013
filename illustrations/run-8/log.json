@@ -1,0 +1,518 @@
+[
+  {
+    "id": "t1_alarm_light_dark_bank",
+    "seed": 2600,
+    "seconds": 15.2,
+    "prompt": "A red fire-alarm beacon glowing on a bare concrete wall inside a dark windowless bank corridor, faint haze, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "t2_fire_truck_dawn",
+    "seed": 2601,
+    "seconds": 15.1,
+    "prompt": "A fire engine parked on a wet empty town street at grey winter dawn, blue lights reflecting on the asphalt, nobody visiblePhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "t3_roll_shutter_closed",
+    "seed": 2602,
+    "seconds": 15.1,
+    "prompt": "A closed steel roll shutter at the end of a dim windowless basement corridor, a torch beam crossing it, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "t3b_footsteps_leaving",
+    "seed": 2603,
+    "seconds": 14.7,
+    "prompt": "Wet boot prints on a polished stone floor of a closed bank hall leading away towards a glass door with cold grey morning light, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "t4_clock_1045",
+    "seed": 2604,
+    "seconds": 15.3,
+    "prompt": "A plain analogue wall clock without numerals on a bare wall in a dim windowless basement, hands at quarter to elevenPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "t5_empty_boxes_wall",
+    "seed": 2605,
+    "seconds": 14.8,
+    "prompt": "A long wall of small metal safe deposit box doors in a windowless vault, nearly all hanging open and empty, cold light, debris on the floorPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "t6_cash_gold_pile",
+    "seed": 2606,
+    "seconds": 14.6,
+    "prompt": "A dark table with scattered banknotes without faces, gold bars and jewellery under a single warm lamp, the rest of the room blackPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "t6b_vault_hole_beam",
+    "seed": 2607,
+    "seconds": 15.2,
+    "prompt": "A torch beam shining through a round hole drilled through a thick concrete wall into a dark vault, dust in the beam, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "a1_town_street_night",
+    "seed": 2608,
+    "seconds": 14.8,
+    "prompt": "A quiet German town shopping street at night in winter, wet cobblestones, closed shops, warm street lamps, light mist, nobody aroundPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "a1b_car_park_exterior",
+    "seed": 2609,
+    "seconds": 14.8,
+    "prompt": "A grey multi-storey concrete car park at night next to an older plain bank building, sodium-orange lights on each level, wet empty streetPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "a2_christmas_window",
+    "seed": 2610,
+    "seconds": 14.6,
+    "prompt": "A shop window with small warm Christmas lights on a dark empty winter street, snow flakes, nobody aroundPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "a3_basement_stairs",
+    "seed": 2611,
+    "seconds": 14.6,
+    "prompt": "Concrete stairs leading down into a dark basement inside a building, a single bulb at the bottom, no windows, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "a4_box_wall_closed",
+    "seed": 2612,
+    "seconds": 18.6,
+    "prompt": "A neat wall of closed brushed-steel safe deposit boxes inside a clean windowless bank vault, soft warm light, symmetricalPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "a5_open_box_valuables",
+    "seed": 2613,
+    "seconds": 19.2,
+    "prompt": "An open safe deposit box drawer on a table in a windowless vault viewing room, holding a velvet ring box, a small gold bar and an envelope, warm lamp lightPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "a5b_key_in_lock",
+    "seed": 2614,
+    "seconds": 14.6,
+    "prompt": "Close-up of a small brass key in the lock of a steel safe deposit box door inside a windowless vault, shallow depth of fieldPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "a6_envelope_cash",
+    "seed": 2615,
+    "seconds": 14.6,
+    "prompt": "A thick paper envelope of cash lying on a kitchen table at dusk, a cup of tea beside it, warm lamp light, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "a7_insurance_paper",
+    "seed": 2616,
+    "seconds": 18.1,
+    "prompt": "A plain blank paper form and a fountain pen on a dark wooden desk under a lamp, windowless officePhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "a8_scale_coins",
+    "seed": 2617,
+    "seconds": 15.0,
+    "prompt": "An old brass weighing scale on a dark table with a single coin on one pan and a pile of jewellery on the other, black backgroundPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "b1_car_park_level",
+    "seed": 2618,
+    "seconds": 14.8,
+    "prompt": "Inside an empty multi-storey car park level at night, rows of concrete pillars, sodium-orange lights, oil stains, mist, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "b2_emergency_exit_door",
+    "seed": 2619,
+    "seconds": 17.2,
+    "prompt": "A grey steel emergency exit door in a concrete car park stairwell standing slightly ajar, faint green glow from the gap, no sign text, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "b3_corridor_cameras",
+    "seed": 2620,
+    "seconds": 15.8,
+    "prompt": "A narrow windowless basement service corridor with a ceiling security camera and cable trays, dim fluorescent light, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "b3b_shadow_on_wall",
+    "seed": 2621,
+    "seconds": 14.6,
+    "prompt": "Long shadows of three figures cast on a concrete wall in a dim basement corridor, the people themselves out of framePhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "b4_silicone_lock",
+    "seed": 2622,
+    "seconds": 14.6,
+    "prompt": "Close-up of the lock of a grey metal door with a smear of white silicone across the latch, torch light, dark basementPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "b5_archive_shelves",
+    "seed": 2623,
+    "seconds": 14.6,
+    "prompt": "A cramped windowless bank archive room in a basement with metal shelves full of cardboard file boxes, one bare bulb, dust, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "b6_core_drill",
+    "seed": 2624,
+    "seconds": 14.6,
+    "prompt": "A heavy industrial core drill rig bolted to a thick concrete wall inside a dark windowless basement room, drill bit biting in, concrete dust, work light, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "b6b_concrete_core",
+    "seed": 2625,
+    "seconds": 14.7,
+    "prompt": "A cylindrical concrete drill core lying on the dusty floor of a dark basement room next to a freshly drilled round hole in the wallPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "b7_crawl_hole_vault",
+    "seed": 2626,
+    "seconds": 14.9,
+    "prompt": "View through a round hole in a thick concrete wall into a dark windowless room lined with small metal box doors, a torch glow inside, nobody visiblePhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "b8_smoke_detector",
+    "seed": 2627,
+    "seconds": 14.8,
+    "prompt": "A ceiling smoke detector with its small red light glowing in a dusty dark windowless basement room, haze, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "b9_firefighters_leaving",
+    "seed": 2628,
+    "seconds": 14.5,
+    "prompt": "Two figures in plain dark fire-service jackets without any lettering, seen from behind, walking away down an empty bank corridor towards grey daylightPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "b10_parliament_hall",
+    "seed": 2629,
+    "seconds": 15.8,
+    "prompt": "An empty modern parliament committee room with a long curved table, microphones and empty chairs, cool light, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "b10b_patrol_car_away",
+    "seed": 2630,
+    "seconds": 14.8,
+    "prompt": "An unmarked dark estate car seen from behind driving away down a wet empty town street in the grey morning, tail lights glowingPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "c1_server_cabinet",
+    "seed": 2631,
+    "seconds": 14.7,
+    "prompt": "A small old server cabinet in a windowless bank basement with blinking green and amber lights and cables, no readable labelsPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "c2_afternoon_light",
+    "seed": 2632,
+    "seconds": 16.0,
+    "prompt": "Low winter afternoon sunlight through a small high barred basement window onto a bare concrete floor, dust floating, no view outsidePhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "c3_counter_stopped",
+    "seed": 2633,
+    "seconds": 15.1,
+    "prompt": "An old mechanical tally counter on a dark desk beside the faint glow of a monitor, windowless room, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "c3b_sunday_empty_street",
+    "seed": 2634,
+    "seconds": 14.6,
+    "prompt": "A deserted German town square on a cold Sunday morning in winter, church tower in the distance, light mist, nobody aroundPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "c4_stairwell_bags",
+    "seed": 2635,
+    "seconds": 15.0,
+    "prompt": "Three large black duffel bags on the landing of a concrete car park stairwell at night, sodium-orange light, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "c5_scattered_jewelry",
+    "seed": 2636,
+    "seconds": 15.2,
+    "prompt": "Rings and necklaces scattered across a concrete vault floor among loose papers, cold torch lightPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "c6_watches_left",
+    "seed": 2637,
+    "seconds": 14.8,
+    "prompt": "Several wristwatches without any brand marks lying abandoned on a dusty metal shelf in a dark vault, cold lightPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "c7_silver_bars",
+    "seed": 2638,
+    "seconds": 14.7,
+    "prompt": "A stack of heavy silver bars left on a concrete vault floor beside an empty open drawer, cold lightPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "c7b_cash_bundles_floor",
+    "seed": 2639,
+    "seconds": 14.8,
+    "prompt": "Banded bundles of plain paper money lying on a wet vault floor among scattered papers, no printed facesPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "c8_melting_gold",
+    "seed": 2640,
+    "seconds": 14.8,
+    "prompt": "Close-up of molten gold being poured from a small crucible into a mould on a workbench in a dark workshop, glowing orange, sparks, only gloved hands visiblePhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "c9_chemical_haze",
+    "seed": 2641,
+    "seconds": 14.6,
+    "prompt": "A dark windowless vault room filled with white chemical haze and powder, rows of open small metal box doors faintly visible, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "c9b_extinguisher_floor",
+    "seed": 2642,
+    "seconds": 14.7,
+    "prompt": "Two emptied red fire extinguishers lying on a vault floor covered in white powder, dark windowless roomPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "c10_hair_evidence",
+    "seed": 2643,
+    "seconds": 14.8,
+    "prompt": "A small clear plastic evidence bag holding a few strands of hair lying on a dark steel forensic table under a cold lamp, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "c11_alarm_night",
+    "seed": 2644,
+    "seconds": 14.9,
+    "prompt": "A blue flashing light reflected on a wet empty street outside a closed old bank building in the middle of the night, nobody aroundPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "c12_vault_chaos",
+    "seed": 2645,
+    "seconds": 14.8,
+    "prompt": "A ransacked windowless bank vault seen from the doorway, hundreds of open small box doors, papers, photographs and items strewn across the floor, torch beamsPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "c12b_wet_photos",
+    "seed": 2646,
+    "seconds": 14.6,
+    "prompt": "Old family photographs and letters lying soaked in water on a concrete vault floor, close-up, cold lightPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "d1_crowd_outside_bank",
+    "seed": 2647,
+    "seconds": 14.8,
+    "prompt": "A crowd of people in winter coats seen only from behind standing in front of a closed old bank entrance on a grey winter morning, breath visible in the cold airPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "d2_police_tape_night",
+    "seed": 2648,
+    "seconds": 14.6,
+    "prompt": "Red and white plastic barrier fences in front of a closed old bank entrance at night, blue light reflecting on the facade, nobody aroundPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "d2b_rising_graph",
+    "seed": 2649,
+    "seconds": 14.6,
+    "prompt": "A sheet of graph paper on a dark desk with a hand-drawn pencil line rising sharply, a pencil lying beside it, lamp light, no handsPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "d3_incident_room",
+    "seed": 2650,
+    "seconds": 14.5,
+    "prompt": "An empty incident room at night, desks with paper files, a pinboard with a map, desk lamps, no windows, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "d3b_files_stack",
+    "seed": 2651,
+    "seconds": 14.8,
+    "prompt": "Stacks of thick case files on a long table in a dim windowless office, coffee cups, lamp lightPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "d4_green_gloves",
+    "seed": 2652,
+    "seconds": 14.8,
+    "prompt": "A pair of bright green work gloves lying on a wet concrete car park floor, sodium-orange light, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "d5_black_sport_car",
+    "seed": 2653,
+    "seconds": 15.4,
+    "prompt": "A black sport estate car seen from behind driving up a concrete car park ramp at night, red tail lights, no number plate visiblePhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "d5b_white_van",
+    "seed": 2654,
+    "seconds": 14.4,
+    "prompt": "A plain white small delivery van without any markings parked in a dark empty concrete car park, seen from the side, sodium-orange lightPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "d6_license_plate_blank",
+    "seed": 2655,
+    "seconds": 14.5,
+    "prompt": "A blank car number plate with no characters lying on wet gravel beside railway tracks at nightPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "d6b_highway_night",
+    "seed": 2656,
+    "seconds": 14.5,
+    "prompt": "A long empty motorway at night with light trails, seen from a bridgePhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "d7_fingerprint_powder",
+    "seed": 2657,
+    "seconds": 14.5,
+    "prompt": "Close-up of grey fingerprint powder on a steel box door with a soft brush lying beside it, torch lightPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "d7b_shoe_print",
+    "seed": 2658,
+    "seconds": 14.4,
+    "prompt": "A dusty shoe print on a concrete floor in a dark basement, lit by a torch beamPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "d8_evidence_shelves",
+    "seed": 2659,
+    "seconds": 14.4,
+    "prompt": "Rows of clear plastic evidence bags with jewellery and envelopes on long metal shelves in a windowless storage room, cold lightPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "d8b_viewing_table",
+    "seed": 2660,
+    "seconds": 15.5,
+    "prompt": "A long table covered with photographs of jewellery and objects laid out in a neat grid, lamp light, windowless room, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "d9_tv_studio",
+    "seed": 2661,
+    "seconds": 14.9,
+    "prompt": "An empty dark television studio with a presenter's desk and soft studio lights, cameras in the foreground, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "d10_red_seatbelt",
+    "seed": 2662,
+    "seconds": 14.6,
+    "prompt": "Close-up of a bright red seat belt across a black leather car seat inside a dark car interior at nightPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "d10b_sport_rim",
+    "seed": 2663,
+    "seconds": 14.8,
+    "prompt": "Close-up of a dark multi-spoke alloy sport wheel rim of a black car on a wet concrete car park floor, sodium-orange lightPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "d11_phone_ringing",
+    "seed": 2664,
+    "seconds": 14.7,
+    "prompt": "An old desk phone with a glowing button beside an open notebook on a desk in a dark windowless office, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "d11b_car_options",
+    "seed": 2665,
+    "seconds": 14.8,
+    "prompt": "A car configuration sample board with leather and paint colour swatches on a table in a dim empty showroom, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "d12_open_question",
+    "seed": 2666,
+    "seconds": 14.8,
+    "prompt": "A single empty chair facing a wall covered with pinned photographs of empty corridors, cars and objects, red string between them, dim lampPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "d12b_drill_silence",
+    "seed": 2667,
+    "seconds": 14.8,
+    "prompt": "A heavy power drill lying on a concrete basement floor next to its coiled cable, dust, dark basement room, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "e1_dark_road_out",
+    "seed": 2668,
+    "seconds": 14.7,
+    "prompt": "A dark country road leading out of a town at night, distant tail lights disappearing into mist, nobody visiblePhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "e2_crucible_cooling",
+    "seed": 2669,
+    "seconds": 14.7,
+    "prompt": "A small empty crucible cooling on a dark workshop bench, faint orange glow, tools around, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "e3_scale_justice",
+    "seed": 2670,
+    "seconds": 14.8,
+    "prompt": "An empty wood-panelled courtroom with benches and a judge's bench, cold daylight from high windows, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "e4_bank_facade_day",
+    "seed": 2671,
+    "seconds": 14.7,
+    "prompt": "The facade of an older plain stone bank building on an overcast winter day, entrance doors closed, no signs or lettering anywherePhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "e5_returned_boxes",
+    "seed": 2672,
+    "seconds": 14.8,
+    "prompt": "Small sealed cardboard boxes and envelopes neatly stacked on a bank counter inside a closed bank hall, warm light, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "e6_kitchen_letter",
+    "seed": 2673,
+    "seconds": 14.9,
+    "prompt": "An unopened letter on a kitchen table beside reading glasses, late evening lamp light, curtains drawnPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "e7_court_corridor",
+    "seed": 2674,
+    "seconds": 14.6,
+    "prompt": "A long empty corridor in an old courthouse with wooden doors and benches, cold light, nobody presentPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "e8_report_binder",
+    "seed": 2675,
+    "seconds": 27.3,
+    "prompt": "A thick bound report with a plain cover lying on a dark desk under a lamp, windowless officePhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "e10_alarm_panel_old",
+    "seed": 2676,
+    "seconds": 14.6,
+    "prompt": "An old beige security alarm control panel on a concrete wall in a dim windowless basement, small indicator lights, no readable textPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "e11_wall_sensor_missing",
+    "seed": 2677,
+    "seconds": 14.6,
+    "prompt": "A bare concrete vault wall with empty screw holes and a faint outline where a sensor once was, torch light, windowlessPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "e12_old_camera_1998",
+    "seed": 2678,
+    "seconds": 20.6,
+    "prompt": "An old boxy beige CCTV camera from the late 1990s mounted in a corner of a dim windowless basement ceiling, yellowed casing, cobwebsPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "e14_court_files",
+    "seed": 2679,
+    "seconds": 14.6,
+    "prompt": "Stacks of thick legal files tied with string on shelves in a dim windowless records roomPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "e14b_staff_desks",
+    "seed": 2680,
+    "seconds": 15.0,
+    "prompt": "Empty back-office desks late in the evening with piles of folders and desk lamps, empty chairs, no windowsPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "f1_vault_now_empty",
+    "seed": 2681,
+    "seconds": 14.5,
+    "prompt": "An empty repaired windowless bank vault with closed new box doors, clean, cold lightPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "f2_three_objects",
+    "seed": 2682,
+    "seconds": 14.5,
+    "prompt": "A pair of green work gloves, a car key and a small evidence bag laid out on a dark table under a lampPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "f3_family_window",
+    "seed": 2683,
+    "seconds": 14.7,
+    "prompt": "A single lit apartment window at night seen from the street in winter, curtains drawn, warm lightPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "f5_alarm_dawn_return",
+    "seed": 2684,
+    "seconds": 14.7,
+    "prompt": "A red alarm beacon on a bare concrete wall in a quiet windowless corridor, haze, grey lightPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  },
+  {
+    "id": "f6_shutter_down",
+    "seed": 2685,
+    "seconds": 15.8,
+    "prompt": "A steel roll shutter closing down to the floor in a dark windowless corridor, the last light under itPhotorealistic cinematic film still from a prestige true-crime heist documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. The scene shows exactly what the description says and nothing else. Interiors are closed rooms with no windows and no street outside. No people unless the description asks for them; any person is seen only from behind or as a dark silhouette, never a face. No police officers, no uniforms, no badges. No text, no letters, no numbers, no logos, no signs with writing, no watermarks, no readable screens. No hands near any face."
+  }
+]
