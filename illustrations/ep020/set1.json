@@ -1,0 +1,425 @@
+{
+ "style": ". Photorealistic cinematic film still from a prestige investigative documentary, 2026, shot on 35mm film with a 40mm lens, humid tropical night, low-key moody lighting, deep teal-green shadows, warm amber lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture.",
+ "images": [
+  {
+   "id": "t1_superyacht_night",
+   "prompt": "A huge white superyacht anchored in a calm dark bay at night, its deck lights glowing warm amber, reflections on black water",
+   "seed": 12000
+  },
+  {
+   "id": "t1b_yacht_pool_deck",
+   "prompt": "The empty upper deck of a luxury superyacht at night, a small lit swimming pool, white loungers, warm deck lights, dark sea beyond",
+   "seed": 12001
+  },
+  {
+   "id": "t2_yacht_helipad",
+   "prompt": "A circular helicopter landing pad on the bow of a superyacht at night, painted markings, dark sea and a faint horizon",
+   "seed": 12002
+  },
+  {
+   "id": "t3_bali_harbour",
+   "prompt": "A superyacht moored alone off a tropical coastline at dusk, palm silhouettes on the shore, dark clouds, a single patrol boat light in the distance",
+   "seed": 12003
+  },
+  {
+   "id": "t3b_auction_gavel",
+   "prompt": "A wooden auction gavel resting on a closed leather folder on a dark table, a model of a white yacht beside it, warm lamplight",
+   "seed": 12004
+  },
+  {
+   "id": "t4_evidence_boxes",
+   "prompt": "Stacks of cardboard evidence boxes with blank labels in a dim government archive room, metal shelves, a single cold ceiling light",
+   "seed": 12005
+  },
+  {
+   "id": "t5_kl_skyline_night",
+   "prompt": "A modern Asian capital skyline at night seen from across a river, tall glass towers, warm and blue window lights, humid haze",
+   "seed": 12006
+  },
+  {
+   "id": "t6_ledger_2039",
+   "prompt": "An open old-fashioned accounting ledger on a desk at night, columns of handwritten figures too small to read, a calculator, a warm desk lamp",
+   "seed": 12007
+  },
+  {
+   "id": "t6b_tax_envelopes",
+   "prompt": "A neat pile of plain brown official envelopes on a kitchen table at night, reading glasses beside them, a warm pendant light",
+   "seed": 12008
+  },
+  {
+   "id": "t7_door_light",
+   "prompt": "A heavy wooden office door slightly open in a dark corridor, warm light spilling through the gap onto a marble floor",
+   "seed": 12009
+  },
+  {
+   "id": "a1_ministry_atrium",
+   "prompt": "The empty marble atrium of a grand government building at night, tall columns, polished floor, warm chandeliers",
+   "seed": 12010
+  },
+  {
+   "id": "a2_power_plant_site",
+   "prompt": "An unfinished power plant construction site at night, cranes and steel frames lit by floodlights, puddles on the ground, humid haze",
+   "seed": 12011
+  },
+  {
+   "id": "a2b_blueprints",
+   "prompt": "Architectural blueprints of a power station spread on a desk, a hard hat and a ruler on top, warm lamplight, dark office",
+   "seed": 12012
+  },
+  {
+   "id": "a3_bond_certificate",
+   "prompt": "An ornate printed bond certificate with decorative borders lying in an open leather folder, the text blurred and unreadable, warm light",
+   "seed": 12013
+  },
+  {
+   "id": "a4_vip_lounge",
+   "prompt": "An empty luxury nightclub VIP lounge, velvet booths, champagne buckets with ice, warm amber light and dark corners",
+   "seed": 12014
+  },
+  {
+   "id": "a5_champagne_tower",
+   "prompt": "A tall pyramid of champagne glasses on a table in an empty party venue, golden light catching the glass, dark background",
+   "seed": 12015
+  },
+  {
+   "id": "a6_shadow_office",
+   "prompt": "A dark executive office with floor-to-ceiling windows over a city at night, an empty leather chair turned toward the glass",
+   "seed": 12016
+  },
+  {
+   "id": "a7_bank_statements",
+   "prompt": "A thick stack of bank statements held with a black binder clip on a dark desk, the numbers blurred, a pen and a warm lamp",
+   "seed": 12017
+  },
+  {
+   "id": "a8_three_doors",
+   "prompt": "Three identical closed wooden doors side by side in a long dim corridor, each lit by its own small wall lamp",
+   "seed": 12018
+  },
+  {
+   "id": "b1_desk_calendar_2009",
+   "prompt": "An old desk calendar on a polished office desk at night, a fountain pen, a closed laptop, warm lamplight, rain on the window",
+   "seed": 12019
+  },
+  {
+   "id": "b2_oil_derrick",
+   "prompt": "An offshore oil platform at night on a dark sea, its lights glowing amber, a flare burning, clouds above",
+   "seed": 12020
+  },
+  {
+   "id": "b2b_signing_table",
+   "prompt": "A long empty boardroom table with two leather folders and two fountain pens laid out for a signing, warm light, dark wood panelling",
+   "seed": 12021
+  },
+  {
+   "id": "b3_swiss_bank",
+   "prompt": "The stone facade of an old private bank on a quiet European street at night, brass door fittings, a wet cobbled pavement, warm lamps",
+   "seed": 12022
+  },
+  {
+   "id": "b3b_wire_terminal",
+   "prompt": "A banking terminal screen glowing in a dark office, a transfer form displayed with blurred unreadable numbers, cold blue light",
+   "seed": 12023
+  },
+  {
+   "id": "b4_letter_bank",
+   "prompt": "A formal letter on headed paper being sealed in an envelope on a desk, a wax seal and a fountain pen, warm lamplight",
+   "seed": 12024
+  },
+  {
+   "id": "b5_safe_deposit",
+   "prompt": "A row of small brass safe deposit boxes in a vault, one drawer pulled out and empty, cold overhead light",
+   "seed": 12025
+  },
+  {
+   "id": "b6_money_counter",
+   "prompt": "A banknote counting machine on a desk in a dark room, a band of green light from its display, stacks of currency bands beside it",
+   "seed": 12026
+  },
+  {
+   "id": "b7_jet_window",
+   "prompt": "The window of a private jet at night, clouds lit by moonlight below, a leather seat and a crystal glass on a small table",
+   "seed": 12027
+  },
+  {
+   "id": "b8_world_map_pins",
+   "prompt": "A large world map on a dark wall with red pins and string connecting several countries, a desk lamp shining on it",
+   "seed": 12028
+  },
+  {
+   "id": "b9_la_hills_night",
+   "prompt": "A hillside of luxury villas above a sprawling city at night, glittering lights below, palm trees in silhouette",
+   "seed": 12029
+  },
+  {
+   "id": "k1_bond_trading_floor",
+   "prompt": "An empty bank trading floor at night, rows of desks with multiple monitors glowing blue, blurred charts, no one there",
+   "seed": 12030
+  },
+  {
+   "id": "k1b_promissory_note",
+   "prompt": "A promissory note and a fountain pen on a green leather desk blotter, a brass desk lamp, dark wood office",
+   "seed": 12031
+  },
+  {
+   "id": "k2_bank_tower",
+   "prompt": "A towering glass investment bank headquarters at night seen from street level, lit floors, rain-wet street, no signs",
+   "seed": 12032
+  },
+  {
+   "id": "k3_cash_flow_lines",
+   "prompt": "A dark trading screen showing glowing lines of money transfers flowing between nodes, abstract and unreadable, cold blue light",
+   "seed": 12033
+  },
+  {
+   "id": "k4_island_postbox",
+   "prompt": "A row of small metal mailboxes in a modest Caribbean office corridor, each with a plain number, ceiling fan, warm afternoon light",
+   "seed": 12034
+  },
+  {
+   "id": "k4b_shell_office",
+   "prompt": "A tiny empty office in a tropical town with one desk, one chair, a dusty fax machine and closed blinds, warm light through slats",
+   "seed": 12035
+  },
+  {
+   "id": "k5_desert_tower",
+   "prompt": "A modern glass tower in a desert city at dusk, warm sunset light on the glass, palm trees at the base, dusty haze",
+   "seed": 12036
+  },
+  {
+   "id": "k6_two_nameplates",
+   "prompt": "Two identical brass nameplates side by side on a dark desk, the engraved letters blurred and unreadable, warm lamplight",
+   "seed": 12037
+  },
+  {
+   "id": "k7_mirror_reflection",
+   "prompt": "An empty office reflected in a large dark mirror, the reflection subtly different from the room, warm lamp, cold window light",
+   "seed": 12038
+  },
+  {
+   "id": "k8_pie_chart_paper",
+   "prompt": "A printed pie chart on paper with one large slice coloured red, lying on a desk under a lamp, a pen beside it",
+   "seed": 12039
+  },
+  {
+   "id": "k9_third_door",
+   "prompt": "A single heavy wooden door at the end of a dark marble corridor, a thin line of warm light under it",
+   "seed": 12040
+  },
+  {
+   "id": "k10_private_account",
+   "prompt": "A bank passbook lying open on a dark desk, a very long row of blurred unreadable digits, a reading lamp",
+   "seed": 12041
+  },
+  {
+   "id": "k10b_bank_lobby_kl",
+   "prompt": "The empty lobby of a modern Asian bank at night, polished granite floor, a long counter, warm downlights, a security gate half closed",
+   "seed": 12042
+  },
+  {
+   "id": "k11_official_car",
+   "prompt": "A black government limousine parked at night outside a grand domed building, wet tarmac, warm floodlights",
+   "seed": 12043
+  },
+  {
+   "id": "k12_gift_box",
+   "prompt": "An elegant dark gift box with a satin ribbon on a marble table, a folded card beside it with blurred writing, warm candlelight",
+   "seed": 12044
+  },
+  {
+   "id": "d1_receipt_roll",
+   "prompt": "A very long paper receipt curling across a dark desk and onto the floor, the printed lines blurred and unreadable, warm light",
+   "seed": 12045
+  },
+  {
+   "id": "d2_beverly_mansion",
+   "prompt": "A modern luxury mansion with a glowing swimming pool on a hillside at night, palm trees, warm interior lights, no people",
+   "seed": 12046
+  },
+  {
+   "id": "d2b_ny_penthouse",
+   "prompt": "An empty penthouse living room high above a city at night, floor-to-ceiling windows, city lights, a grand piano",
+   "seed": 12047
+  },
+  {
+   "id": "d2c_london_townhouse",
+   "prompt": "A white stucco townhouse on a quiet London street at night, black railings, a warm lamp in one window, wet pavement",
+   "seed": 12048
+  },
+  {
+   "id": "d3_hotel_lobby",
+   "prompt": "The lobby of a small boutique hotel at night, art deco details, a vase of white flowers, warm lights, empty reception",
+   "seed": 12049
+  },
+  {
+   "id": "d4_gallery_wall",
+   "prompt": "A private art gallery at night with framed abstract paintings on dark walls, each lit by a small spotlight, a single bench",
+   "seed": 12050
+  },
+  {
+   "id": "d4b_painting_crate",
+   "prompt": "A wooden art shipping crate partly opened in a warehouse, a gilded frame visible inside, packing straw, a hanging work lamp",
+   "seed": 12051
+  },
+  {
+   "id": "d5_diamond_box",
+   "prompt": "An open velvet jewellery box with a large pink diamond necklace on a black glass table, a single spotlight, deep shadows",
+   "seed": 12052
+  },
+  {
+   "id": "d6_casino_table",
+   "prompt": "An empty casino roulette table under a low warm lamp, stacks of chips, dark room around it",
+   "seed": 12053
+  },
+  {
+   "id": "d7_film_reels",
+   "prompt": "Film reels in metal canisters stacked on a shelf in a dark film archive, one canister open with film unspooling, warm light",
+   "seed": 12054
+  },
+  {
+   "id": "d7b_cinema_seats",
+   "prompt": "An empty red velvet cinema with the screen glowing softly white, rows of seats, dark ceiling",
+   "seed": 12055
+  },
+  {
+   "id": "d8_clapperboard",
+   "prompt": "A film clapperboard lying on a director's chair on an empty dark film set, a single spotlight",
+   "seed": 12056
+  },
+  {
+   "id": "d9_yacht_stern",
+   "prompt": "The stern of a huge superyacht at night with its swim platform lit, calm black water, a tender boat moored alongside",
+   "seed": 12057
+  },
+  {
+   "id": "d10_document_pages",
+   "prompt": "Hundreds of court document pages fanned out across a long table, paragraphs blurred and unreadable, a single warm lamp",
+   "seed": 12058
+  },
+  {
+   "id": "d10b_singapore_towers",
+   "prompt": "A cluster of financial district towers on a waterfront at night, glittering windows reflected in a calm bay",
+   "seed": 12059
+  },
+  {
+   "id": "d11_press_podium",
+   "prompt": "An empty press conference podium with microphones in a grand hall, flags as plain dark drapes, warm stage lights",
+   "seed": 12060
+  },
+  {
+   "id": "e1_bank_lobby_ny",
+   "prompt": "The marble lobby of a big investment bank at night, revolving doors, security turnstiles, cold light, no signs",
+   "seed": 12061
+  },
+  {
+   "id": "e2_fee_cheque",
+   "prompt": "A large paper cheque lying on a dark desk, the amount blurred and unreadable, a fountain pen across it, warm lamplight",
+   "seed": 12062
+  },
+  {
+   "id": "e3_courthouse_ny",
+   "prompt": "The steps and columns of an old federal courthouse at dawn, an empty plaza, cold light, wet stone",
+   "seed": 12063
+  },
+  {
+   "id": "e4_envelope_cash",
+   "prompt": "A thick brown envelope stuffed with banknotes on a hotel room table, curtains drawn, a single warm bedside lamp",
+   "seed": 12064
+  },
+  {
+   "id": "e5_witness_stand",
+   "prompt": "An empty witness stand in a wood-panelled courtroom, a microphone and a glass of water, warm light from tall windows",
+   "seed": 12065
+  },
+  {
+   "id": "e6_jury_box",
+   "prompt": "An empty jury box in a courtroom, twelve leather chairs, morning light through tall windows, dust in the air",
+   "seed": 12066
+  },
+  {
+   "id": "e7_prison_corridor",
+   "prompt": "A long empty prison corridor with barred doors on both sides, cold fluorescent light, a polished concrete floor",
+   "seed": 12067
+  },
+  {
+   "id": "e8_settlement_papers",
+   "prompt": "A thick settlement agreement document on a conference table with signature tabs, a row of fountain pens, cold window light",
+   "seed": 12068
+  },
+  {
+   "id": "e9_suitcase_cash_empty",
+   "prompt": "An empty metal briefcase lying open on a table in a dark room, foam inserts where money would be, a single lamp",
+   "seed": 12069
+  },
+  {
+   "id": "e10_wanted_board",
+   "prompt": "A blank notice board in a police office at night with empty frames and pins, a desk lamp, files on a desk",
+   "seed": 12070
+  },
+  {
+   "id": "e11_harbour_city_fog",
+   "prompt": "A foggy harbour city at night seen from the water, tall towers fading into mist, a ferry light far away",
+   "seed": 12071
+  },
+  {
+   "id": "h1_ballot_box",
+   "prompt": "A transparent ballot box full of folded papers on a table in an empty school hall, warm morning light",
+   "seed": 12072
+  },
+  {
+   "id": "h3_palace_justice",
+   "prompt": "A grand domed palace of justice building at night, floodlit, an empty plaza with fountains",
+   "seed": 12073
+  },
+  {
+   "id": "h4_ringgit_stacks",
+   "prompt": "Neat stacks of banknotes in teal and red colours with plain abstract patterns, no portraits, on a dark table under a lamp",
+   "seed": 12074
+  },
+  {
+   "id": "h5_appeal_files",
+   "prompt": "A stack of thick legal files tied with pink ribbon on a lawyer's desk, a fountain pen, warm lamplight, dark office",
+   "seed": 12075
+  },
+  {
+   "id": "h6_seized_tags",
+   "prompt": "Evidence tags tied with string to a gilded picture frame wrapped in plastic in a dark storage room, cold light",
+   "seed": 12076
+  },
+  {
+   "id": "h8_vault_return",
+   "prompt": "Steel shelves in a government vault with sealed cash boxes, a clipboard on a hook, cold overhead light",
+   "seed": 12077
+  },
+  {
+   "id": "h10_interest_clock",
+   "prompt": "An old wall clock above a desk covered in loan documents in a dark office, warm lamp, the clock face clear and simple",
+   "seed": 12078
+  },
+  {
+   "id": "h11_payment_slips",
+   "prompt": "A spike of paid invoices on a dark desk, many paper slips stacked on the metal spike, a warm lamp",
+   "seed": 12079
+  },
+  {
+   "id": "h13_calendar_2039",
+   "prompt": "A wall planner with many blank years in a dim office, one far-off square circled in red ink, a warm lamp",
+   "seed": 12080
+  },
+  {
+   "id": "h14_court_empty_dock",
+   "prompt": "An empty defendant's dock in a courtroom, a wooden rail, a single chair, cold morning light",
+   "seed": 12081
+  },
+  {
+   "id": "f5_yacht_horizon",
+   "prompt": "A white superyacht sailing away on a calm sea at sunrise, a long wake behind it, soft warm light",
+   "seed": 12082
+  },
+  {
+   "id": "f6_street_morning",
+   "prompt": "A quiet residential street in a tropical city at dawn, small houses, scooters parked, warm light, wet road",
+   "seed": 12083
+  }
+ ]
+}
