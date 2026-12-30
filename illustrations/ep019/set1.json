@@ -1,0 +1,380 @@
+{
+ "style": ". Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture.",
+ "images": [
+  {
+   "id": "t1_email_printout",
+   "prompt": "A printed email on a dark wooden desk at night, the text too small to read, a fountain pen across it, a warm brass desk lamp",
+   "seed": 9000
+  },
+  {
+   "id": "t2_exit_list",
+   "prompt": "Close-up of a handwritten numbered list on a notepad, the words blurred and unreadable, a gold pen resting on it, warm lamplight, dark office",
+   "seed": 9001
+  },
+  {
+   "id": "t3_suitcase_door",
+   "prompt": "A packed designer suitcase standing by an open apartment door at night, a dark hallway beyond, a single warm wall lamp",
+   "seed": 9002
+  },
+  {
+   "id": "t4_sofia_departures",
+   "prompt": "An airport departures board glowing in a dark empty terminal at night, rows of flights, blurred and unreadable text, cold blue light",
+   "seed": 9003
+  },
+  {
+   "id": "t4b_runway_night",
+   "prompt": "A small passenger jet taking off from a runway at night, runway lights in a long line, dark sky, distant city glow",
+   "seed": 9004
+  },
+  {
+   "id": "t5_coin_pile_gold",
+   "prompt": "A heap of shiny gold-coloured tokens stamped with an abstract star pattern on a black velvet cloth, a single spotlight from above",
+   "seed": 9005
+  },
+  {
+   "id": "t6_small_stack",
+   "prompt": "A very small neat stack of euro banknotes on a large empty glass table in a dark conference room, a single cold downlight",
+   "seed": 9006
+  },
+  {
+   "id": "t7_empty_vault",
+   "prompt": "A huge empty bank vault with open steel shelves, the round vault door wide open, dust in a beam of light",
+   "seed": 9007
+  },
+  {
+   "id": "a1_stage_spotlight",
+   "prompt": "An empty arena stage at night with a single spotlight on a microphone stand, thousands of empty seats in darkness, purple haze",
+   "seed": 9008
+  },
+  {
+   "id": "a1b_gown_hanger",
+   "prompt": "A glamorous red evening gown hanging on a rack in an empty backstage dressing room, mirror lights glowing, dark corridor",
+   "seed": 9009
+  },
+  {
+   "id": "a2_sofia_office",
+   "prompt": "The glass entrance of a modern office building at night in Sofia, Bulgaria, warm light in the lobby, a wet empty street, a tram line",
+   "seed": 9010
+  },
+  {
+   "id": "a3_sales_hall",
+   "prompt": "An empty hotel ballroom set up for a sales seminar, rows of chairs facing a large blank screen, purple uplighting",
+   "seed": 9011
+  },
+  {
+   "id": "a4_bitcoin_coin",
+   "prompt": "A single physical gold-coloured coin standing on its edge on a dark mirror surface, reflections, dramatic rim light",
+   "seed": 9012
+  },
+  {
+   "id": "a5_package_box",
+   "prompt": "A luxurious black gift box with a gold ribbon, opened to reveal printed course booklets and a plastic card, on a dark desk",
+   "seed": 9013
+  },
+  {
+   "id": "a6_recruit_chain",
+   "prompt": "Many paper name tags laid out on a dark table connected by thin red strings in a branching tree pattern, overhead lamp",
+   "seed": 9014
+  },
+  {
+   "id": "a7_laptop_chart",
+   "prompt": "A laptop on a kitchen table at night showing a smooth rising line chart, a cold cup of tea beside it, dim warm room",
+   "seed": 9015
+  },
+  {
+   "id": "a8_ledger_blank",
+   "prompt": "An open large accounting ledger with completely blank pages on a dark desk, a magnifying glass beside it, gold lamplight",
+   "seed": 9016
+  },
+  {
+   "id": "a9_control_dial",
+   "prompt": "A brass control dial and lever on a dark wooden panel, the needle pointing high, dramatic side light",
+   "seed": 9017
+  },
+  {
+   "id": "a10_trash_bin",
+   "prompt": "A crumpled gold foil wrapper and crumpled papers in an office wastepaper basket, dark office at night, lamp glow",
+   "seed": 9018
+  },
+  {
+   "id": "a10b_server_rack_empty",
+   "prompt": "A single empty server rack in a dark data room, unplugged cables hanging, one blue status light blinking",
+   "seed": 9019
+  },
+  {
+   "id": "a11_card_declined",
+   "prompt": "A card payment terminal on a shop counter at night, its small screen glowing red, the shop closed and dark behind",
+   "seed": 9020
+  },
+  {
+   "id": "b1_living_room_meeting",
+   "prompt": "A suburban living room at night with folding chairs arranged around a coffee table covered in printed brochures, warm lamp",
+   "seed": 9021
+  },
+  {
+   "id": "b2_stage_confetti",
+   "prompt": "Gold confetti scattered over an empty arena stage floor after a show, spotlights still on, purple haze",
+   "seed": 9022
+  },
+  {
+   "id": "b3_counting_machine",
+   "prompt": "A banknote counting machine on a dark office desk, a blur of euro notes passing through it, cold light",
+   "seed": 9023
+  },
+  {
+   "id": "b4_profit_folder",
+   "prompt": "A thick black folder bound with a gold clip on a boardroom table at night, city lights through the window",
+   "seed": 9024
+  },
+  {
+   "id": "b5_monthly_calendar",
+   "prompt": "A wall calendar in a dark office, each month crossed off with a gold marker, a desk lamp below",
+   "seed": 9025
+  },
+  {
+   "id": "b5b_phone_message",
+   "prompt": "A smartphone lying face up on a dark marble surface, its screen showing a blurred chat conversation, cold glow",
+   "seed": 9026
+  },
+  {
+   "id": "b6_many_screens",
+   "prompt": "Dozens of phones and tablets glowing on a long dark table, each screen showing the same rising chart, blue light",
+   "seed": 9027
+  },
+  {
+   "id": "b7_exchange_board",
+   "prompt": "A large electronic stock exchange ticker board glowing in an empty trading hall at night, blurred numbers",
+   "seed": 9028
+  },
+  {
+   "id": "b7c_closing_bell",
+   "prompt": "A brass hand bell on a polished wooden stand in an empty trading hall, dramatic spotlight",
+   "seed": 9029
+  },
+  {
+   "id": "b8_calendar_wait",
+   "prompt": "A desk calendar on a dusty windowsill, the pages yellowed and curled, dusk light",
+   "seed": 9030
+  },
+  {
+   "id": "b9_mirror_coin",
+   "prompt": "A coin seen only as a reflection in a dark mirror, the real table in front of the mirror empty, moody light",
+   "seed": 9031
+  },
+  {
+   "id": "b9b_champagne",
+   "prompt": "Two champagne glasses half full on a white tablecloth in an empty luxury restaurant at night, candlelight",
+   "seed": 9032
+  },
+  {
+   "id": "k1_police_files",
+   "prompt": "Stacks of investigation case files tied with string on a long table in a dim police archive, fluorescent light",
+   "seed": 9033
+  },
+  {
+   "id": "k1b_india_street",
+   "prompt": "A busy shop street in India at dusk with shuttered shops and a parked police jeep, warm street lights, light rain",
+   "seed": 9034
+  },
+  {
+   "id": "k2_courthouse_ny",
+   "prompt": "The steps and columns of a federal courthouse in New York City at night, empty, wet pavement reflecting lights",
+   "seed": 9035
+  },
+  {
+   "id": "k2b_sealed_envelope",
+   "prompt": "A large brown envelope sealed with red wax and a court stamp on a dark desk, single lamp",
+   "seed": 9036
+  },
+  {
+   "id": "k3_phone_ringing",
+   "prompt": "An old mobile phone ringing on a bedside table at night, its screen lit, a dark hotel bedroom",
+   "seed": 9037
+  },
+  {
+   "id": "k4_boarding_pass",
+   "prompt": "A paper boarding pass and a German passport on an airport caf\u00e9 table, early morning blue light through tall windows",
+   "seed": 9038
+  },
+  {
+   "id": "k4b_plane_window",
+   "prompt": "An empty airplane window seat with the window shade half open, clouds and morning light outside",
+   "seed": 9039
+  },
+  {
+   "id": "k5_athens_arrivals",
+   "prompt": "An empty airport arrivals hall in Athens, Greece at night, the sliding doors open, a luggage trolley left alone",
+   "seed": 9040
+  },
+  {
+   "id": "k6_empty_seat",
+   "prompt": "An empty chair at the head of a long boardroom table, a name card in front of it, dark room, window light",
+   "seed": 9041
+  },
+  {
+   "id": "k7_office_lights",
+   "prompt": "An open-plan office at night with all desks empty and computer screens still on, purple and blue light",
+   "seed": 9042
+  },
+  {
+   "id": "k9_queue_tickets",
+   "prompt": "Rows of printed event tickets and wristbands spread on a reception desk in an empty hotel lobby, warm light",
+   "seed": 9043
+  },
+  {
+   "id": "d1_paper_trail",
+   "prompt": "A long trail of paper documents scattered across a dark floor leading toward a closed door, light under the door",
+   "seed": 9044
+  },
+  {
+   "id": "d2_law_office",
+   "prompt": "A corner office in a law firm tower at night, leather chair, bookshelves of legal volumes, city lights behind glass",
+   "seed": 9045
+  },
+  {
+   "id": "d3_bvi_office",
+   "prompt": "A small white colonial-style office building with a brass company nameplate on a tropical island at dusk, palm trees, calm sea",
+   "seed": 9046
+  },
+  {
+   "id": "d4_family_portraits",
+   "prompt": "Old gilded picture frames on a mansion wall, the pictures inside replaced with plain grey card, warm sconces",
+   "seed": 9047
+  },
+  {
+   "id": "d5_briefcase_cash",
+   "prompt": "An open aluminium briefcase full of neat euro banknote bundles on a hotel bed, dim lamp",
+   "seed": 9048
+  },
+  {
+   "id": "d6_wire_transfers",
+   "prompt": "A wall of bank terminal screens in a dark room showing blurred transfer forms and arrows, cold blue light",
+   "seed": 9049
+  },
+  {
+   "id": "d8_yacht_marina",
+   "prompt": "A large white motor yacht moored in a marina at night, deck lights on, water reflections, empty quay",
+   "seed": 9050
+  },
+  {
+   "id": "d8b_cape_cod_house",
+   "prompt": "A grey shingled seaside house on Cape Cod at dusk, dunes and tall grass, porch light on, empty beach",
+   "seed": 9051
+  },
+  {
+   "id": "d9_two_glasses_balcony",
+   "prompt": "Two wine glasses and a closed laptop on a luxury hotel balcony table at night, city lights below",
+   "seed": 9052
+  },
+  {
+   "id": "d11_compliance_desk",
+   "prompt": "A tidy office desk with a sign reading LEGAL, stacks of binders, a dead plant, dim fluorescent light",
+   "seed": 9053
+  },
+  {
+   "id": "d12b_fireplace_papers",
+   "prompt": "Papers burning in a fireplace in a dark apartment, glowing embers, a few sheets on the floor",
+   "seed": 9054
+  },
+  {
+   "id": "d13_london_flats",
+   "prompt": "A row of elegant white stucco townhouses in Kensington, London at night, warm lit windows, wet street",
+   "seed": 9055
+  },
+  {
+   "id": "d14_scales",
+   "prompt": "An antique brass balance scale on a dark desk, one pan heavy with gold tokens, the other almost empty, lamp light",
+   "seed": 9056
+  },
+  {
+   "id": "e2_thai_island_house",
+   "prompt": "A modern villa among palm trees on a tropical Thai island at dawn, a police car parked at the gate, calm sea",
+   "seed": 9057
+  },
+  {
+   "id": "e3_courtroom_empty",
+   "prompt": "An empty wood-panelled courtroom in New York, the judge's bench under a single light, rows of empty benches",
+   "seed": 9058
+  },
+  {
+   "id": "e3b_gavel",
+   "prompt": "A wooden judge's gavel resting on its block on a dark bench, rim light, shallow depth of field",
+   "seed": 9059
+  },
+  {
+   "id": "e5_prison_corridor",
+   "prompt": "A long empty prison corridor with steel doors, cold fluorescent light, polished floor",
+   "seed": 9060
+  },
+  {
+   "id": "e6_witness_chair",
+   "prompt": "An empty witness stand with a microphone in a courtroom, a glass of water, warm light",
+   "seed": 9061
+  },
+  {
+   "id": "e7_letters_pile",
+   "prompt": "A pile of unopened letters and claim forms on a doormat inside a dark hallway, dusk light through frosted glass",
+   "seed": 9062
+  },
+  {
+   "id": "e8_claim_form",
+   "prompt": "A printed claim form and a pen on a small kitchen table beside reading glasses, morning light, modest home",
+   "seed": 9063
+  },
+  {
+   "id": "e9_estate_sign",
+   "prompt": "A SOLD sign on a railing in front of a London townhouse at dusk, wet pavement, street light",
+   "seed": 9064
+  },
+  {
+   "id": "h2_corkboard",
+   "prompt": "A corkboard in a dark investigation office covered with pinned maps, airline receipts and red string, desk lamp",
+   "seed": 9065
+  },
+  {
+   "id": "h3_reward_envelope",
+   "prompt": "A thick envelope on a government desk beside an American flag pin and a rubber stamp, dark office",
+   "seed": 9066
+  },
+  {
+   "id": "h4_two_courts",
+   "prompt": "The facade of a European courthouse in Germany at night, empty steps, a single lit window",
+   "seed": 9067
+  },
+  {
+   "id": "h5_ionian_yacht",
+   "prompt": "A dark yacht far out on the Ionian Sea at night under a cloudy moon, no lights on board, calm black water",
+   "seed": 9068
+  },
+  {
+   "id": "h6_unsigned_papers",
+   "prompt": "A stack of typed police documents on a desk, the signature lines blank, a coffee stain, harsh desk lamp",
+   "seed": 9069
+  },
+  {
+   "id": "h3b_passports",
+   "prompt": "Several passports of different colours fanned out on a hotel bed, a suitcase half packed, dim lamp",
+   "seed": 9070
+  },
+  {
+   "id": "h8_crowd_street",
+   "prompt": "A busy pedestrian street in a European city at night seen from above, umbrellas and blurred crowds, rain",
+   "seed": 9071
+  },
+  {
+   "id": "h9_open_sea",
+   "prompt": "The open sea at dawn from a cliff, mist on the water, a distant ship on the horizon, cold light",
+   "seed": 9072
+  },
+  {
+   "id": "f4_email_old",
+   "prompt": "An old printed email yellowed with age, pinned to a wall with a single red pin, lamp light",
+   "seed": 9073
+  },
+  {
+   "id": "f5_airport_corridor",
+   "prompt": "A long empty airport corridor at night with moving walkways and glowing exit signs, cold blue light",
+   "seed": 9074
+  }
+ ]
+}
