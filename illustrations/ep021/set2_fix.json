@@ -1,0 +1,20 @@
+{
+ "style": ". Photorealistic cinematic film still from a prestige investigative documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep blue-black shadows, warm orange-gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture.",
+ "images": [
+  {
+   "id": "k1b_lineup_wall_empty",
+   "prompt": "An empty police lineup room, a plain wall with horizontal height lines and no numbers, harsh overhead light, no one in the room",
+   "seed": 14200
+  },
+  {
+   "id": "k2b_newsstand_blank",
+   "prompt": "A small closed newsstand kiosk at dawn on a wet street, its shutters half down, stacks of newspapers tied with string on the ground, nothing readable",
+   "seed": 14201
+  },
+  {
+   "id": "e3b_quantum_cryostat",
+   "prompt": "A golden quantum computer cryostat: many stacked gold discs connected by coiled copper tubes and thin wires, hanging from the ceiling inside a dark laboratory, cold blue light",
+   "seed": 14202
+  }
+ ]
+}
