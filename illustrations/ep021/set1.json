@@ -1,0 +1,410 @@
+{
+ "style": ". Photorealistic cinematic film still from a prestige investigative documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep blue-black shadows, warm orange-gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture.",
+ "images": [
+  {
+   "id": "t1_phone_alert_breakfast",
+   "prompt": "A smartphone lying on a kitchen table next to a cup of coffee and a croissant at early morning, its screen glowing orange with an alert, grey dawn light through a window",
+   "seed": 14000
+  },
+  {
+   "id": "t2_old_coin_dust",
+   "prompt": "A single heavy gold coin with a simple circuit pattern lying in thick dust inside an old wooden box, a beam of light falling on it",
+   "seed": 14001
+  },
+  {
+   "id": "t3_tracking_screens",
+   "prompt": "Several large monitors in a dark analytics office showing glowing network graphs of dots and lines, an empty office chair",
+   "seed": 14002
+  },
+  {
+   "id": "t4_label_peeled",
+   "prompt": "A paper label being peeled off a metal locker door, half torn, in a dim corridor",
+   "seed": 14003
+  },
+  {
+   "id": "t5_trading_floor_night",
+   "prompt": "An empty trading desk at night with six monitors showing red and green candlestick charts, a half-empty glass of water",
+   "seed": 14004
+  },
+  {
+   "id": "t6_vault_gold_coins",
+   "prompt": "A vast dark vault with mountains of gold coins with circuit patterns, lit by a single beam from above",
+   "seed": 14005
+  },
+  {
+   "id": "t7_glass_vault",
+   "prompt": "A huge sealed glass box in the middle of an empty museum hall, filled with gold coins, spotlit, nobody around",
+   "seed": 14006
+  },
+  {
+   "id": "t8_long_corridor_door",
+   "prompt": "A long dark corridor ending in a heavy round vault door, a warm light seeping around its edge",
+   "seed": 14007
+  },
+  {
+   "id": "a1_old_computer_2009",
+   "prompt": "An old beige desktop computer from 2009 with a bulky CRT monitor glowing in a dark small room at night, a desk lamp",
+   "seed": 14008
+  },
+  {
+   "id": "a2_server_led_blink",
+   "prompt": "Close-up of a small home server with blinking green and orange LEDs in a dark cupboard",
+   "seed": 14009
+  },
+  {
+   "id": "a3_coins_falling_chute",
+   "prompt": "Gold coins dropping one by one from a metal chute into a growing pile, dark background, warm light",
+   "seed": 14010
+  },
+  {
+   "id": "a4_printout_pattern",
+   "prompt": "A long continuous printout of numbers and tiny dots spread on a wooden desk under a lamp, a pencil and a magnifying glass on top, the characters unreadable",
+   "seed": 14011
+  },
+  {
+   "id": "a5_fingerprint_glass",
+   "prompt": "A single fingerprint on a pane of glass lit from the side against darkness",
+   "seed": 14012
+  },
+  {
+   "id": "a6_magnifier_ledger",
+   "prompt": "A magnifying glass resting on an old open ledger book under warm lamplight, the handwriting blurred",
+   "seed": 14013
+  },
+  {
+   "id": "a7_two_desks_wire",
+   "prompt": "Two old computers on two separate desks connected by a single orange cable across a dark room",
+   "seed": 14014
+  },
+  {
+   "id": "a8_envelope_ten",
+   "prompt": "A small white envelope on a dark desk with ten gold coins spilling out of it, warm side light",
+   "seed": 14015
+  },
+  {
+   "id": "a9_pile_untouched",
+   "prompt": "A huge pile of gold coins covered by a thin layer of dust and a single cobweb, in a cellar, cold blue light",
+   "seed": 14016
+  },
+  {
+   "id": "a10_mansion_dark",
+   "prompt": "A modern glass mansion on a hill at night with every window dark, a lone streetlight",
+   "seed": 14017
+  },
+  {
+   "id": "b1_forum_screen",
+   "prompt": "An old laptop on a desk at night showing a plain web forum page, the text blurred, a cup of tea gone cold",
+   "seed": 14018
+  },
+  {
+   "id": "b2_floppy_disk",
+   "prompt": "A software installation disc and a floppy disk lying on a desk next to a keyboard under a lamp",
+   "seed": 14019
+  },
+  {
+   "id": "b3_email_inbox",
+   "prompt": "A laptop screen in a dark room glowing with an email inbox, the text blurred, rain on the window behind",
+   "seed": 14020
+  },
+  {
+   "id": "b4_empty_chair_desk",
+   "prompt": "An empty office chair pushed back from a desk with a turned-off monitor, a coat gone from the hook, evening light",
+   "seed": 14021
+  },
+  {
+   "id": "b5_dust_keyboard",
+   "prompt": "A keyboard covered in dust on an abandoned desk, light from a window",
+   "seed": 14022
+  },
+  {
+   "id": "b6_blank_frame",
+   "prompt": "An empty picture frame hanging on a dark wall, lit by a small spotlight",
+   "seed": 14023
+  },
+  {
+   "id": "b7_three_keys",
+   "prompt": "Three old brass keys lying on dark velvet, lit from the side",
+   "seed": 14024
+  },
+  {
+   "id": "b8_fog_window",
+   "prompt": "A window covered in condensation at night, city lights blurred behind it",
+   "seed": 14025
+  },
+  {
+   "id": "k1_police_lineup_empty",
+   "prompt": "An empty police lineup wall with height markings, lit by harsh overhead light, nobody standing there",
+   "seed": 14026
+  },
+  {
+   "id": "k2_newsstand_magazines",
+   "prompt": "A small street newsstand at dawn with rows of magazines, the covers blurred and unreadable",
+   "seed": 14027
+  },
+  {
+   "id": "k3_cards_on_table",
+   "prompt": "Several blank playing cards laid face down in a row on a dark green table",
+   "seed": 14028
+  },
+  {
+   "id": "k4_two_candles",
+   "prompt": "Two candles burning on a dark table, one just blown out with a thin trail of smoke",
+   "seed": 14029
+  },
+  {
+   "id": "k5_newspaper_stack",
+   "prompt": "A stack of newspapers tied with string on a doorstep at dawn, the headlines blurred",
+   "seed": 14030
+  },
+  {
+   "id": "k6_phone_viral",
+   "prompt": "A smartphone on a desk glowing with a social media feed, notification counters climbing, the text blurred",
+   "seed": 14031
+  },
+  {
+   "id": "k7_court_london_exterior",
+   "prompt": "The gothic stone facade of a large old court building in London at dusk, warm lights in the windows",
+   "seed": 14032
+  },
+  {
+   "id": "k8_witness_box",
+   "prompt": "An empty witness box in a wood-panelled courtroom, a glass of water on the ledge",
+   "seed": 14033
+  },
+  {
+   "id": "k9_judge_bench_empty",
+   "prompt": "An empty judge's bench in a high wood-panelled courtroom, a closed leather folder on it",
+   "seed": 14034
+  },
+  {
+   "id": "k10_forged_documents",
+   "prompt": "A stack of old typed documents on a desk under a lamp, one sheet with a coffee stain, a red pen beside it, the text unreadable",
+   "seed": 14035
+  },
+  {
+   "id": "k11_gavel_suspended",
+   "prompt": "A wooden gavel resting on a block on a dark desk, lit from above",
+   "seed": 14036
+  },
+  {
+   "id": "k12_signature_seal",
+   "prompt": "A wax seal stamp and a blank parchment on a dark desk, unused, under a lamp",
+   "seed": 14037
+  },
+  {
+   "id": "k13_empty_podium",
+   "prompt": "An empty podium with a microphone on a dark stage under a spotlight",
+   "seed": 14038
+  },
+  {
+   "id": "d1_lost_and_found",
+   "prompt": "A dusty lost-and-found box in a station office full of forgotten umbrellas, gloves and wallets, warm light",
+   "seed": 14039
+  },
+  {
+   "id": "d2_ny_courthouse",
+   "prompt": "A grand neoclassical courthouse with columns and wide stone steps in New York at night, wet pavement",
+   "seed": 14040
+  },
+  {
+   "id": "d3_court_filing_box",
+   "prompt": "A cardboard box full of thick legal filings tied with string on a long wooden table, the text unreadable",
+   "seed": 14041
+  },
+  {
+   "id": "d4_server_racks_rows",
+   "prompt": "Endless rows of server racks in a cold blue data centre, tiny lights blinking",
+   "seed": 14042
+  },
+  {
+   "id": "d5_wallet_on_train",
+   "prompt": "A brown leather wallet left on an empty seat of a night train, warm interior light",
+   "seed": 14043
+  },
+  {
+   "id": "d6_police_desk",
+   "prompt": "A police station front desk at night with a bell and a pen on a chain, nobody behind it",
+   "seed": 14044
+  },
+  {
+   "id": "d7_price_tag",
+   "prompt": "A tiny paper price tag reading nothing tied with string to a huge vault door handle",
+   "seed": 14045
+  },
+  {
+   "id": "d8_lawyer_briefcase",
+   "prompt": "A worn leather briefcase on a courthouse bench next to a folded coat, soft morning light",
+   "seed": 14046
+  },
+  {
+   "id": "d9_hourglass_dust",
+   "prompt": "An old hourglass with sand stopped half way, covered in dust, on a shelf",
+   "seed": 14047
+  },
+  {
+   "id": "d10_paused_clock",
+   "prompt": "A large wall clock in a courtroom with its hands stopped, light falling across it",
+   "seed": 14048
+  },
+  {
+   "id": "d11_lights_coming_on",
+   "prompt": "An array of old safe deposit boxes in a dark wall, several of them glowing from inside as if switched on",
+   "seed": 14049
+  },
+  {
+   "id": "d12_crossed_list",
+   "prompt": "A long printed list of numbers on a clipboard with dozens of lines crossed out in red pen, the numbers blurred",
+   "seed": 14050
+  },
+  {
+   "id": "d13_scales_still",
+   "prompt": "A brass balance scale standing perfectly still in a dim room",
+   "seed": 14051
+  },
+  {
+   "id": "e1_storm_horizon",
+   "prompt": "Dark storm clouds gathering over a calm sea at dusk, a single lighthouse",
+   "seed": 14052
+  },
+  {
+   "id": "e2_lock_mechanism",
+   "prompt": "A close-up of a complex steel lock mechanism with many gears and pins, lit from the side",
+   "seed": 14053
+  },
+  {
+   "id": "e3_quantum_chandelier",
+   "prompt": "A gold dilution refrigerator quantum computer hanging like a chandelier inside a laboratory, cold blue light",
+   "seed": 14054
+  },
+  {
+   "id": "e4_glass_safe",
+   "prompt": "A safe made entirely of transparent glass with gold coins inside, in a dark empty room under a spotlight",
+   "seed": 14055
+  },
+  {
+   "id": "e5_key_in_open",
+   "prompt": "A large golden key lying on a bare stone pedestal in an open square at night, lit from above",
+   "seed": 14056
+  },
+  {
+   "id": "e6_podcast_studio",
+   "prompt": "An empty podcast studio with two microphones on arms facing each other across a table, warm practical lights",
+   "seed": 14057
+  },
+  {
+   "id": "e7_ice_coins",
+   "prompt": "Gold coins frozen inside a clear block of ice, cold blue light",
+   "seed": 14058
+  },
+  {
+   "id": "e8_crack_in_ground",
+   "prompt": "A long crack splitting a dark stone floor in two, dust in the air",
+   "seed": 14059
+  },
+  {
+   "id": "e9_balance_ice_fire",
+   "prompt": "An old balance scale with a block of ice on one side and a glowing ember on the other, dark background",
+   "seed": 14060
+  },
+  {
+   "id": "e10_draft_papers",
+   "prompt": "Draft papers with handwritten notes and coffee rings spread on a desk at night, the writing unreadable, a laptop glowing",
+   "seed": 14061
+  },
+  {
+   "id": "e11_whiteboard_room",
+   "prompt": "An empty meeting room with a whiteboard covered in diagrams and arrows, the writing unreadable, evening city lights",
+   "seed": 14062
+  },
+  {
+   "id": "e12_many_hands_lights",
+   "prompt": "A dark field at night with many small lanterns glowing on the ground",
+   "seed": 14063
+  },
+  {
+   "id": "h1_sunrise_city",
+   "prompt": "A city skyline at sunrise seen through a frosty window, winter morning",
+   "seed": 14064
+  },
+  {
+   "id": "h2_old_safe_open",
+   "prompt": "An old iron safe with its door slightly open in a cellar, gold light from inside",
+   "seed": 14065
+  },
+  {
+   "id": "h3_coins_moving_line",
+   "prompt": "A long line of gold coins rolling along a narrow wooden track into the dark",
+   "seed": 14066
+  },
+  {
+   "id": "h4_rusty_key_turning",
+   "prompt": "A rusty old key in the lock of a heavy wooden door, a sliver of light behind",
+   "seed": 14067
+  },
+  {
+   "id": "h5_vault_door_closed",
+   "prompt": "A massive closed round vault door with dust on its edges, a thin light across it",
+   "seed": 14068
+  },
+  {
+   "id": "h6_laptop_night_post",
+   "prompt": "A laptop on a kitchen table late at night, its screen lit with a short social media post, the text blurred, a cup of tea",
+   "seed": 14069
+  },
+  {
+   "id": "h7_steam_coffee",
+   "prompt": "A cup of coffee steaming on a windowsill on a winter Sunday morning",
+   "seed": 14070
+  },
+  {
+   "id": "h8_calendar_2027",
+   "prompt": "A paper wall calendar turned to January in a dim room, the year numbers blurred",
+   "seed": 14071
+  },
+  {
+   "id": "h9_door_ajar_light",
+   "prompt": "A dark doorway with the door ajar and warm light spilling through the gap onto the floor",
+   "seed": 14072
+  },
+  {
+   "id": "h10_hand_shadow",
+   "prompt": "The shadow of a hand reaching toward a pile of gold coins on a wall, the hand itself out of frame",
+   "seed": 14073
+  },
+  {
+   "id": "h11_fork_road",
+   "prompt": "A road splitting into two dark paths in a misty forest at night, a single streetlight",
+   "seed": 14074
+  },
+  {
+   "id": "f1_blockchain_wall",
+   "prompt": "A wall of thousands of small glowing glass tiles in a dark room, each faintly lit",
+   "seed": 14075
+  },
+  {
+   "id": "f2_timeline_dust",
+   "prompt": "A dusty shelf of old hard drives and notebooks in a storage room, labelled by year with blurred labels",
+   "seed": 14076
+  },
+  {
+   "id": "f3_two_doors",
+   "prompt": "Two identical doors side by side in a dark hallway, one bricked up",
+   "seed": 14077
+  },
+  {
+   "id": "f4_paused_machine",
+   "prompt": "A large industrial machine standing silent in a dark factory, a red stop light glowing",
+   "seed": 14078
+  },
+  {
+   "id": "f5_empty_bench_park",
+   "prompt": "An empty park bench under a single lamp in falling snow at night",
+   "seed": 14079
+  },
+  {
+   "id": "f6_glass_vault_final",
+   "prompt": "A sealed glass vault full of gold coins in an empty marble hall at night, rain on the high windows, the only light on it",
+   "seed": 14080
+  }
+ ]
+}
