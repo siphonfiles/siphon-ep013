@@ -1,0 +1,38 @@
+[
+  {
+    "id": "b13_night_office_clock",
+    "seed": 7525,
+    "seconds": 15.0,
+    "prompt": "An empty bank operations room at night with rows of switched-off black monitors and a round wall clock, cold blue light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep teal-blue shadows with a warm saffron-orange accent light, deep charcoal blacks, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "b1_calendar_monday",
+    "seed": 7515,
+    "seconds": 15.5,
+    "prompt": "A closed leather desk diary and a cup of tea on an office desk in the early morning, blue light from a window blind. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep teal-blue shadows with a warm saffron-orange accent light, deep charcoal blacks, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "d6_cash_counting_machine",
+    "seed": 7535,
+    "seconds": 15.0,
+    "prompt": "A cash counting machine on a bank counter beside tight bricks of banknotes wrapped in plain brown paper bands, photographed from the side so only the paper edges show, warm light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep teal-blue shadows with a warm saffron-orange accent light, deep charcoal blacks, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "t6b_cricket_ground_night",
+    "seed": 7506,
+    "seconds": 15.0,
+    "prompt": "An empty cricket stadium at night with floodlights on, the green field completely empty, empty stands, deserted. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep teal-blue shadows with a warm saffron-orange accent light, deep charcoal blacks, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "b7_rubber_stamp",
+    "seed": 7521,
+    "seconds": 14.8,
+    "prompt": "An old office rubber stamp and an ink pad on a stack of blank white sheets, warm lamp, close-up. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep teal-blue shadows with a warm saffron-orange accent light, deep charcoal blacks, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "a7_phone_code",
+    "seed": 7513,
+    "seconds": 14.9,
+    "prompt": "A smartphone lying on a dark table, its screen glowing with a soft plain blue gradient, a warm desk lamp behind it. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep teal-blue shadows with a warm saffron-orange accent light, deep charcoal blacks, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  }
+]
