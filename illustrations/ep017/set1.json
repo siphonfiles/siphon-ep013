@@ -1,0 +1,270 @@
+{
+ "style": ". Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep teal-blue shadows with a warm saffron-orange accent light, deep charcoal blacks, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture.",
+ "images": [
+  {
+   "id": "t1_phone_sms_dark",
+   "prompt": "A smartphone lying face up on a dark office desk at dusk, its screen glowing softly, a cup of chai beside it, Indian office",
+   "seed": 7000
+  },
+  {
+   "id": "t2_office_pune_dusk",
+   "prompt": "An empty small company office in an Indian city at dusk, desks with files and a computer, a ceiling fan, warm tube light",
+   "seed": 7001
+  },
+  {
+   "id": "t3_thread_red",
+   "prompt": "A single red thread running across a dark desk and off the edge into darkness, close-up, shallow depth of field",
+   "seed": 7002
+  },
+  {
+   "id": "t4_bank_building_night",
+   "prompt": "A large modern government bank headquarters building in an Indian city at night, glass and concrete, warm lit windows, wet road in front",
+   "seed": 7003
+  },
+  {
+   "id": "t5_transfer_lines",
+   "prompt": "Dozens of thin glowing orange light trails fanning out from one point across a dark map-like surface, abstract, top view",
+   "seed": 7004
+  },
+  {
+   "id": "t6_village_road",
+   "prompt": "A new narrow asphalt road running through green fields to a small Indian village at golden hour, deserted",
+   "seed": 7005
+  },
+  {
+   "id": "t6b_cricket_ground_night",
+   "prompt": "An empty cricket stadium at night with floodlights on, the green pitch in the centre, empty stands",
+   "seed": 7006
+  },
+  {
+   "id": "a1_bulk_payment_files",
+   "prompt": "A neat stack of printed payment lists with columns of numbers on an office desk under a lamp, a pen beside it",
+   "seed": 7007
+  },
+  {
+   "id": "a2_server_corridor",
+   "prompt": "A long narrow corridor between rows of server racks in a bank data centre, blue and green indicator lights, cold light",
+   "seed": 7008
+  },
+  {
+   "id": "a3_door_two_keyholes",
+   "prompt": "A heavy steel vault door with two separate keyholes side by side, dramatic side light",
+   "seed": 7009
+  },
+  {
+   "id": "a4_first_key",
+   "prompt": "A single brass key lying on a dark desk, warm light, close-up",
+   "seed": 7010
+  },
+  {
+   "id": "a5_second_key",
+   "prompt": "A single silver key in a small open wooden box on a dark desk, cold light, close-up",
+   "seed": 7011
+  },
+  {
+   "id": "a6_two_keys_apart",
+   "prompt": "Two keys, one brass and one silver, lying far apart on a long dark table, each in its own pool of light",
+   "seed": 7012
+  },
+  {
+   "id": "a7_phone_code",
+   "prompt": "A smartphone on a dark table with its screen lit, a warm desk lamp behind it",
+   "seed": 7013
+  },
+  {
+   "id": "a8_padlock_chain",
+   "prompt": "A thick chain with a closed padlock across a steel cabinet door, side light",
+   "seed": 7014
+  },
+  {
+   "id": "b1_calendar_monday",
+   "prompt": "A paper desk calendar on an office desk in the early morning, blue light from a window blind",
+   "seed": 7015
+  },
+  {
+   "id": "b2_server_room_red",
+   "prompt": "A dark bank server room with a single rack glowing faint red among blue ones, haze",
+   "seed": 7016
+  },
+  {
+   "id": "b3_empty_customer_desk",
+   "prompt": "An empty customer desk with a laptop closed and a phone face down, warm lamp, untouched",
+   "seed": 7017
+  },
+  {
+   "id": "b4_master_key_ring",
+   "prompt": "A key ring holding two keys fused together into one in molten-looking metal, on a dark workbench, close-up",
+   "seed": 7018
+  },
+  {
+   "id": "b5_one_hand_two_keys",
+   "prompt": "Two keys hanging together from a single hook on a dark wall, side light",
+   "seed": 7019
+  },
+  {
+   "id": "b6_unknown_badge",
+   "prompt": "A blank white plastic access card lying on a dark server rack shelf, cold light",
+   "seed": 7020
+  },
+  {
+   "id": "b7_rubber_stamp",
+   "prompt": "An old office rubber stamp and an ink pad on a stack of approved documents, warm lamp",
+   "seed": 7021
+  },
+  {
+   "id": "b8_conveyor_envelopes",
+   "prompt": "Many sealed envelopes moving along a long conveyor belt in a dim sorting room, motion blur",
+   "seed": 7022
+  },
+  {
+   "id": "b10_road_fund_ledger",
+   "prompt": "An open old ledger book with handwritten columns on a desk in a government office, a road map pinned on the wall behind, warm light",
+   "seed": 7023
+  },
+  {
+   "id": "b11_cricket_bat_ball",
+   "prompt": "A cricket bat and a red leather ball lying on a dark wooden bench in an empty dressing room",
+   "seed": 7024
+  },
+  {
+   "id": "b13_night_office_clock",
+   "prompt": "An empty bank operations room at night with rows of dark monitors and one wall clock, cold blue light",
+   "seed": 7025
+  },
+  {
+   "id": "k1_alert_phone_hand",
+   "prompt": "A smartphone lit on a desk next to an open notebook and a calculator in a small office, morning light",
+   "seed": 7026
+  },
+  {
+   "id": "k3_email_letter",
+   "prompt": "A printed email letter on a desk with a fountain pen, warm lamp, close-up",
+   "seed": 7027
+  },
+  {
+   "id": "k5_police_station_exterior",
+   "prompt": "The entrance of a cyber crime police building in an Indian city at night, plain wall, lit doorway, nobody outside",
+   "seed": 7028
+  },
+  {
+   "id": "k6_stock_screen_room",
+   "prompt": "A dim trading floor with rows of empty desks and screens glowing red, at dusk",
+   "seed": 7029
+  },
+  {
+   "id": "k8_cricket_pavilion_morning",
+   "prompt": "An old cricket pavilion building at dawn with mist over the ground, deserted",
+   "seed": 7030
+  },
+  {
+   "id": "d1_bank_counters_row",
+   "prompt": "A row of bank teller counters in an Indian bank branch after hours, glass partitions, warm light, empty",
+   "seed": 7031
+  },
+  {
+   "id": "d2_rented_passbook",
+   "prompt": "An open bank passbook and a stack of cash envelopes on a plain wooden table in a small room, a single bulb",
+   "seed": 7032
+  },
+  {
+   "id": "d3_handover_envelope",
+   "prompt": "A brown envelope sliding across a table towards the edge, close-up, dark room",
+   "seed": 7033
+  },
+  {
+   "id": "d4_frozen_cards",
+   "prompt": "Many plastic bank cards frozen inside a block of ice on a dark table, cold light",
+   "seed": 7034
+  },
+  {
+   "id": "d6_cash_counting_machine",
+   "prompt": "A cash counting machine on a bank counter with rubber-banded bundles of banknotes seen from the side edge only, warm light",
+   "seed": 7035
+  },
+  {
+   "id": "d7_highway_india_night",
+   "prompt": "A long highway through the Indian countryside at night with truck light trails, seen from above",
+   "seed": 7036
+  },
+  {
+   "id": "d8_cheque_book",
+   "prompt": "An open cheque book and a withdrawal slip on a bank counter, a pen chained to the counter, warm light",
+   "seed": 7037
+  },
+  {
+   "id": "d8b_atm_night",
+   "prompt": "A lone ATM booth glowing in a dark Indian street at night, shutter half down on the shop next to it",
+   "seed": 7038
+  },
+  {
+   "id": "d10_crypto_hardware",
+   "prompt": "A small hardware wallet device and a laptop with a dark screen on a cluttered desk, cold light",
+   "seed": 7039
+  },
+  {
+   "id": "d12_cash_bag_shadow",
+   "prompt": "A black duffel bag sitting on the floor of a dark empty room, a stripe of light across it from a door",
+   "seed": 7040
+  },
+  {
+   "id": "e2_meeting_room",
+   "prompt": "A long empty conference table in a government meeting room with blank name plates, microphones and water glasses, cold light",
+   "seed": 7041
+  },
+  {
+   "id": "e4_list_paper",
+   "prompt": "A single printed sheet with rows of numbers lying on a conference table, a pen across it, close-up",
+   "seed": 7042
+  },
+  {
+   "id": "e5_network_cables",
+   "prompt": "Bundles of glowing fibre optic cables running into the dark, close-up, blue and orange light",
+   "seed": 7043
+  },
+  {
+   "id": "e7_falcon_shadow",
+   "prompt": "The shadow of a falcon with spread wings cast on a concrete wall in a dark room, dramatic light",
+   "seed": 7044
+  },
+  {
+   "id": "e11_old_atm_switch",
+   "prompt": "An old server cabinet with blinking lights in a cramped room, dated equipment, cold light",
+   "seed": 7045
+  },
+  {
+   "id": "e13_two_doors",
+   "prompt": "Two identical steel doors side by side in a dark corridor, one slightly open with light behind it",
+   "seed": 7046
+  },
+  {
+   "id": "h1_investigation_room",
+   "prompt": "An empty investigation room at night with desks covered in printed bank statements, maps pinned on the wall, lamps on",
+   "seed": 7047
+  },
+  {
+   "id": "h2_handcuffs_table",
+   "prompt": "A pair of handcuffs lying on a plain wooden table beside a closed file, cold light",
+   "seed": 7048
+  },
+  {
+   "id": "h5_desert_town_dusk",
+   "prompt": "A small desert town in Rajasthan at dusk, sand coloured houses, a road leading out, deserted",
+   "seed": 7049
+  },
+  {
+   "id": "h8_open_server_rack",
+   "prompt": "A server rack with its door open in a dark data centre, one empty slot, cold light",
+   "seed": 7050
+  },
+  {
+   "id": "f1_bank_dawn",
+   "prompt": "A large Indian bank headquarters building at dawn, mist, quiet road in front",
+   "seed": 7051
+  },
+  {
+   "id": "f5_phone_last",
+   "prompt": "A smartphone glowing on a dark desk at night, the rest of the room black",
+   "seed": 7052
+  }
+ ]
+}
