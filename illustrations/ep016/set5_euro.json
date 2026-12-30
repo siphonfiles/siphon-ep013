@@ -1,0 +1,15 @@
+{
+ "style": ". Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture.",
+ "images": [
+  {
+   "id": "c7b_cash_bundles_floor",
+   "prompt": "Bundles of colourful euro banknotes, fifty and one hundred euro notes with arches and bridges printed on them, held by paper bands, lying on a wet concrete vault floor among scattered papers",
+   "seed": 5000
+  },
+  {
+   "id": "t6_cash_gold_pile",
+   "prompt": "Gold bars, gold chains and bundles of colourful euro banknotes with arches and bridges printed on them, piled on a dark table under a single warm lamp, the rest of the room black",
+   "seed": 5001
+  }
+ ]
+}
