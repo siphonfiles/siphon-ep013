@@ -1,0 +1,335 @@
+{
+ "style": ". Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb.",
+ "images": [
+  {
+   "id": "t1_bank_drivethru_dusk",
+   "prompt": "A small suburban American bank branch with a drive-up ATM lane at dusk, wet asphalt, a lone sodium street light",
+   "seed": 8000
+  },
+  {
+   "id": "t2_atm_keypad_close",
+   "prompt": "Close-up of a cash machine keypad and card slot, metal buttons, cold screen light, nobody there",
+   "seed": 8001
+  },
+  {
+   "id": "t3_atm_front_open",
+   "prompt": "A street cash machine with its upper front panel swung open on a hinge, revealing dark internal parts, night, side light",
+   "seed": 8002
+  },
+  {
+   "id": "t3b_atm_screen_black",
+   "prompt": "A cash machine screen gone black in the dark, only a faint reflection of a street light on the glass",
+   "seed": 8003
+  },
+  {
+   "id": "t4_car_taillights_leaving",
+   "prompt": "Red tail lights of a dark sedan pulling out of an empty bank parking lot at night, motion blur",
+   "seed": 8004
+  },
+  {
+   "id": "t4b_parking_clock",
+   "prompt": "An empty bank parking lot at night under a single street light, a digital clock sign on a nearby building",
+   "seed": 8005
+  },
+  {
+   "id": "t5_cash_slot_notes",
+   "prompt": "Close-up of a cash machine dispenser slot pushing out a thick stack of US banknotes seen edge-on, cold light",
+   "seed": 8006
+  },
+  {
+   "id": "t5b_key_on_hood",
+   "prompt": "A single silver tubular key lying on the roof of a cash machine, night, close-up",
+   "seed": 8007
+  },
+  {
+   "id": "t6_untouched_card",
+   "prompt": "A bank card lying alone on a dark kitchen table at night, untouched, warm lamp",
+   "seed": 8008
+  },
+  {
+   "id": "t6b_fbi_style_folder",
+   "prompt": "A closed manila case folder on a dark government desk under a green banker's lamp, close-up",
+   "seed": 8009
+  },
+  {
+   "id": "a1_atm_wall_outside",
+   "prompt": "A cash machine set into a brick wall of a closed shop at night, glowing screen, empty sidewalk",
+   "seed": 8010
+  },
+  {
+   "id": "a2_atm_inside_safe",
+   "prompt": "Cutaway view inside a cash machine: a heavy steel safe at the bottom with cash cassettes, cold light, technical",
+   "seed": 8011
+  },
+  {
+   "id": "a2b_cash_cassettes",
+   "prompt": "Rows of grey cash cassettes stacked inside a steel safe, side light, close-up",
+   "seed": 8012
+  },
+  {
+   "id": "a3_computer_board",
+   "prompt": "An ordinary small desktop computer board with a hard drive mounted inside a metal cabinet, cold light",
+   "seed": 8013
+  },
+  {
+   "id": "a4_card_inserted",
+   "prompt": "A bank card half inserted into a cash machine card slot, the screen glowing above it, close-up",
+   "seed": 8014
+  },
+  {
+   "id": "a5_dispenser_rollers",
+   "prompt": "Close-up of rubber rollers and belts of a banknote counting mechanism, motion blur, cold light",
+   "seed": 8015
+  },
+  {
+   "id": "a5b_cable_bundle",
+   "prompt": "A bundle of grey data cables connecting two metal modules inside a machine, close-up, shallow depth of field",
+   "seed": 8016
+  },
+  {
+   "id": "a6_crowbar_safe",
+   "prompt": "A heavy crowbar leaning against a thick steel safe door that is undamaged, dark garage, side light",
+   "seed": 8017
+  },
+  {
+   "id": "a7_counting_blur",
+   "prompt": "Banknotes being counted at high speed by a machine, motion blur, warm and cold light",
+   "seed": 8018
+  },
+  {
+   "id": "a8_bank_phone_silent",
+   "prompt": "An old office desk phone in a dark empty bank office at night, nobody there",
+   "seed": 8019
+  },
+  {
+   "id": "a8b_receipt_blank",
+   "prompt": "A blank white paper receipt curling out of a cash machine printer slot, close-up",
+   "seed": 8020
+  },
+  {
+   "id": "b1_vegas_strip_night",
+   "prompt": "The Las Vegas Strip at night seen from far away, neon reflections on wet glass, no crowds",
+   "seed": 8021
+  },
+  {
+   "id": "b2_conference_stage",
+   "prompt": "An empty conference stage with two cash machines standing under spotlights, rows of empty chairs in the dark",
+   "seed": 8022
+  },
+  {
+   "id": "b2b_cancelled_badge",
+   "prompt": "A conference badge lanyard lying on a hotel desk next to a printed programme, warm lamp",
+   "seed": 8023
+  },
+  {
+   "id": "b4_network_cable_floor",
+   "prompt": "A blue network cable snaking across a dark stage floor towards a cash machine, spotlight",
+   "seed": 8024
+  },
+  {
+   "id": "b5_screen_jackpot_glow",
+   "prompt": "A cash machine screen glowing bright gold in a dark hall, blurred empty seats in front",
+   "seed": 8025
+  },
+  {
+   "id": "b6_notes_falling_stage",
+   "prompt": "US banknotes spilling and fluttering onto a dark stage floor under a spotlight",
+   "seed": 8026
+  },
+  {
+   "id": "b8_two_machines_spot",
+   "prompt": "Two cash machines side by side on a stage, one lit, one in shadow, haze",
+   "seed": 8027
+  },
+  {
+   "id": "b9_empty_stage_after",
+   "prompt": "An empty conference stage after the show, a single work light, chairs stacked",
+   "seed": 8028
+  },
+  {
+   "id": "k1_mexico_street_atm",
+   "prompt": "A cash machine on a street corner in a Mexican city at night, colourful painted walls, deserted",
+   "seed": 8029
+  },
+  {
+   "id": "k2_greek_coin",
+   "prompt": "An ancient Greek silver coin with a bearded god on a dark velvet cloth, close-up",
+   "seed": 8030
+  },
+  {
+   "id": "k3_puppet_strings",
+   "prompt": "Fine marionette strings hanging from above onto the top of a small metal cash machine model, dark studio",
+   "seed": 8031
+  },
+  {
+   "id": "k3b_phone_text_glow",
+   "prompt": "A cheap prepaid mobile phone glowing on a dark car seat, close-up",
+   "seed": 8032
+  },
+  {
+   "id": "k5_secret_service_desk",
+   "prompt": "A government office desk at night with a stamped memo and a dim monitor, flag folded on a shelf, blinds",
+   "seed": 8033
+  },
+  {
+   "id": "k6_pharmacy_atm",
+   "prompt": "A stand-alone cash machine inside a closed pharmacy at night, aisles in darkness",
+   "seed": 8034
+  },
+  {
+   "id": "k6b_tech_toolbox",
+   "prompt": "An open technician's toolbox with screwdrivers and a flashlight next to a cash machine, close-up",
+   "seed": 8035
+  },
+  {
+   "id": "k6c_out_of_service",
+   "prompt": "A cash machine screen glowing blue with a plain error panel, empty store at night",
+   "seed": 8036
+  },
+  {
+   "id": "k7_lone_machine_street",
+   "prompt": "A single cash machine glowing on a dark empty street, long shot",
+   "seed": 8037
+  },
+  {
+   "id": "k9_parking_lot_car",
+   "prompt": "A dark sedan parked alone next to a bank drive-up lane at night, engine off, sodium light",
+   "seed": 8038
+  },
+  {
+   "id": "d1_alert_printout",
+   "prompt": "A printed government alert document on a bank manager's desk, a pen and reading glasses beside it, warm lamp",
+   "seed": 8039
+  },
+  {
+   "id": "d2_map_pins",
+   "prompt": "A map of the United States on a corkboard with many red pins, a desk lamp, dark office",
+   "seed": 8040
+  },
+  {
+   "id": "d4_cash_cassette_empty",
+   "prompt": "An empty grey cash cassette lying open on a steel table, cold light",
+   "seed": 8041
+  },
+  {
+   "id": "d5_stopwatch_atm",
+   "prompt": "A stopwatch lying on top of a cash machine at night, close-up",
+   "seed": 8042
+  },
+  {
+   "id": "d6_second_bank_dawn",
+   "prompt": "A second small suburban bank branch at dawn with mist, an ATM by the entrance, empty lot",
+   "seed": 8043
+  },
+  {
+   "id": "d7_texas_gas_station",
+   "prompt": "A cash machine at a Texas gas station at night under bright canopy lights, empty pumps",
+   "seed": 8044
+  },
+  {
+   "id": "d8_new_years_eve",
+   "prompt": "A snowy New England street at night on New Year's Eve, distant fireworks glow, a bank on the corner",
+   "seed": 8045
+  },
+  {
+   "id": "d9_wallet_safe",
+   "prompt": "A leather wallet with bank cards on a dark table beside a small closed home safe, warm lamp",
+   "seed": 8046
+  },
+  {
+   "id": "d10_small_shop_atm",
+   "prompt": "A small convenience store with a cash machine by the door, closed, lights dim inside",
+   "seed": 8047
+  },
+  {
+   "id": "e2_courthouse_nebraska",
+   "prompt": "A federal courthouse exterior on a winter evening in a Midwestern city, steps, flag pole, nobody",
+   "seed": 8048
+  },
+  {
+   "id": "e3_indictment_stack",
+   "prompt": "A tall stack of bound court documents on a wooden courtroom table, close-up, warm light",
+   "seed": 8049
+  },
+  {
+   "id": "e5_cars_convoy_highway",
+   "prompt": "Three dark cars driving in a line on an empty Midwestern highway at night, seen from far behind, tail lights",
+   "seed": 8050
+  },
+  {
+   "id": "e6_credit_union_night",
+   "prompt": "A small credit union building at night with an ATM, a security camera on the wall, empty",
+   "seed": 8051
+  },
+  {
+   "id": "e7_usb_drive_dark",
+   "prompt": "A plain USB flash drive lying on a dark metal surface, cold light, close-up",
+   "seed": 8052
+  },
+  {
+   "id": "e8_ledger_losses",
+   "prompt": "An open accounting ledger with red figures and a calculator on a bank desk, warm lamp",
+   "seed": 8053
+  },
+  {
+   "id": "e10_gavel_block",
+   "prompt": "A judge's gavel resting on its block on a dark wooden bench, close-up",
+   "seed": 8054
+  },
+  {
+   "id": "e11b_maine_town_winter",
+   "prompt": "A small town in Maine on a winter night, snow on the street, a bank sign glowing",
+   "seed": 8055
+  },
+  {
+   "id": "h1_old_atm_basement",
+   "prompt": "An old cash machine stored in a dim basement under a dust sheet half pulled off",
+   "seed": 8056
+  },
+  {
+   "id": "h4_lock_close",
+   "prompt": "A heavy high-security lock on a steel cabinet door, close-up, side light",
+   "seed": 8057
+  },
+  {
+   "id": "h4b_alarm_light",
+   "prompt": "A red alarm light glowing on a wall above a cash machine in a dark lobby",
+   "seed": 8058
+  },
+  {
+   "id": "h5_camera_atm",
+   "prompt": "A security camera mounted above a cash machine, its small red light on, night",
+   "seed": 8059
+  },
+  {
+   "id": "h6_padlock_drive",
+   "prompt": "A computer hard drive with a small padlock resting on it, dark desk, close-up",
+   "seed": 8060
+  },
+  {
+   "id": "h7_power_switch",
+   "prompt": "A large red power switch on a metal cabinet in a dark utility room, close-up",
+   "seed": 8061
+  },
+  {
+   "id": "h7b_bank_training_room",
+   "prompt": "An empty bank training room with a cash machine at the front and rows of chairs, morning light",
+   "seed": 8062
+  },
+  {
+   "id": "h9_street_atm_watch",
+   "prompt": "A cash machine across a dark street seen from a parked car window, rain on the glass",
+   "seed": 8063
+  },
+  {
+   "id": "f1_us_map_glow",
+   "prompt": "A dark map of the United States with hundreds of tiny glowing points, abstract, top view",
+   "seed": 8064
+  },
+  {
+   "id": "f5_phone_selfie_glow",
+   "prompt": "A smartphone lying face down on a car dashboard at night, light leaking at its edges",
+   "seed": 8065
+  }
+ ]
+}
