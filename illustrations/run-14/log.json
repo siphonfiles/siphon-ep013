@@ -1,0 +1,398 @@
+[
+  {
+    "id": "t1_bank_drivethru_dusk",
+    "seed": 8000,
+    "seconds": 17.8,
+    "prompt": "A small suburban American bank branch with a drive-up ATM lane at dusk, wet asphalt, a lone sodium street light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "t2_atm_keypad_close",
+    "seed": 8001,
+    "seconds": 14.8,
+    "prompt": "Close-up of a cash machine keypad and card slot, metal buttons, cold screen light, nobody there. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "t3_atm_front_open",
+    "seed": 8002,
+    "seconds": 14.4,
+    "prompt": "A street cash machine with its upper front panel swung open on a hinge, revealing dark internal parts, night, side light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "t3b_atm_screen_black",
+    "seed": 8003,
+    "seconds": 15.0,
+    "prompt": "A cash machine screen gone black in the dark, only a faint reflection of a street light on the glass. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "t4_car_taillights_leaving",
+    "seed": 8004,
+    "seconds": 14.4,
+    "prompt": "Red tail lights of a dark sedan pulling out of an empty bank parking lot at night, motion blur. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "t4b_parking_clock",
+    "seed": 8005,
+    "seconds": 14.3,
+    "prompt": "An empty bank parking lot at night under a single street light, a digital clock sign on a nearby building. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "t5_cash_slot_notes",
+    "seed": 8006,
+    "seconds": 14.5,
+    "prompt": "Close-up of a cash machine dispenser slot pushing out a thick stack of US banknotes seen edge-on, cold light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "t5b_key_on_hood",
+    "seed": 8007,
+    "seconds": 18.6,
+    "prompt": "A single silver tubular key lying on the roof of a cash machine, night, close-up. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "t6_untouched_card",
+    "seed": 8008,
+    "seconds": 14.5,
+    "prompt": "A bank card lying alone on a dark kitchen table at night, untouched, warm lamp. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "t6b_fbi_style_folder",
+    "seed": 8009,
+    "seconds": 18.3,
+    "prompt": "A closed manila case folder on a dark government desk under a green banker's lamp, close-up. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "a1_atm_wall_outside",
+    "seed": 8010,
+    "seconds": 14.5,
+    "prompt": "A cash machine set into a brick wall of a closed shop at night, glowing screen, empty sidewalk. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "a2_atm_inside_safe",
+    "seed": 8011,
+    "seconds": 20.8,
+    "prompt": "Cutaway view inside a cash machine: a heavy steel safe at the bottom with cash cassettes, cold light, technical. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "a2b_cash_cassettes",
+    "seed": 8012,
+    "seconds": 16.1,
+    "prompt": "Rows of grey cash cassettes stacked inside a steel safe, side light, close-up. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "a3_computer_board",
+    "seed": 8013,
+    "seconds": 14.5,
+    "prompt": "An ordinary small desktop computer board with a hard drive mounted inside a metal cabinet, cold light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "a4_card_inserted",
+    "seed": 8014,
+    "seconds": 14.7,
+    "prompt": "A bank card half inserted into a cash machine card slot, the screen glowing above it, close-up. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "a5_dispenser_rollers",
+    "seed": 8015,
+    "seconds": 14.4,
+    "prompt": "Close-up of rubber rollers and belts of a banknote counting mechanism, motion blur, cold light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "a5b_cable_bundle",
+    "seed": 8016,
+    "seconds": 14.3,
+    "prompt": "A bundle of grey data cables connecting two metal modules inside a machine, close-up, shallow depth of field. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "a6_crowbar_safe",
+    "seed": 8017,
+    "seconds": 14.5,
+    "prompt": "A heavy crowbar leaning against a thick steel safe door that is undamaged, dark garage, side light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "a7_counting_blur",
+    "seed": 8018,
+    "seconds": 14.3,
+    "prompt": "Banknotes being counted at high speed by a machine, motion blur, warm and cold light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "a8_bank_phone_silent",
+    "seed": 8019,
+    "seconds": 14.2,
+    "prompt": "An old office desk phone in a dark empty bank office at night, nobody there. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "a8b_receipt_blank",
+    "seed": 8020,
+    "seconds": 14.8,
+    "prompt": "A blank white paper receipt curling out of a cash machine printer slot, close-up. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "b1_vegas_strip_night",
+    "seed": 8021,
+    "seconds": 14.4,
+    "prompt": "The Las Vegas Strip at night seen from far away, neon reflections on wet glass, no crowds. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "b2_conference_stage",
+    "seed": 8022,
+    "seconds": 15.5,
+    "prompt": "An empty conference stage with two cash machines standing under spotlights, rows of empty chairs in the dark. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "b2b_cancelled_badge",
+    "seed": 8023,
+    "seconds": 14.3,
+    "prompt": "A conference badge lanyard lying on a hotel desk next to a printed programme, warm lamp. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "b4_network_cable_floor",
+    "seed": 8024,
+    "seconds": 14.2,
+    "prompt": "A blue network cable snaking across a dark stage floor towards a cash machine, spotlight. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "b5_screen_jackpot_glow",
+    "seed": 8025,
+    "seconds": 14.3,
+    "prompt": "A cash machine screen glowing bright gold in a dark hall, blurred empty seats in front. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "b6_notes_falling_stage",
+    "seed": 8026,
+    "seconds": 14.2,
+    "prompt": "US banknotes spilling and fluttering onto a dark stage floor under a spotlight. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "b8_two_machines_spot",
+    "seed": 8027,
+    "seconds": 14.9,
+    "prompt": "Two cash machines side by side on a stage, one lit, one in shadow, haze. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "b9_empty_stage_after",
+    "seed": 8028,
+    "seconds": 14.4,
+    "prompt": "An empty conference stage after the show, a single work light, chairs stacked. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "k1_mexico_street_atm",
+    "seed": 8029,
+    "seconds": 15.0,
+    "prompt": "A cash machine on a street corner in a Mexican city at night, colourful painted walls, deserted. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "k2_greek_coin",
+    "seed": 8030,
+    "seconds": 14.4,
+    "prompt": "An ancient Greek silver coin with a bearded god on a dark velvet cloth, close-up. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "k3_puppet_strings",
+    "seed": 8031,
+    "seconds": 14.4,
+    "prompt": "Fine marionette strings hanging from above onto the top of a small metal cash machine model, dark studio. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "k3b_phone_text_glow",
+    "seed": 8032,
+    "seconds": 14.4,
+    "prompt": "A cheap prepaid mobile phone glowing on a dark car seat, close-up. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "k5_secret_service_desk",
+    "seed": 8033,
+    "seconds": 14.4,
+    "prompt": "A government office desk at night with a stamped memo and a dim monitor, flag folded on a shelf, blinds. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "k6_pharmacy_atm",
+    "seed": 8034,
+    "seconds": 14.7,
+    "prompt": "A stand-alone cash machine inside a closed pharmacy at night, aisles in darkness. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "k6b_tech_toolbox",
+    "seed": 8035,
+    "seconds": 16.4,
+    "prompt": "An open technician's toolbox with screwdrivers and a flashlight next to a cash machine, close-up. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "k6c_out_of_service",
+    "seed": 8036,
+    "seconds": 15.1,
+    "prompt": "A cash machine screen glowing blue with a plain error panel, empty store at night. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "k7_lone_machine_street",
+    "seed": 8037,
+    "seconds": 14.4,
+    "prompt": "A single cash machine glowing on a dark empty street, long shot. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "k9_parking_lot_car",
+    "seed": 8038,
+    "seconds": 14.3,
+    "prompt": "A dark sedan parked alone next to a bank drive-up lane at night, engine off, sodium light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "d1_alert_printout",
+    "seed": 8039,
+    "seconds": 14.3,
+    "prompt": "A printed government alert document on a bank manager's desk, a pen and reading glasses beside it, warm lamp. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "d2_map_pins",
+    "seed": 8040,
+    "seconds": 14.4,
+    "prompt": "A map of the United States on a corkboard with many red pins, a desk lamp, dark office. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "d4_cash_cassette_empty",
+    "seed": 8041,
+    "seconds": 14.6,
+    "prompt": "An empty grey cash cassette lying open on a steel table, cold light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "d5_stopwatch_atm",
+    "seed": 8042,
+    "seconds": 14.3,
+    "prompt": "A stopwatch lying on top of a cash machine at night, close-up. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "d6_second_bank_dawn",
+    "seed": 8043,
+    "seconds": 14.4,
+    "prompt": "A second small suburban bank branch at dawn with mist, an ATM by the entrance, empty lot. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "d7_texas_gas_station",
+    "seed": 8044,
+    "seconds": 14.8,
+    "prompt": "A cash machine at a Texas gas station at night under bright canopy lights, empty pumps. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "d8_new_years_eve",
+    "seed": 8045,
+    "seconds": 19.8,
+    "prompt": "A snowy New England street at night on New Year's Eve, distant fireworks glow, a bank on the corner. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "d9_wallet_safe",
+    "seed": 8046,
+    "seconds": 16.4,
+    "prompt": "A leather wallet with bank cards on a dark table beside a small closed home safe, warm lamp. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "d10_small_shop_atm",
+    "seed": 8047,
+    "seconds": 16.2,
+    "prompt": "A small convenience store with a cash machine by the door, closed, lights dim inside. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "e2_courthouse_nebraska",
+    "seed": 8048,
+    "seconds": 16.5,
+    "prompt": "A federal courthouse exterior on a winter evening in a Midwestern city, steps, flag pole, nobody. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "e3_indictment_stack",
+    "seed": 8049,
+    "seconds": 14.4,
+    "prompt": "A tall stack of bound court documents on a wooden courtroom table, close-up, warm light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "e5_cars_convoy_highway",
+    "seed": 8050,
+    "seconds": 14.4,
+    "prompt": "Three dark cars driving in a line on an empty Midwestern highway at night, seen from far behind, tail lights. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "e6_credit_union_night",
+    "seed": 8051,
+    "seconds": 14.3,
+    "prompt": "A small credit union building at night with an ATM, a security camera on the wall, empty. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "e7_usb_drive_dark",
+    "seed": 8052,
+    "seconds": 14.7,
+    "prompt": "A plain USB flash drive lying on a dark metal surface, cold light, close-up. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "e8_ledger_losses",
+    "seed": 8053,
+    "seconds": 14.2,
+    "prompt": "An open accounting ledger with red figures and a calculator on a bank desk, warm lamp. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "e10_gavel_block",
+    "seed": 8054,
+    "seconds": 14.4,
+    "prompt": "A judge's gavel resting on its block on a dark wooden bench, close-up. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "e11b_maine_town_winter",
+    "seed": 8055,
+    "seconds": 14.3,
+    "prompt": "A small town in Maine on a winter night, snow on the street, a bank sign glowing. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "h1_old_atm_basement",
+    "seed": 8056,
+    "seconds": 14.3,
+    "prompt": "An old cash machine stored in a dim basement under a dust sheet half pulled off. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "h4_lock_close",
+    "seed": 8057,
+    "seconds": 14.2,
+    "prompt": "A heavy high-security lock on a steel cabinet door, close-up, side light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "h4b_alarm_light",
+    "seed": 8058,
+    "seconds": 14.4,
+    "prompt": "A red alarm light glowing on a wall above a cash machine in a dark lobby. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "h5_camera_atm",
+    "seed": 8059,
+    "seconds": 14.5,
+    "prompt": "A security camera mounted above a cash machine, its small red light on, night. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "h6_padlock_drive",
+    "seed": 8060,
+    "seconds": 14.4,
+    "prompt": "A computer hard drive with a small padlock resting on it, dark desk, close-up. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "h7_power_switch",
+    "seed": 8061,
+    "seconds": 14.4,
+    "prompt": "A large red power switch on a metal cabinet in a dark utility room, close-up. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "h7b_bank_training_room",
+    "seed": 8062,
+    "seconds": 14.5,
+    "prompt": "An empty bank training room with a cash machine at the front and rows of chairs, morning light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "h9_street_atm_watch",
+    "seed": 8063,
+    "seconds": 14.3,
+    "prompt": "A cash machine across a dark street seen from a parked car window, rain on the glass. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "f1_us_map_glow",
+    "seed": 8064,
+    "seconds": 14.4,
+    "prompt": "A dark map of the United States with hundreds of tiny glowing points, abstract, top view. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  },
+  {
+    "id": "f5_phone_selfie_glow",
+    "seed": 8065,
+    "seconds": 14.5,
+    "prompt": "A smartphone lying face down on a car dashboard at night, light leaking at its edges. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep navy-black shadows, cold cyan-white light from screens and a single warm sodium-orange street light, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture, American suburb."
+  }
+]
