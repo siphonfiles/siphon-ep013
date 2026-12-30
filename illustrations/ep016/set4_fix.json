@@ -1,0 +1,40 @@
+{
+ "style": ". Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-grey shadows with a warm sodium-orange accent light, deep charcoal blacks, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture.",
+ "images": [
+  {
+   "id": "c1_server_cabinet",
+   "prompt": "A small old metal server rack in an underground bank basement with blinking green and amber indicator lights and bundles of grey cables, dim light",
+   "seed": 4631
+  },
+  {
+   "id": "c7b_cash_bundles_floor",
+   "prompt": "Thick bricks of banknotes tied with paper bands, photographed from the side so only the stacked paper edges show, lying on a wet concrete vault floor among scattered papers",
+   "seed": 4639
+  },
+  {
+   "id": "t6_cash_gold_pile",
+   "prompt": "Gold bars, gold chains and thick bricks of banknotes seen edge-on from the side, piled on a dark table under a single warm lamp, the rest of the room black",
+   "seed": 4606
+  },
+  {
+   "id": "d6_license_plate_blank",
+   "prompt": "A bent plain white rectangular metal plate lying on wet gravel beside railway tracks at night, cold light",
+   "seed": 4655
+  },
+  {
+   "id": "t4_clock_1045",
+   "prompt": "A plain round analogue wall clock with a blank white face, its hour hand pointing just before eleven and its minute hand pointing at nine, on a bare concrete wall in a dim underground basement",
+   "seed": 4604
+  },
+  {
+   "id": "t3b_footsteps_leaving",
+   "prompt": "A trail of wet muddy footprints on a polished stone floor of a closed bank hall, leading away towards a glass door with cold grey morning light",
+   "seed": 4603
+  },
+  {
+   "id": "t6b_vault_hole_beam",
+   "prompt": "A torch beam shining through a round hole drilled straight through a thick concrete wall, revealing rows of small metal safe deposit box doors in the dark room beyond, dust in the beam",
+   "seed": 4607
+  }
+ ]
+}
