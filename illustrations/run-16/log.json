@@ -1,0 +1,452 @@
+[
+  {
+    "id": "t1_email_printout",
+    "seed": 9000,
+    "seconds": 14.4,
+    "prompt": "A printed email on a dark wooden desk at night, the text too small to read, a fountain pen across it, a warm brass desk lamp. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "t2_exit_list",
+    "seed": 9001,
+    "seconds": 14.4,
+    "prompt": "Close-up of a handwritten numbered list on a notepad, the words blurred and unreadable, a gold pen resting on it, warm lamplight, dark office. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "t3_suitcase_door",
+    "seed": 9002,
+    "seconds": 14.5,
+    "prompt": "A packed designer suitcase standing by an open apartment door at night, a dark hallway beyond, a single warm wall lamp. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "t4_sofia_departures",
+    "seed": 9003,
+    "seconds": 14.6,
+    "prompt": "An airport departures board glowing in a dark empty terminal at night, rows of flights, blurred and unreadable text, cold blue light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "t4b_runway_night",
+    "seed": 9004,
+    "seconds": 14.4,
+    "prompt": "A small passenger jet taking off from a runway at night, runway lights in a long line, dark sky, distant city glow. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "t5_coin_pile_gold",
+    "seed": 9005,
+    "seconds": 14.2,
+    "prompt": "A heap of shiny gold-coloured tokens stamped with an abstract star pattern on a black velvet cloth, a single spotlight from above. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "t6_small_stack",
+    "seed": 9006,
+    "seconds": 14.5,
+    "prompt": "A very small neat stack of euro banknotes on a large empty glass table in a dark conference room, a single cold downlight. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "t7_empty_vault",
+    "seed": 9007,
+    "seconds": 14.3,
+    "prompt": "A huge empty bank vault with open steel shelves, the round vault door wide open, dust in a beam of light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "a1_stage_spotlight",
+    "seed": 9008,
+    "seconds": 18.4,
+    "prompt": "An empty arena stage at night with a single spotlight on a microphone stand, thousands of empty seats in darkness, purple haze. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "a1b_gown_hanger",
+    "seed": 9009,
+    "seconds": 14.6,
+    "prompt": "A glamorous red evening gown hanging on a rack in an empty backstage dressing room, mirror lights glowing, dark corridor. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "a2_sofia_office",
+    "seed": 9010,
+    "seconds": 14.8,
+    "prompt": "The glass entrance of a modern office building at night in Sofia, Bulgaria, warm light in the lobby, a wet empty street, a tram line. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "a3_sales_hall",
+    "seed": 9011,
+    "seconds": 14.9,
+    "prompt": "An empty hotel ballroom set up for a sales seminar, rows of chairs facing a large blank screen, purple uplighting. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "a4_bitcoin_coin",
+    "seed": 9012,
+    "seconds": 14.6,
+    "prompt": "A single physical gold-coloured coin standing on its edge on a dark mirror surface, reflections, dramatic rim light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "a5_package_box",
+    "seed": 9013,
+    "seconds": 14.6,
+    "prompt": "A luxurious black gift box with a gold ribbon, opened to reveal printed course booklets and a plastic card, on a dark desk. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "a6_recruit_chain",
+    "seed": 9014,
+    "seconds": 14.6,
+    "prompt": "Many paper name tags laid out on a dark table connected by thin red strings in a branching tree pattern, overhead lamp. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "a7_laptop_chart",
+    "seed": 9015,
+    "seconds": 14.8,
+    "prompt": "A laptop on a kitchen table at night showing a smooth rising line chart, a cold cup of tea beside it, dim warm room. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "a8_ledger_blank",
+    "seed": 9016,
+    "seconds": 14.6,
+    "prompt": "An open large accounting ledger with completely blank pages on a dark desk, a magnifying glass beside it, gold lamplight. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "a9_control_dial",
+    "seed": 9017,
+    "seconds": 14.5,
+    "prompt": "A brass control dial and lever on a dark wooden panel, the needle pointing high, dramatic side light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "a10_trash_bin",
+    "seed": 9018,
+    "seconds": 14.6,
+    "prompt": "A crumpled gold foil wrapper and crumpled papers in an office wastepaper basket, dark office at night, lamp glow. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "a10b_server_rack_empty",
+    "seed": 9019,
+    "seconds": 14.4,
+    "prompt": "A single empty server rack in a dark data room, unplugged cables hanging, one blue status light blinking. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "a11_card_declined",
+    "seed": 9020,
+    "seconds": 14.5,
+    "prompt": "A card payment terminal on a shop counter at night, its small screen glowing red, the shop closed and dark behind. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "b1_living_room_meeting",
+    "seed": 9021,
+    "seconds": 14.6,
+    "prompt": "A suburban living room at night with folding chairs arranged around a coffee table covered in printed brochures, warm lamp. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "b2_stage_confetti",
+    "seed": 9022,
+    "seconds": 14.6,
+    "prompt": "Gold confetti scattered over an empty arena stage floor after a show, spotlights still on, purple haze. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "b3_counting_machine",
+    "seed": 9023,
+    "seconds": 14.2,
+    "prompt": "A banknote counting machine on a dark office desk, a blur of euro notes passing through it, cold light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "b4_profit_folder",
+    "seed": 9024,
+    "seconds": 15.1,
+    "prompt": "A thick black folder bound with a gold clip on a boardroom table at night, city lights through the window. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "b5_monthly_calendar",
+    "seed": 9025,
+    "seconds": 14.2,
+    "prompt": "A wall calendar in a dark office, each month crossed off with a gold marker, a desk lamp below. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "b5b_phone_message",
+    "seed": 9026,
+    "seconds": 14.4,
+    "prompt": "A smartphone lying face up on a dark marble surface, its screen showing a blurred chat conversation, cold glow. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "b6_many_screens",
+    "seed": 9027,
+    "seconds": 14.6,
+    "prompt": "Dozens of phones and tablets glowing on a long dark table, each screen showing the same rising chart, blue light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "b7_exchange_board",
+    "seed": 9028,
+    "seconds": 14.5,
+    "prompt": "A large electronic stock exchange ticker board glowing in an empty trading hall at night, blurred numbers. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "b7c_closing_bell",
+    "seed": 9029,
+    "seconds": 14.5,
+    "prompt": "A brass hand bell on a polished wooden stand in an empty trading hall, dramatic spotlight. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "b8_calendar_wait",
+    "seed": 9030,
+    "seconds": 20.3,
+    "prompt": "A desk calendar on a dusty windowsill, the pages yellowed and curled, dusk light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "b9_mirror_coin",
+    "seed": 9031,
+    "seconds": 14.7,
+    "prompt": "A coin seen only as a reflection in a dark mirror, the real table in front of the mirror empty, moody light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "b9b_champagne",
+    "seed": 9032,
+    "seconds": 15.3,
+    "prompt": "Two champagne glasses half full on a white tablecloth in an empty luxury restaurant at night, candlelight. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "k1_police_files",
+    "seed": 9033,
+    "seconds": 15.1,
+    "prompt": "Stacks of investigation case files tied with string on a long table in a dim police archive, fluorescent light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "k1b_india_street",
+    "seed": 9034,
+    "seconds": 15.1,
+    "prompt": "A busy shop street in India at dusk with shuttered shops and a parked police jeep, warm street lights, light rain. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "k2_courthouse_ny",
+    "seed": 9035,
+    "seconds": 15.2,
+    "prompt": "The steps and columns of a federal courthouse in New York City at night, empty, wet pavement reflecting lights. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "k2b_sealed_envelope",
+    "seed": 9036,
+    "seconds": 16.0,
+    "prompt": "A large brown envelope sealed with red wax and a court stamp on a dark desk, single lamp. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "k3_phone_ringing",
+    "seed": 9037,
+    "seconds": 14.4,
+    "prompt": "An old mobile phone ringing on a bedside table at night, its screen lit, a dark hotel bedroom. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "k4_boarding_pass",
+    "seed": 9038,
+    "seconds": 14.6,
+    "prompt": "A paper boarding pass and a German passport on an airport café table, early morning blue light through tall windows. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "k4b_plane_window",
+    "seed": 9039,
+    "seconds": 14.4,
+    "prompt": "An empty airplane window seat with the window shade half open, clouds and morning light outside. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "k5_athens_arrivals",
+    "seed": 9040,
+    "seconds": 14.5,
+    "prompt": "An empty airport arrivals hall in Athens, Greece at night, the sliding doors open, a luggage trolley left alone. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "k6_empty_seat",
+    "seed": 9041,
+    "seconds": 14.4,
+    "prompt": "An empty chair at the head of a long boardroom table, a name card in front of it, dark room, window light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "k7_office_lights",
+    "seed": 9042,
+    "seconds": 14.6,
+    "prompt": "An open-plan office at night with all desks empty and computer screens still on, purple and blue light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "k9_queue_tickets",
+    "seed": 9043,
+    "seconds": 14.6,
+    "prompt": "Rows of printed event tickets and wristbands spread on a reception desk in an empty hotel lobby, warm light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "d1_paper_trail",
+    "seed": 9044,
+    "seconds": 14.6,
+    "prompt": "A long trail of paper documents scattered across a dark floor leading toward a closed door, light under the door. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "d2_law_office",
+    "seed": 9045,
+    "seconds": 15.4,
+    "prompt": "A corner office in a law firm tower at night, leather chair, bookshelves of legal volumes, city lights behind glass. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "d3_bvi_office",
+    "seed": 9046,
+    "seconds": 14.6,
+    "prompt": "A small white colonial-style office building with a brass company nameplate on a tropical island at dusk, palm trees, calm sea. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "d4_family_portraits",
+    "seed": 9047,
+    "seconds": 14.6,
+    "prompt": "Old gilded picture frames on a mansion wall, the pictures inside replaced with plain grey card, warm sconces. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "d5_briefcase_cash",
+    "seed": 9048,
+    "seconds": 14.2,
+    "prompt": "An open aluminium briefcase full of neat euro banknote bundles on a hotel bed, dim lamp. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "d6_wire_transfers",
+    "seed": 9049,
+    "seconds": 14.6,
+    "prompt": "A wall of bank terminal screens in a dark room showing blurred transfer forms and arrows, cold blue light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "d8_yacht_marina",
+    "seed": 9050,
+    "seconds": 14.4,
+    "prompt": "A large white motor yacht moored in a marina at night, deck lights on, water reflections, empty quay. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "d8b_cape_cod_house",
+    "seed": 9051,
+    "seconds": 14.5,
+    "prompt": "A grey shingled seaside house on Cape Cod at dusk, dunes and tall grass, porch light on, empty beach. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "d9_two_glasses_balcony",
+    "seed": 9052,
+    "seconds": 14.4,
+    "prompt": "Two wine glasses and a closed laptop on a luxury hotel balcony table at night, city lights below. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "d11_compliance_desk",
+    "seed": 9053,
+    "seconds": 14.3,
+    "prompt": "A tidy office desk with a sign reading LEGAL, stacks of binders, a dead plant, dim fluorescent light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "d12b_fireplace_papers",
+    "seed": 9054,
+    "seconds": 14.4,
+    "prompt": "Papers burning in a fireplace in a dark apartment, glowing embers, a few sheets on the floor. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "d13_london_flats",
+    "seed": 9055,
+    "seconds": 14.5,
+    "prompt": "A row of elegant white stucco townhouses in Kensington, London at night, warm lit windows, wet street. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "d14_scales",
+    "seed": 9056,
+    "seconds": 15.0,
+    "prompt": "An antique brass balance scale on a dark desk, one pan heavy with gold tokens, the other almost empty, lamp light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "e2_thai_island_house",
+    "seed": 9057,
+    "seconds": 15.1,
+    "prompt": "A modern villa among palm trees on a tropical Thai island at dawn, a police car parked at the gate, calm sea. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "e3_courtroom_empty",
+    "seed": 9058,
+    "seconds": 14.5,
+    "prompt": "An empty wood-panelled courtroom in New York, the judge's bench under a single light, rows of empty benches. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "e3b_gavel",
+    "seed": 9059,
+    "seconds": 14.7,
+    "prompt": "A wooden judge's gavel resting on its block on a dark bench, rim light, shallow depth of field. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "e5_prison_corridor",
+    "seed": 9060,
+    "seconds": 14.4,
+    "prompt": "A long empty prison corridor with steel doors, cold fluorescent light, polished floor. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "e6_witness_chair",
+    "seed": 9061,
+    "seconds": 14.8,
+    "prompt": "An empty witness stand with a microphone in a courtroom, a glass of water, warm light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "e7_letters_pile",
+    "seed": 9062,
+    "seconds": 14.9,
+    "prompt": "A pile of unopened letters and claim forms on a doormat inside a dark hallway, dusk light through frosted glass. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "e8_claim_form",
+    "seed": 9063,
+    "seconds": 14.5,
+    "prompt": "A printed claim form and a pen on a small kitchen table beside reading glasses, morning light, modest home. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "e9_estate_sign",
+    "seed": 9064,
+    "seconds": 15.2,
+    "prompt": "A SOLD sign on a railing in front of a London townhouse at dusk, wet pavement, street light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "h2_corkboard",
+    "seed": 9065,
+    "seconds": 14.6,
+    "prompt": "A corkboard in a dark investigation office covered with pinned maps, airline receipts and red string, desk lamp. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "h3_reward_envelope",
+    "seed": 9066,
+    "seconds": 14.9,
+    "prompt": "A thick envelope on a government desk beside an American flag pin and a rubber stamp, dark office. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "h4_two_courts",
+    "seed": 9067,
+    "seconds": 14.8,
+    "prompt": "The facade of a European courthouse in Germany at night, empty steps, a single lit window. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "h5_ionian_yacht",
+    "seed": 9068,
+    "seconds": 14.6,
+    "prompt": "A dark yacht far out on the Ionian Sea at night under a cloudy moon, no lights on board, calm black water. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "h6_unsigned_papers",
+    "seed": 9069,
+    "seconds": 14.5,
+    "prompt": "A stack of typed police documents on a desk, the signature lines blank, a coffee stain, harsh desk lamp. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "h3b_passports",
+    "seed": 9070,
+    "seconds": 14.4,
+    "prompt": "Several passports of different colours fanned out on a hotel bed, a suitcase half packed, dim lamp. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "h8_crowd_street",
+    "seed": 9071,
+    "seconds": 14.8,
+    "prompt": "A busy pedestrian street in a European city at night seen from above, umbrellas and blurred crowds, rain. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "h9_open_sea",
+    "seed": 9072,
+    "seconds": 18.0,
+    "prompt": "The open sea at dawn from a cliff, mist on the water, a distant ship on the horizon, cold light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "f4_email_old",
+    "seed": 9073,
+    "seconds": 14.4,
+    "prompt": "An old printed email yellowed with age, pinned to a wall with a single red pin, lamp light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  },
+  {
+    "id": "f5_airport_corridor",
+    "seed": 9074,
+    "seconds": 14.7,
+    "prompt": "A long empty airport corridor at night with moving walkways and glowing exit signs, cold blue light. Photorealistic cinematic film still from a prestige true-crime documentary, 2026, shot on 35mm film with a 40mm lens, low-key moody lighting, deep violet-black shadows, warm gold lamplight and cold blue light from screens, shallow depth of field, layered foreground, midground and background, subtle film grain, muted realistic colours. A deserted, silent, still-life composition of objects and architecture."
+  }
+]
